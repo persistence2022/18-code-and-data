@@ -1,0 +1,5 @@
+case,step,free_modes,strain_remainder,max_q_MPa,shift11_MPa,centre11_MPa,work_N_mm,formal_distance_MPa,actual_error_MPa
+free,1,2,0,15.3846153846,26.9230769231,0,0,0,0
+free,2,2,0,0,0,0,0,0,0
+restrained,1,2,0,15.3846153846,26.9230769231,0,0,0,0
+restrained,2,1,0.0001,15.3846153846,26.9230769231,-26.9230769231,0.00269230769231,26.9230769231,0

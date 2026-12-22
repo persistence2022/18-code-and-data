@@ -50,6 +50,12 @@ The [deposition analysis](Companion/Deposition/README.md) reconstructs the tempe
 
     python Companion/Deposition/compare.py deposition_results
 
+## Incremental compatibility, computational work and the temperature-dependent plate
+
+The [two elastic increments](Companion/Compatibility/README.md) in Section S16.1 test how a new restraint affects the work identity. The [strip and plate comparisons](Companion/Comparisons/README.md) give the 11-tolerance study in Table S34, paired elapsed times for the plate and the separate effects of marker offsets and ordinate spans.
+
+The [single-sample weld calculations](Companion/ThermalPair/README.md) in Section 7.3 and Table 4 use two grids and three displacement histories on each grid. Each grid contains numeric frame arrays, histories of stress differences, the elementwise dilatation calculation and the signed lines that determine the best common weight. The temperature-dependent calculations use the original temperature scale. The error bounds in Section 6 use constant elastic moduli and a separate material law.
+
 ## Scientific data
 
 All paths in the table start in `Companion`. The main stress results are in `Enclosure/Complement/Results`. This folder contains primary calculation outputs and summaries that can be regenerated with the entry above.

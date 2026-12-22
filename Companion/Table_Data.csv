@@ -2,6 +2,7 @@ table,action,data
 Table 1,native-blocks,Computation/09_Extension_3D/Results/Controller96/native_existing96_comparison.json | Computation/09_Extension_3D/Results/TimeRefinement/native_dt0125_comparison.json | Computation/04_Abaqus/Runs/Benchmark/solid_ref_snapshots.csv | Computation/04_Abaqus/Runs/Benchmark/solid_ref_selected_history.csv | Computation/04_Abaqus/Runs/Benchmark/solid_ref_final_nodes.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_snapshots.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_selected_history.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_final_nodes.csv
 Table 2,DecisionStudy/decisions.py | DecisionStudy/contrasts.py,DecisionStudy/results/thresholds.csv | DecisionStudy/results/paired_blocks.csv
 Table 3,Outputs/compare.py | Outputs/summary.py,Outputs/results/medians.csv | Outputs/results/radii.csv
+Table 4,ThermalPair/summarize.py | ThermalPair/dilatation.py | ThermalPair/blend.py,ThermalPair/grid243/results/contrasts.csv | ThermalPair/grid383/results/contrasts.csv | ThermalPair/grid243/results/witness.csv | ThermalPair/grid383/results/witness.csv
 Table S1,scalar-study,reduced_validation/condition_matrix.csv | Computation/11_Extension_Control/results/development/protocol.json | Computation/11_Extension_Control/results/evaluation/frozen_protocol.json
 Table S2,scalar-selection,reduced_validation/selected_settings.csv | Computation/11_Extension_Control/results/development/selected_settings.csv | Computation/11_Extension_Control/results/development/all_metrics.csv
 Table S3,frozen-control,reduced_validation/method_summary.csv | reduced_validation/evaluation_records.csv | Computation/11_Extension_Control/results/evaluation/all_metrics.csv | Computation/11_Extension_Control/results/evaluation/timing_repeats.csv | Computation/11_Extension_Control/results/method_summary.csv
@@ -35,3 +36,4 @@ Table S30,Outputs/compare.py | Outputs/summary.py | DecisionStudy/contrasts.py,O
 Table S31,Batch/benchmark.py | Batch/summary.py,Batch/design.json | Batch/results/summary.csv | Batch/results/times.csv | Batch/results/intervals.csv
 Table S32,Tolerance/tolerance.py,Tolerance/results/sensitivity.csv | Tolerance/results/paired_times.csv | Tolerance/results/timing_summary.csv
 Table S33,Tolerance/tolerance.py,Tolerance/results/configuration_costs.csv | Outputs/results/bounds.csv | Strip/results/work.csv
+Table S34,Comparisons/comparisons.py,Comparisons/results/strip_by_case.csv | Comparisons/results/strip_totals.csv
