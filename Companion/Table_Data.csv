@@ -33,3 +33,5 @@ Table S28,DecisionStudy/decisions.py | DecisionStudy/contrasts.py,DecisionStudy/
 Table S29,Strip/strip.py,Strip/results/intervals.csv | Strip/results/work.csv
 Table S30,Outputs/compare.py | Outputs/summary.py | DecisionStudy/contrasts.py,Outputs/results/decisions.csv | Outputs/results/bounds.csv | DecisionStudy/results/strip_decisions.csv
 Table S31,Batch/benchmark.py | Batch/summary.py,Batch/design.json | Batch/results/summary.csv | Batch/results/times.csv | Batch/results/intervals.csv
+Table S32,Tolerance/tolerance.py,Tolerance/results/sensitivity.csv | Tolerance/results/paired_times.csv | Tolerance/results/timing_summary.csv
+Table S33,Tolerance/tolerance.py,Tolerance/results/configuration_costs.csv | Outputs/results/bounds.csv | Strip/results/work.csv

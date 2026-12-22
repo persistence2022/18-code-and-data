@@ -40,6 +40,16 @@ The [hydrostatic stress comparison](Companion/Outputs/README.md) uses the same 2
 
 The [shared comparison study](Companion/Batch/README.md) in Section 5.10 and Table S31 uses two additional inputs. Each has eight predictions with six hydrostatic outputs. Its 96 distinct comparisons are separate from the 1,296 comparisons in Section 5.9. One tight solve is shared by the same predictions as the loose solve. Total times include all predictions and any second solve needed to resolve an open decision. The [paired contrasts](Companion/DecisionStudy/README.md) group the original decisions by input, report timing pairs and separate the two root observations from the remaining 86 observations.
 
+## Tolerance selection and weld stress differences
+
+The [tolerance study](Companion/Tolerance/README.md) follows the batch experiment. Table S32 pairs six strategies on paths A and B. Table S33 adds one tight history for each of the 24 strip configurations with at least one open decision. Its overall counts include the same predictions for every strategy. The calculation below summarizes the recorded times. The optional timing mode measures a new set of paired runs.
+
+    python Companion/Tolerance/tolerance.py tolerance_results
+
+The [deposition analysis](Companion/Deposition/README.md) reconstructs the temperature drops in Section S18.1 and the signed stress differences at coincident peaks in Section 6.4. It uses the common cooling samples and the 173-, 243- and 383-increment histories in the seven-pass plate.
+
+    python Companion/Deposition/compare.py deposition_results
+
 ## Scientific data
 
 All paths in the table start in `Companion`. The main stress results are in `Enclosure/Complement/Results`. This folder contains primary calculation outputs and summaries that can be regenerated with the entry above.
