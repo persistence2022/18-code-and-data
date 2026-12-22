@@ -1,0 +1,17 @@
+geometry,input,method,reference,pairs,faster,median_ratio
+fixed,6,Compatible,Reuse,6,2,1.0223664070386
+fixed,7,Compatible,Reuse,6,6,0.97761330015352
+fixed,11,Compatible,Reuse,6,3,0.999825147716341
+fixed,14,Compatible,Reuse,6,2,1.05220351065841
+fixed,6,Compatible,Separate,6,1,1.17127115003539
+fixed,7,Compatible,Separate,6,0,1.00974259540409
+fixed,11,Compatible,Separate,6,3,1.05506208567661
+fixed,14,Compatible,Separate,6,1,1.05072638875333
+fixed,6,Compatible,Fresh,6,6,0.486782483597049
+fixed,7,Compatible,Fresh,6,6,0.816802928566096
+fixed,11,Compatible,Fresh,6,6,0.425797346124137
+fixed,14,Compatible,Fresh,6,6,0.441751643712974
+plate,Fine,Reset,Direct,6,4,0.981017750859978
+plate,Reference,Reset,Direct,6,3,0.999532347518314
+plate,Fine,Interface,Direct,6,0,1.06727620869792
+plate,Reference,Interface,Direct,6,0,1.11138330924839

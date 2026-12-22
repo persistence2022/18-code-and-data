@@ -26,14 +26,19 @@ The [computational guide](Companion/Run_Guide.md) gives the inputs and commands 
 Run the Python calculations below from the directory containing this file. The output paths must be new. The Python analyses use Python 3.12, NumPy 2.3.5 and pandas 3.0.1.
 
     python Companion/DecisionStudy/decisions.py decision_tables
+    python Companion/DecisionStudy/contrasts.py paired_contrasts
     python Companion/Strip/strip.py strip_results
     python Companion/Strip/summarize.py strip_results
     python Companion/Outputs/compare.py hydrostatic_results
     python Companion/Outputs/summary.py hydrostatic_results
+    python Companion/Batch/benchmark.py batches
+    python Companion/Batch/summary.py batches
 
 The [decision study](Companion/DecisionStudy/README.md) uses existing results to compute threshold sensitivity, time ratios and marker errors for Table 2 and Table S28. The [strip model](Companion/Strip/README.md) integrates its own equilibrium paths from the prescribed input in Section S23. Its 24 configurations provide 216 predictions for Table S29. These counts are separate from the block and weld comparisons above.
 
 The [hydrostatic stress comparison](Companion/Outputs/README.md) uses the same 216 strip predictions. Table 3 reports the median uncertainty at the outermost integration points. Table S30 counts unresolved decisions across six outputs per prediction. The four output tables separate the section weights, force tolerances, time windows and conversion factors.
+
+The [shared comparison study](Companion/Batch/README.md) in Section 5.10 and Table S31 uses two additional inputs. Each has eight predictions with six hydrostatic outputs. Its 96 distinct comparisons are separate from the 1,296 comparisons in Section 5.9. One tight solve is shared by the same predictions as the loose solve. Total times include all predictions and any second solve needed to resolve an open decision. The [paired contrasts](Companion/DecisionStudy/README.md) group the original decisions by input, report timing pairs and separate the two root observations from the remaining 86 observations.
 
 ## Scientific data
 

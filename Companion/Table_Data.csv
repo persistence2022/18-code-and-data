@@ -1,6 +1,6 @@
 table,action,data
 Table 1,native-blocks,Computation/09_Extension_3D/Results/Controller96/native_existing96_comparison.json | Computation/09_Extension_3D/Results/TimeRefinement/native_dt0125_comparison.json | Computation/04_Abaqus/Runs/Benchmark/solid_ref_snapshots.csv | Computation/04_Abaqus/Runs/Benchmark/solid_ref_selected_history.csv | Computation/04_Abaqus/Runs/Benchmark/solid_ref_final_nodes.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_snapshots.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_selected_history.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_final_nodes.csv
-Table 2,DecisionStudy/decisions.py,DecisionStudy/results/thresholds.csv
+Table 2,DecisionStudy/decisions.py | DecisionStudy/contrasts.py,DecisionStudy/results/thresholds.csv | DecisionStudy/results/paired_blocks.csv
 Table 3,Outputs/compare.py | Outputs/summary.py,Outputs/results/medians.csv | Outputs/results/radii.csv
 Table S1,scalar-study,reduced_validation/condition_matrix.csv | Computation/11_Extension_Control/results/development/protocol.json | Computation/11_Extension_Control/results/evaluation/frozen_protocol.json
 Table S2,scalar-selection,reduced_validation/selected_settings.csv | Computation/11_Extension_Control/results/development/selected_settings.csv | Computation/11_Extension_Control/results/development/all_metrics.csv
@@ -29,6 +29,7 @@ Table S24,history-summary,Enclosure/Complement/Results/PointEstimates.csv | Encl
 Table S25,history-summary,Enclosure/Complement/Results/BlendSummary.csv | Enclosure/Complement/Results/BlendLimits.csv
 Table S26,weld-observations,Enclosure/Complement/Results/support_equilibrium.csv | Enclosure/Complement/Results/ContactBalances.csv
 Table S27,history-summary,Enclosure/Complement/Results/FootprintBounds.csv | Enclosure/Complement/Results/FootprintSlopes.csv
-Table S28,DecisionStudy/decisions.py,DecisionStudy/results/surface_summary.csv | DecisionStudy/results/surface_points.csv
+Table S28,DecisionStudy/decisions.py | DecisionStudy/contrasts.py,DecisionStudy/results/surface_summary.csv | DecisionStudy/results/surface_points.csv | DecisionStudy/results/root_sensitivity.csv
 Table S29,Strip/strip.py,Strip/results/intervals.csv | Strip/results/work.csv
-Table S30,Outputs/compare.py | Outputs/summary.py,Outputs/results/decisions.csv | Outputs/results/bounds.csv
+Table S30,Outputs/compare.py | Outputs/summary.py | DecisionStudy/contrasts.py,Outputs/results/decisions.csv | Outputs/results/bounds.csv | DecisionStudy/results/strip_decisions.csv
+Table S31,Batch/benchmark.py | Batch/summary.py,Batch/design.json | Batch/results/summary.csv | Batch/results/times.csv | Batch/results/intervals.csv
