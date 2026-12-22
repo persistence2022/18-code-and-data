@@ -3,8 +3,8 @@ Table 1,native-blocks,Computation/09_Extension_3D/Results/Controller96/native_ex
 Table 2,DecisionStudy/decisions.py,DecisionStudy/results/thresholds.csv
 Table 3,Outputs/compare.py | Outputs/summary.py,Outputs/results/medians.csv | Outputs/results/radii.csv
 Table S1,scalar-study,reduced_validation/condition_matrix.csv | Computation/11_Extension_Control/results/development/protocol.json | Computation/11_Extension_Control/results/evaluation/frozen_protocol.json
-Table S2,scalar-selection,Computation/11_Extension_Control/results/development/selected_settings.csv | Computation/11_Extension_Control/results/development/all_metrics.csv
-Table S3,frozen-control,Computation/11_Extension_Control/results/evaluation/all_metrics.csv | Computation/11_Extension_Control/results/evaluation/timing_repeats.csv | Computation/11_Extension_Control/results/method_summary.csv
+Table S2,scalar-selection,reduced_validation/selected_settings.csv | Computation/11_Extension_Control/results/development/selected_settings.csv | Computation/11_Extension_Control/results/development/all_metrics.csv
+Table S3,frozen-control,reduced_validation/method_summary.csv | reduced_validation/evaluation_records.csv | Computation/11_Extension_Control/results/evaluation/all_metrics.csv | Computation/11_Extension_Control/results/evaluation/timing_repeats.csv | Computation/11_Extension_Control/results/method_summary.csv
 Table S4,scalar-study,Computation/11_Extension_Control/results/evaluation/reference_audit.csv | reduced_validation/reference_checks.csv
 Table S5,scalar-sensitivity,Computation/11_Extension_Control/results/posthoc/time_reference_refinement.csv | reduced_validation/local_time_refinement.csv
 Table S6,weld,weld_data/W01_Process_Parameters.csv | Computation/12_Extension_Weld/Runs/S550_Element_Order/source_config.json | Computation/13_Extension_Second_Geometry/Results/model_meta.json | Portable_Weld_Replay/cases.json
