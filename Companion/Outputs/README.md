@@ -58,5 +58,5 @@ At each sample the output radius is the indicated factor times the square root o
 - `decisions.csv` counts passes, failures and open intervals by output, window, method and force tolerance. Each row covers 216 candidates.
 - `medians.csv` gives median terminal radii over the four auxiliary paths at each restraint, layer count and force tolerance.
 
-The inequalities concern exact arithmetic on the prescribed discrete problem. The calculations use double precision. Numerical comparison with the tighter solution is separate from any claim of physical accuracy.
+The inequalities concern exact arithmetic on the prescribed discrete problem. The calculations use double precision.
 

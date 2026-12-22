@@ -1,6 +1,6 @@
 # Stress error bounds for intermittent equilibrium solves in thermo-elastoplasticity with material activation
 
-Two calculations can agree at an anchor even when both miss a plastic increment. These files test a single predicted stress history against equilibrium at every node of a prescribed thermal grid. Separate Abaqus analyses compare observations on S550 welds with three and seven passes.
+A full step and two half steps can agree at an anchor while sharing the same plastic strain error. These files test a single predicted stress history against equilibrium at every node of a prescribed thermal grid. Separate Abaqus analyses compare observations on S550 welds with three and seven passes.
 
 ## Start with the data
 
