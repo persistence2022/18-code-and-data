@@ -1,0 +1,16 @@
+{
+  "question": "How do the thermal expansion convention and restraint release affect the S550 surface stress comparison?",
+  "motivation": "The reported curve gives expansion coefficients. The alternatives are a secant coefficient and an instantaneous coefficient.",
+  "input": "Common C3D8 seven-pass model with the same heat solution for both expansion laws.",
+  "conversion": "Integrate the piecewise linear curve from 36 degrees Celsius. Divide by the temperature difference to obtain the secant coefficient at 1 K intervals.",
+  "verification": "Two one-element free-expansion tests compare displacements and stresses with analytic predictions at each step end. The tolerances are 1e-7 mm and 0.002 MPa for single-precision field output.",
+  "evaluation": "Both coefficients use the same 88 surface observations on four paths before and after release.",
+  "primary_outputs": [
+    "Expansion strain",
+    "Common-node stress contrasts",
+    "Path errors",
+    "Release response",
+    "Temperature and activation differences"
+  ],
+  "official_definition_source": "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEMATRefMap/simamat-c-thermalexpan.htm"
+}

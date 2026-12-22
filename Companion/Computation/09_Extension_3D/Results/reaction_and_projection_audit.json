@@ -1,0 +1,138 @@
+{
+  "terms": "Free-DOF-equilibrium-invisible stresses may change constrained nodal reactions. They are not asserted to have identical tractions on the full boundary. Resultants and moments of constrained-force differences are separately retained.",
+  "rows": [
+    {
+      "name": "reference",
+      "free_force_difference_max_N": 0,
+      "constrained_reaction_difference_max_N": 0,
+      "constrained_reaction_difference_L2_N": 0,
+      "constrained_resultant_difference_N": [
+        0,
+        0,
+        0
+      ],
+      "constrained_moment_difference_Nmm": [
+        0,
+        0,
+        0
+      ],
+      "full_nodal_force_difference_max_N": 0,
+      "weighted_free_equilibrium_visible_stress_RMS_MPa": 0,
+      "weighted_free_equilibrium_invisible_stress_RMS_MPa": 0
+    },
+    {
+      "name": "fixed1s",
+      "free_force_difference_max_N": 3.3505039020997884e-12,
+      "constrained_reaction_difference_max_N": 1.9020239658023437,
+      "constrained_reaction_difference_L2_N": 7.093041384587356,
+      "constrained_resultant_difference_N": [
+        -7.718270467194088e-13,
+        7.19535542259564e-13,
+        3.0242475190789264e-13
+      ],
+      "constrained_moment_difference_Nmm": [
+        -8.029132914089132e-12,
+        -1.2452261444195756e-11,
+        1.63025148935958e-11
+      ],
+      "full_nodal_force_difference_max_N": 1.9020239658023437,
+      "weighted_free_equilibrium_visible_stress_RMS_MPa": 1.29332353655801e-13,
+      "weighted_free_equilibrium_invisible_stress_RMS_MPa": 2.144074622355034
+    },
+    {
+      "name": "fixed4s",
+      "free_force_difference_max_N": 1.33516166872516e-11,
+      "constrained_reaction_difference_max_N": 19.575822599995757,
+      "constrained_reaction_difference_L2_N": 69.05950950534834,
+      "constrained_resultant_difference_N": [
+        -2.6638247163646156e-11,
+        8.542588858517774e-11,
+        9.953460278211423e-11
+      ],
+      "constrained_moment_difference_Nmm": [
+        -3.403037851512636e-10,
+        -9.627854069549358e-10,
+        7.522800160586485e-10
+      ],
+      "full_nodal_force_difference_max_N": 19.575822599995757,
+      "weighted_free_equilibrium_visible_stress_RMS_MPa": 8.139040904462366e-12,
+      "weighted_free_equilibrium_invisible_stress_RMS_MPa": 21.954862905908065
+    },
+    {
+      "name": "fixed16s",
+      "free_force_difference_max_N": 2.77670941795094e-12,
+      "constrained_reaction_difference_max_N": 21.539633975539076,
+      "constrained_reaction_difference_L2_N": 79.66178714178285,
+      "constrained_resultant_difference_N": [
+        -8.526512829121202e-14,
+        -1.9895196601282805e-13,
+        1.7497114868092467e-13
+      ],
+      "constrained_moment_difference_Nmm": [
+        -1.6342482922482304e-13,
+        -1.3358203432289883e-12,
+        -8.526512829121202e-14
+      ],
+      "full_nodal_force_difference_max_N": 21.539633975539076,
+      "weighted_free_equilibrium_visible_stress_RMS_MPa": 7.950052035575408e-14,
+      "weighted_free_equilibrium_invisible_stress_RMS_MPa": 36.72601921671985
+    },
+    {
+      "name": "embedded1",
+      "free_force_difference_max_N": 5.686969016364951e-12,
+      "constrained_reaction_difference_max_N": 0.10544826537514479,
+      "constrained_reaction_difference_L2_N": 0.36224307739700734,
+      "constrained_resultant_difference_N": [
+        -1.0084849622060688e-12,
+        8.843946408543246e-12,
+        7.409864388741028e-12
+      ],
+      "constrained_moment_difference_Nmm": [
+        -4.6506187789674414e-11,
+        -7.923173228618907e-11,
+        9.38313871046148e-11
+      ],
+      "full_nodal_force_difference_max_N": 0.10544826537514479,
+      "weighted_free_equilibrium_visible_stress_RMS_MPa": 7.145673862956489e-13,
+      "weighted_free_equilibrium_invisible_stress_RMS_MPa": 0.16446481531712528
+    },
+    {
+      "name": "embedded5",
+      "free_force_difference_max_N": 4.687002522207884e-12,
+      "constrained_reaction_difference_max_N": 2.791125396164441,
+      "constrained_reaction_difference_L2_N": 7.859260500421255,
+      "constrained_resultant_difference_N": [
+        -4.971134615061601e-12,
+        1.0313305764952929e-11,
+        6.183609180254734e-12
+      ],
+      "constrained_moment_difference_Nmm": [
+        -4.6411763321430044e-11,
+        -8.340084178826146e-11,
+        1.0901679559083277e-10
+      ],
+      "full_nodal_force_difference_max_N": 2.791125396164441,
+      "weighted_free_equilibrium_visible_stress_RMS_MPa": 6.855379569913627e-13,
+      "weighted_free_equilibrium_invisible_stress_RMS_MPa": 11.181648339080548
+    },
+    {
+      "name": "embedded17p5",
+      "free_force_difference_max_N": 3.6133318559450345e-12,
+      "constrained_reaction_difference_max_N": 14.767407984916078,
+      "constrained_reaction_difference_L2_N": 34.73327185783084,
+      "constrained_resultant_difference_N": [
+        -3.839151219153791e-12,
+        1.0827783114564227e-11,
+        9.509726339729241e-12
+      ],
+      "constrained_moment_difference_Nmm": [
+        -5.314149120749789e-11,
+        -1.1456791071395855e-10,
+        9.396927680427325e-11
+      ],
+      "full_nodal_force_difference_max_N": 14.767407984916078,
+      "weighted_free_equilibrium_visible_stress_RMS_MPa": 9.233606313466048e-13,
+      "weighted_free_equilibrium_invisible_stress_RMS_MPa": 13.446864091028768
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "protocol": {
+    "posthoc": true,
+    "trigger": "768-element embedded-1 primary result 17.7332883 MPa lies near the 17.5 MPa numerical criterion",
+    "method": "Equilibrate at 0.0625 s using interpolation of the prescribed temperature table. Compare all completed 768-element methods, preserving the original primary results.",
+    "elements": 768
+  },
+  "reference_solver_work": 39616512.0,
+  "reference_elapsed_s": 185.2232253,
+  "cases": [
+    {
+      "method": "reference",
+      "max_error_to_dt00625_MPa": 3.0858099757697346,
+      "RMSE_to_dt00625_MPa": 0.3824617333547044,
+      "finer_17p5_pass": true
+    },
+    {
+      "method": "fixed05s",
+      "max_error_to_dt00625_MPa": 7.14150384477071,
+      "RMSE_to_dt00625_MPa": 0.8624215756853724,
+      "finer_17p5_pass": true
+    },
+    {
+      "method": "embedded1",
+      "max_error_to_dt00625_MPa": 18.40251972298843,
+      "RMSE_to_dt00625_MPa": 0.6660938873957273,
+      "finer_17p5_pass": false
+    },
+    {
+      "method": "embedded5",
+      "max_error_to_dt00625_MPa": 18.407096932885153,
+      "RMSE_to_dt00625_MPa": 0.6959855318026612,
+      "finer_17p5_pass": false
+    }
+  ]
+}

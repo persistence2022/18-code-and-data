@@ -1,0 +1,23 @@
+{
+  "frozen_protocol_sha256": "b04d1af40fad40ada8586ad2a4fbd3d5aa08ae9324a8182833d8c99ac93d8088",
+  "dependencies": {
+    "s2_config_m": "8a754dfe6a3d52df3b275d020c81e9be9b045c287c3b5811e78d8c0a86eeb998",
+    "s2_scenarios_m": "b54a6f86ea9484f3a6ca590347b9dd166492e8dc8b0ee61ea072e156f57b62e3",
+    "ext_controller_methods_m": "affac9cf72ad9d92e6b3eebbd3df89add8712efcc3e64671ca3984efd3a4d0d3",
+    "s2_solve_m": "36795bf38e1ec1149cf5ae82839292d25120ac61a56cb43f04b04a1000f8a914",
+    "s2_json_m": "15ea99361bd423043128d23e04edfd5ec32cf16aabfe3b6762aac2ca860cca67",
+    "freeze_controller_evaluation_m": "4f398f8c40cb9af0d15aeae7df0dff69f7a3f93b2773f24a4547f92ff475f08f",
+    "run_controller_evaluation_m": "c74bd61ea7163bbef8dc9b2785f5a361ddf9f2c4773dfc145f274b85e187dca5",
+    "ext_controller_record_m": "180cffbaaf74d6ecd995ec50ecf34d45efb7756aa18029612fc273a497dd4ca4",
+    "ext_cached_equilibrium_m": "36f794abc2f4e5c17c370b3be215735a575ad2a900512ea03457ec00074c08ff",
+    "ext_solve_m": "891e33df95c9b40ca8b129200adb2fc2d092d46bed446fdd34b23071fe05b26e",
+    "ext_micro_trigger_m": "c4351d745515e4f3e5ff1730472a8215401f9337f2378f7edec7bda3084dc4be",
+    "ext_model_m": "9e010d9a45cd8ed01d36c811177d318074d714159ba9ad7286bd14fb7c459b1d",
+    "ext_quadrature_m": "da08871ca1a1501794a48c7149d40bb0008555826e43853c767df04af1e06df7",
+    "ext_temperature_m": "bc02d20f5670722c7c32fadafb13ad7091f3c6c124e0f75e604a0ca6963aded5",
+    "ext_probe_replay_m": "a7b0d90bafe0ab75a7bf36f2ae94eedcd3a0b601606e8771897a8ae00e7e3e36",
+    "s2_material_m": "f689a0bb190b71a781be3488243e2b1bdba7b2332fc5ea920cd54752548078db",
+    "s2_macro_m": "5fd6dd8665eb6ad2bea1134ba8aed549fe050ca8f31d590076d33f9350049d77",
+    "s2_hash_m": "75fb0d829cc9250b366104f41d520022b20a5a48e5eace995e1619d4e6f035a0"
+  }
+}

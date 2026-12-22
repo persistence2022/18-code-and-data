@@ -1,0 +1,12 @@
+{
+  "actual_thermal_steps": 64,
+  "mechanical_step_checks": 65,
+  "temperature_step_end_max_difference_C": 0.0,
+  "maximum_artificial_internal_energy_ratio": 0.03528171546253914,
+  "released_maximum_nodal_reaction_N": 1.4028590797990385e-11,
+  "global_peak_temperature_C": 1180.4102783203125,
+  "final_temperature_range_C": [
+    36.00015640258789,
+    36.00017166137695
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "name": "three_fibre_rational",
+      "embedded_terminal_indicator_MPa": 0,
+      "fine_terminal_error_MPa": 0.04999999999999996,
+      "difference_from_rational_terminal_stresses_MPa": 4.163336342344337e-17,
+      "whole_history_recovery_error_MPa": 2.7755575615628914e-17,
+      "whole_state_recovery_error_scaled_MPa": 2.7755575615628914e-17,
+      "branch_violation_count": 0,
+      "maximum_branch_violation_MPa": 0,
+      "memoryless_terminal_correction_MPa": 0,
+      "full_history_material_updates": 12,
+      "two_half_history_material_updates": 12,
+      "fine_history_material_updates": 18,
+      "propagation_cost": {
+        "microsteps": 4,
+        "pointwise_derivative_updates": 12,
+        "material_replay_points": 24,
+        "stiffness_solve_factorizations": 4,
+        "condition_diagnostics": 4,
+        "linear_solutions_including_memory_ablation": 8
+      },
+      "admissible_recovery": true
+    },
+    {
+      "name": "three_fibre_scaled",
+      "embedded_terminal_indicator_MPa": 0,
+      "fine_terminal_error_MPa": 63.34841628959278,
+      "difference_from_rational_terminal_stresses_MPa": 5.684341886080802e-14,
+      "whole_history_recovery_error_MPa": 5.684341886080802e-14,
+      "whole_state_recovery_error_scaled_MPa": 5.421010862427522e-14,
+      "branch_violation_count": 0,
+      "maximum_branch_violation_MPa": 0,
+      "memoryless_terminal_correction_MPa": 0,
+      "full_history_material_updates": 12,
+      "two_half_history_material_updates": 12,
+      "fine_history_material_updates": 18,
+      "propagation_cost": {
+        "microsteps": 4,
+        "pointwise_derivative_updates": 12,
+        "material_replay_points": 24,
+        "stiffness_solve_factorizations": 4,
+        "condition_diagnostics": 4,
+        "linear_solutions_including_memory_ablation": 8
+      },
+      "admissible_recovery": true
+    },
+    {
+      "name": "two_fibre_kinematic",
+      "embedded_terminal_indicator_MPa": 0,
+      "fine_terminal_error_MPa": 0.25,
+      "difference_from_rational_terminal_stresses_MPa": 0,
+      "whole_history_recovery_error_MPa": 0.3055555555555557,
+      "whole_state_recovery_error_scaled_MPa": 0.47222222222222243,
+      "branch_violation_count": 8,
+      "maximum_branch_violation_MPa": 0.6666666666666669,
+      "memoryless_terminal_correction_MPa": 0,
+      "full_history_material_updates": 16,
+      "two_half_history_material_updates": 16,
+      "fine_history_material_updates": 30,
+      "propagation_cost": {
+        "microsteps": 8,
+        "pointwise_derivative_updates": 16,
+        "material_replay_points": 32,
+        "stiffness_solve_factorizations": 8,
+        "condition_diagnostics": 8,
+        "linear_solutions_including_memory_ablation": 16
+      },
+      "admissible_recovery": false
+    }
+  ],
+  "scope": "Three-fibre examples with constant hardening and a two-fibre example with kinematic hardening."
+}

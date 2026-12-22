@@ -1,0 +1,431 @@
+{
+  "role": "Twelve model conditions for choosing the equilibrium schedule",
+  "cfg": {
+    "design_id": "quadrature_controller_development",
+    "dt": 0.25,
+    "end_time": 260,
+    "ny": 41,
+    "x": [
+      -1,
+      0,
+      1
+    ],
+    "material": {
+      "E": 200000,
+      "alpha": 1.2E-5,
+      "Tref": 20,
+      "sy0": 350,
+      "softening": 0.0008,
+      "sy_floor": 0.15,
+      "C": 0,
+      "H": 0
+    },
+    "K": 7000,
+    "rhos": [
+      0,
+      0.5,
+      1
+    ],
+    "asymmetries": [
+      0,
+      0.55
+    ],
+    "spacings": [
+      45,
+      70
+    ],
+    "amplitudes": [
+      750,
+      1000,
+      850
+    ],
+    "pulse_duration": 55,
+    "ywidth": [
+      0.35,
+      0.45,
+      0.35
+    ],
+    "xcenter": [
+      -0.6,
+      0,
+      0.6
+    ],
+    "xwidth": 1,
+    "newton_tolerance": 1E-8,
+    "newton_max_iterations": 60,
+    "max_backtracks": 20,
+    "fd_step": 1E-8,
+    "initial_block_steps": 64,
+    "error_threshold": 17.5,
+    "local_tolerances": [
+      1,
+      5,
+      17.5
+    ],
+    "timing_cases": [
+      "S01",
+      "S06",
+      "S12"
+    ],
+    "timing_repeats": 3,
+    "convergence_cases": [
+      "S01",
+      "S06",
+      "S12"
+    ],
+    "spatial_case": "S06",
+    "spatial_ny": [
+      21,
+      41,
+      81
+    ],
+    "reference_dts": [
+      0.5,
+      0.25,
+      0.125,
+      0.0625
+    ],
+    "random_seed": 2.0261115E+7,
+    "units": {
+      "stress": "MPa",
+      "temperature": "degC",
+      "time": "s",
+      "x_y": "normalized dimensionless coordinates",
+      "q": "dimensionless generalized strain",
+      "resultant": "normalized virtual-work resultants in MPa"
+    },
+    "scope": "Normalized axial stress projection with four strain modes.",
+    "independence": "Twelve numerical conditions share a model family.",
+    "primary_decision": "Maximum terminal stress error relative to the 0.25 s reference. The study protocol gives the thresholds.",
+    "methods": [
+      {
+        "name": "reference",
+        "mode": "fixed",
+        "block": 1,
+        "tolerance": null
+      },
+      {
+        "name": "fixed1s",
+        "mode": "fixed",
+        "block": 4,
+        "tolerance": null
+      },
+      {
+        "name": "fixed4s",
+        "mode": "fixed",
+        "block": 16,
+        "tolerance": null
+      },
+      {
+        "name": "fixed16s",
+        "mode": "fixed",
+        "block": 64,
+        "tolerance": null
+      },
+      {
+        "name": "embedded1",
+        "mode": "embedded",
+        "block": 64,
+        "tolerance": 1
+      },
+      {
+        "name": "embedded5",
+        "mode": "embedded",
+        "block": 64,
+        "tolerance": 5
+      },
+      {
+        "name": "embedded17p5",
+        "mode": "embedded",
+        "block": 64,
+        "tolerance": 17.5
+      },
+      {
+        "name": "residual1",
+        "mode": "residual",
+        "block": 64,
+        "tolerance": 1
+      },
+      {
+        "name": "residual5",
+        "mode": "residual",
+        "block": 64,
+        "tolerance": 5
+      },
+      {
+        "name": "residual17p5",
+        "mode": "residual",
+        "block": 64,
+        "tolerance": 17.5
+      },
+      {
+        "name": "endpoint_only",
+        "mode": "endpoint",
+        "block": 64,
+        "tolerance": null
+      }
+    ],
+    "estimator": "Maximum absolute terminal stress difference between a full block and two half blocks starting from the same state. Accept the two-half solution or bisect from the entry state.",
+    "residual_ablation": "Maximum absolute generalized resultant on the candidate path or at the terminal node.",
+    "solver_failure": "Bisect a block after a failed Newton solve. The solver_splits field counts the subdivisions."
+  },
+  "scenarios": [
+    {
+      "id": "S01",
+      "rho": 0,
+      "asymmetry": 0,
+      "spacing": 45
+    },
+    {
+      "id": "S02",
+      "rho": 0,
+      "asymmetry": 0,
+      "spacing": 70
+    },
+    {
+      "id": "S03",
+      "rho": 0,
+      "asymmetry": 0.55,
+      "spacing": 45
+    },
+    {
+      "id": "S04",
+      "rho": 0,
+      "asymmetry": 0.55,
+      "spacing": 70
+    },
+    {
+      "id": "S05",
+      "rho": 0.5,
+      "asymmetry": 0,
+      "spacing": 45
+    },
+    {
+      "id": "S06",
+      "rho": 0.5,
+      "asymmetry": 0,
+      "spacing": 70
+    },
+    {
+      "id": "S07",
+      "rho": 0.5,
+      "asymmetry": 0.55,
+      "spacing": 45
+    },
+    {
+      "id": "S08",
+      "rho": 0.5,
+      "asymmetry": 0.55,
+      "spacing": 70
+    },
+    {
+      "id": "S09",
+      "rho": 1,
+      "asymmetry": 0,
+      "spacing": 45
+    },
+    {
+      "id": "S10",
+      "rho": 1,
+      "asymmetry": 0,
+      "spacing": 70
+    },
+    {
+      "id": "S11",
+      "rho": 1,
+      "asymmetry": 0.55,
+      "spacing": 45
+    },
+    {
+      "id": "S12",
+      "rho": 1,
+      "asymmetry": 0.55,
+      "spacing": 70
+    }
+  ],
+  "methods": [
+    {
+      "name": "reference",
+      "mode": "fixed",
+      "block": 1,
+      "tolerance": null
+    },
+    {
+      "name": "fixed0p5s",
+      "mode": "fixed",
+      "block": 2,
+      "tolerance": null
+    },
+    {
+      "name": "fixed1s",
+      "mode": "fixed",
+      "block": 4,
+      "tolerance": null
+    },
+    {
+      "name": "fixed2s",
+      "mode": "fixed",
+      "block": 8,
+      "tolerance": null
+    },
+    {
+      "name": "fixed4s",
+      "mode": "fixed",
+      "block": 16,
+      "tolerance": null
+    },
+    {
+      "name": "fixed8s",
+      "mode": "fixed",
+      "block": 32,
+      "tolerance": null
+    },
+    {
+      "name": "fixed16s",
+      "mode": "fixed",
+      "block": 64,
+      "tolerance": null
+    },
+    {
+      "name": "embedded0p1",
+      "mode": "embedded",
+      "block": 64,
+      "tolerance": 0.1
+    },
+    {
+      "name": "embedded0p5",
+      "mode": "embedded",
+      "block": 64,
+      "tolerance": 0.5
+    },
+    {
+      "name": "embedded1",
+      "mode": "embedded",
+      "block": 64,
+      "tolerance": 1
+    },
+    {
+      "name": "embedded2",
+      "mode": "embedded",
+      "block": 64,
+      "tolerance": 2
+    },
+    {
+      "name": "embedded5",
+      "mode": "embedded",
+      "block": 64,
+      "tolerance": 5
+    },
+    {
+      "name": "embedded10",
+      "mode": "embedded",
+      "block": 64,
+      "tolerance": 10
+    },
+    {
+      "name": "embedded17p5",
+      "mode": "embedded",
+      "block": 64,
+      "tolerance": 17.5
+    },
+    {
+      "name": "residual0p1",
+      "mode": "residual",
+      "block": 64,
+      "tolerance": 0.1
+    },
+    {
+      "name": "residual0p5",
+      "mode": "residual",
+      "block": 64,
+      "tolerance": 0.5
+    },
+    {
+      "name": "residual1",
+      "mode": "residual",
+      "block": 64,
+      "tolerance": 1
+    },
+    {
+      "name": "residual2",
+      "mode": "residual",
+      "block": 64,
+      "tolerance": 2
+    },
+    {
+      "name": "residual5",
+      "mode": "residual",
+      "block": 64,
+      "tolerance": 5
+    },
+    {
+      "name": "residual10",
+      "mode": "residual",
+      "block": 64,
+      "tolerance": 10
+    },
+    {
+      "name": "residual17p5",
+      "mode": "residual",
+      "block": 64,
+      "tolerance": 17.5
+    },
+    {
+      "name": "micro_trigger0p1",
+      "mode": "micro_trigger",
+      "block": 64,
+      "tolerance": 0.1
+    },
+    {
+      "name": "micro_trigger0p5",
+      "mode": "micro_trigger",
+      "block": 64,
+      "tolerance": 0.5
+    },
+    {
+      "name": "micro_trigger1",
+      "mode": "micro_trigger",
+      "block": 64,
+      "tolerance": 1
+    },
+    {
+      "name": "micro_trigger2",
+      "mode": "micro_trigger",
+      "block": 64,
+      "tolerance": 2
+    },
+    {
+      "name": "micro_trigger5",
+      "mode": "micro_trigger",
+      "block": 64,
+      "tolerance": 5
+    },
+    {
+      "name": "micro_trigger10",
+      "mode": "micro_trigger",
+      "block": 64,
+      "tolerance": 10
+    },
+    {
+      "name": "micro_trigger17p5",
+      "mode": "micro_trigger",
+      "block": 64,
+      "tolerance": 17.5
+    }
+  ],
+  "quadrature": "gauss",
+  "nx": 17,
+  "ny": 161,
+  "probes": [
+    31,
+    101
+  ],
+  "targets_MPa": [
+    1,
+    5,
+    17.5
+  ],
+  "selection": "For each family and target choose the setting with smallest total material point updates among settings whose maximum error over every development case and both quadrature and common physical probe locations is at most the target. The method is marked ineligible if no setting satisfies the target. Ties break by method order.",
+  "runtime_scope": "Complete calculation includes initialization and all rejected work. Probe replay is separate evaluation cost. Point update counts refer to the four-mode model.",
+  "source_partition": "The development conditions determine the candidate settings."
+}

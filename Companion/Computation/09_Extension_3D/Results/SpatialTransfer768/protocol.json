@@ -1,0 +1,15 @@
+{
+  "posthoc_spatial_transfer": true,
+  "preselected_case": "C6000/H1000 clamped x=-12 face",
+  "elements": 768,
+  "integration_points": 6144,
+  "microstep_s": 0.125,
+  "temperature": "The nodal field is evaluated at 0.25 s spacing on the finer mesh and interpolated for all methods.",
+  "comparison": "The error compares two stress fields on the same mesh with a 0.125 s equilibrium reference.",
+  "methods": [
+    "reference",
+    "fixed05s",
+    "embedded1",
+    "embedded5"
+  ]
+}

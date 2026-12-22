@@ -1,0 +1,76 @@
+{
+  "hardening_C_H_MPa": [
+    [
+      7000,
+      0
+    ],
+    [
+      6000,
+      1000
+    ],
+    [
+      0,
+      7000
+    ]
+  ],
+  "constraints": [
+    "clamped_face",
+    "rigid_modes_only"
+  ],
+  "methods": [
+    "reference",
+    "fixed05s",
+    "fixed1s",
+    "fixed4s",
+    "fixed16s",
+    "embedded1",
+    "embedded5",
+    "embedded17p5",
+    "fixed",
+    "fixed",
+    "fixed",
+    "fixed",
+    "fixed",
+    "embedded",
+    "embedded",
+    "embedded",
+    1,
+    4,
+    8,
+    32,
+    128,
+    128,
+    128,
+    128,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    17.5
+  ],
+  "microstep_s": 0.125,
+  "same_temperature_definition": "Original .25s nodal temperature table interpolated piecewise-linearly. Identical for all six scenarios and all methods. No thermal amplitude, spatial field or temporal knots tuned.",
+  "clamped_definition": "All three translations on x=-12 face fixed",
+  "rigid_modes_definition": "At (-12,-6,0) constrain U1 U2 U3; at (12,-6,0) constrain U2 U3; at (-12,6,0) constrain U3. Remaining DOFs free, external force zero.",
+  "primary_metric": "Maximum terminal physical component error on the same mesh relative to equilibrium at 0.125 s spacing. The numerical threshold is 17.5 MPa.",
+  "secondary_metrics": [
+    "six-component final stress RMSE",
+    "maximum fine-time path stress difference",
+    "plastic state and displacement differences",
+    "committed anchors and genuine rejections",
+    "all solver constitutive updates including discarded trials",
+    "free equilibrium and constrained reaction differences"
+  ],
+  "critical_comparisons": [
+    "Total hardening modulus of 7000 MPa with a common monotonic uniaxial tangent",
+    "Two essential boundary conditions on each material split",
+    "Fixed 0.5 s and three embedded thresholds"
+  ],
+  "development_bridge": "The clamped mixed case is shared with the 0.25 s development series.",
+  "independence": "Six numerical conditions share one geometry and temperature family.",
+  "reference_followup": "Refine the kinematic case with rigid modes suppressed and the clamped isotropic case to 0.0625 s. Also refine each case within 3 MPa of 17.5 MPa. The temperature table is linearly interpolated.",
+  "timing": "Wall time on a shared workstation."
+}

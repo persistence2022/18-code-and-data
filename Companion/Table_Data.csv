@@ -1,0 +1,34 @@
+table,action,data
+Table 1,native-blocks,Computation/09_Extension_3D/Results/Controller96/native_existing96_comparison.json | Computation/09_Extension_3D/Results/TimeRefinement/native_dt0125_comparison.json | Computation/04_Abaqus/Runs/Benchmark/solid_ref_snapshots.csv | Computation/04_Abaqus/Runs/Benchmark/solid_ref_selected_history.csv | Computation/04_Abaqus/Runs/Benchmark/solid_ref_final_nodes.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_snapshots.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_selected_history.csv | Computation/04_Abaqus/Runs/Benchmark/solid_refined_dt_final_nodes.csv
+Table 2,DecisionStudy/decisions.py,DecisionStudy/results/thresholds.csv
+Table 3,Outputs/compare.py | Outputs/summary.py,Outputs/results/medians.csv | Outputs/results/radii.csv
+Table S1,scalar-study,reduced_validation/condition_matrix.csv | Computation/11_Extension_Control/results/development/protocol.json | Computation/11_Extension_Control/results/evaluation/frozen_protocol.json
+Table S2,scalar-selection,Computation/11_Extension_Control/results/development/selected_settings.csv | Computation/11_Extension_Control/results/development/all_metrics.csv
+Table S3,frozen-control,Computation/11_Extension_Control/results/evaluation/all_metrics.csv | Computation/11_Extension_Control/results/evaluation/timing_repeats.csv | Computation/11_Extension_Control/results/method_summary.csv
+Table S4,scalar-study,Computation/11_Extension_Control/results/evaluation/reference_audit.csv | reduced_validation/reference_checks.csv
+Table S5,scalar-sensitivity,Computation/11_Extension_Control/results/posthoc/time_reference_refinement.csv | reduced_validation/local_time_refinement.csv
+Table S6,weld,weld_data/W01_Process_Parameters.csv | Computation/12_Extension_Weld/Runs/S550_Element_Order/source_config.json | Computation/13_Extension_Second_Geometry/Results/model_meta.json | Portable_Weld_Replay/cases.json
+Table S7,weld,weld_data/W02_Material_Input.csv | weld_data/W03_Hardening_Parameters.csv | Computation/thick_plate_study/data/material_wang_fig5.csv | Computation/12_Extension_Weld/Runs/S550_Element_Order/source_config.json
+Table S8,weld,weld_data/W04_Mesh_And_Schedule.csv | Computation/12_Extension_Weld/Runs/S550_Element_Order/source_mesh.json | Computation/13_Extension_Second_Geometry/Results/mesh.json | Portable_Weld_Replay/cases.json
+Table S9,fields,weld_data/W05_Observation_Paths.csv | Computation/thick_plate_study/data/exp_wang_surface_stress.csv | Computation/13_Extension_Second_Geometry/Data/exp_10mm_surface_stress.csv
+Table S10,fields,weld_data/W06_Element_Order_Path_Metrics.csv | Computation/12_Extension_Weld/Results/path_metrics.csv | Computation/12_Extension_Weld/Results/all_observation_comparisons.csv
+Table S11,fields,weld_data/W07_Temperature_Selection.csv | Computation/13_Extension_Second_Geometry/Calibration/sampled_objectives.csv | Computation/13_Extension_Second_Geometry/Calibration/Comparison/thermal_group_metrics.csv | Computation/13_Extension_Second_Geometry/Calibration/selected_case.json
+Table S12,fields,weld_data/W08_Thermocouple_Support_And_Error.csv | Computation/13_Extension_Second_Geometry/Calibration/Comparison/thermal_metrics.csv | Computation/13_Extension_Second_Geometry/Results/thermal_comparison_metrics.csv
+Table S13,fields,weld_data/W11_Source_Scale_Conditions.csv | Computation/13_Extension_Second_Geometry/Source_Scale_Study/Comparison/thermal_metrics.csv | Computation/13_Extension_Second_Geometry/Source_Scale_Study/Comparison/condition_summary.csv | Computation/13_Extension_Second_Geometry/Source_Scale_Study/Comparison/per_pass_energy.csv
+Table S14,fields,weld_data/W12_Source_Scale_Pass_Peaks.csv | Computation/13_Extension_Second_Geometry/Source_Scale_Study/Comparison/pass_peaks.csv | Computation/13_Extension_Second_Geometry/Source_Scale_Study/Comparison/threshold_volumes.csv
+Table S15,sampling,Computation/13_Extension_Second_Geometry/Source_Scale_Study/Mechanical_Contrast/Sampling/sampling_contrasts.csv
+Table S16,fields,weld_data/W16_Expansion_All_Path_Metrics.csv | Computation/14_Extension_Physical_Assumptions/Results/all_path_metrics.csv | Computation/14_Extension_Physical_Assumptions/Results/all_observation_comparisons.csv
+Table S17,weld,weld_data/W18_Original_Absolute_Balance_Checks.csv | Computation/15_Extension_Table_Contact/Runs/Table_Contact/table_C3D8_contact_audit.json | Enclosure/Complement/Results/support_equilibrium.csv
+Table S18,fields,weld_data/W17_Support_Pooled_Metrics.csv | Computation/15_Extension_Table_Contact/Results/Additional_Gravity_Control/pooled_metrics.csv | Computation/15_Extension_Table_Contact/Results/pooled_metrics.csv | Computation/15_Extension_Table_Contact/Results/all_path_metrics.csv
+Table S19,intervals,Enclosure/Results/decisions.csv | Enclosure/enclosure_problem.m | Enclosure/Complement/Results/Work.csv
+Table S20,history-summary,Enclosure/Complement/Results/Resolution.csv | Enclosure/Complement/Results/Intervals.csv
+Table S21,transport-stalls,Enclosure/Complement/Results/CarrySummary.csv | Enclosure/Complement/Results/CarryLine.csv
+Table S22,deposition-control,Enclosure/Complement/Results/PlateEconomy.csv | Enclosure/Complement/Results/PlateJudgments.csv | Enclosure/Complement/Results/PlateWork.csv
+Table S23,weld-bridge,Enclosure/Complement/Results/NativeComparison.csv | Enclosure/Complement/Results/WeldChecks.csv | Enclosure/Complement/Results/Work.csv
+Table S24,history-summary,Enclosure/Complement/Results/PointEstimates.csv | Enclosure/Complement/Results/Transport.csv
+Table S25,history-summary,Enclosure/Complement/Results/BlendSummary.csv | Enclosure/Complement/Results/BlendLimits.csv
+Table S26,weld-observations,Enclosure/Complement/Results/support_equilibrium.csv | Enclosure/Complement/Results/ContactBalances.csv
+Table S27,history-summary,Enclosure/Complement/Results/FootprintBounds.csv | Enclosure/Complement/Results/FootprintSlopes.csv
+Table S28,DecisionStudy/decisions.py,DecisionStudy/results/surface_summary.csv | DecisionStudy/results/surface_points.csv
+Table S29,Strip/strip.py,Strip/results/intervals.csv | Strip/results/work.csv
+Table S30,Outputs/compare.py | Outputs/summary.py,Outputs/results/decisions.csv | Outputs/results/bounds.csv

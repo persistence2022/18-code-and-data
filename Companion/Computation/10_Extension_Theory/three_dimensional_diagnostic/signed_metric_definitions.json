@@ -1,0 +1,11 @@
+{
+  "weight": "Positive integration-point volumes normalized by their sum",
+  "tensor_norm": "Square root of the volume-weighted mean of the squared Mandel norms.",
+  "signed_projection": "Weighted source inner product with the total correction divided by the correction norm in MPa.",
+  "projection_coefficient": "Weighted source inner product with the total correction divided by its squared norm. The signed coefficients sum to one.",
+  "component_order": "11,22,33,12,13,23. Divide Mandel shear stresses by the square root of two.",
+  "analysis_role": "Reference-assisted algebraic decomposition",
+  "direction_floor_MPa": 5.21540641784668E-6,
+  "direction": "The norm of each vector used as a direction must exceed the floor. Undefined directions are missing. Figure 7 uses the linear, activity change and shared plastic terms.",
+  "error_sign": "The correction is reference minus supplied stress. The stress error has the opposite sign."
+}

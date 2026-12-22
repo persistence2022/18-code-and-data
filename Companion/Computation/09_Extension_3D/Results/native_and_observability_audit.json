@@ -1,0 +1,89 @@
+{
+  "uniaxial": {
+    "job": "extension_uniaxial",
+    "final_stress_max_MPa": 3.361101107657305e-06,
+    "final_stress_RMSE_MPa": 1.3721637232617291e-06,
+    "final_U_max_vector_mm": 7.869547963223096e-12,
+    "final_PE_max": 5.692688161140769e-11,
+    "final_PEEQ_max": 7.06218864637842e-10,
+    "final_deviatoric_backstress_max_MPa": 2.379537846763924e-07,
+    "selected_history_stress_max_MPa": 1.518507525588575e-05,
+    "selected_history_rows": 1032,
+    "scope": "Independent MATLAB global FE compared to native Abaqus with identical mesh, nodal temperatures, material, constraints and fine equilibrium times."
+  },
+  "body24": {
+    "job": "extension_native24",
+    "final_stress_max_MPa": 8.082992195568295e-07,
+    "final_stress_RMSE_MPa": 5.5607348839053766e-08,
+    "final_U_max_vector_mm": 1.4530128763429751e-11,
+    "final_PE_max": 7.1111073301523275e-12,
+    "final_PEEQ_max": 5.614790126980476e-12,
+    "final_deviatoric_backstress_max_MPa": 2.1925171234116192e-08,
+    "selected_history_stress_max_MPa": 1.4985537745815236e-05,
+    "selected_history_rows": 1928,
+    "scope": "Independent MATLAB global FE compared to native Abaqus with identical mesh, nodal temperatures, material, constraints and fine equilibrium times."
+  },
+  "observability": [
+    {
+      "name": "reference",
+      "final_free_equilibrium_difference_N": 0,
+      "final_weighted_visible_stress_RMS_MPa": 0,
+      "final_weighted_self_stress_RMS_MPa": 0,
+      "full_history_max_free_residual_N": 9.889530971918248e-09,
+      "max_final_stress_difference_MPa": 0
+    },
+    {
+      "name": "fixed1s",
+      "final_free_equilibrium_difference_N": 3.3505039020997884e-12,
+      "final_weighted_visible_stress_RMS_MPa": 1.29332353655801e-13,
+      "final_weighted_self_stress_RMS_MPa": 2.144074622355034,
+      "full_history_max_free_residual_N": 418.5766203991701,
+      "max_final_stress_difference_MPa": 19.112530435364988
+    },
+    {
+      "name": "fixed4s",
+      "final_free_equilibrium_difference_N": 1.33516166872516e-11,
+      "final_weighted_visible_stress_RMS_MPa": 8.139040904462366e-12,
+      "final_weighted_self_stress_RMS_MPa": 21.954862905908065,
+      "full_history_max_free_residual_N": 4919.998856974274,
+      "max_final_stress_difference_MPa": 149.11193020931321
+    },
+    {
+      "name": "fixed16s",
+      "final_free_equilibrium_difference_N": 2.77670941795094e-12,
+      "final_weighted_visible_stress_RMS_MPa": 7.950052035575408e-14,
+      "final_weighted_self_stress_RMS_MPa": 36.72601921671985,
+      "full_history_max_free_residual_N": 14154.986861534311,
+      "max_final_stress_difference_MPa": 261.6815504278617
+    },
+    {
+      "name": "embedded1",
+      "final_free_equilibrium_difference_N": 5.686969016364951e-12,
+      "final_weighted_visible_stress_RMS_MPa": 7.145673862956489e-13,
+      "final_weighted_self_stress_RMS_MPa": 0.16446481531712528,
+      "full_history_max_free_residual_N": 2233.6780024063373,
+      "max_final_stress_difference_MPa": 4.400894938055956
+    },
+    {
+      "name": "embedded5",
+      "final_free_equilibrium_difference_N": 4.687002522207884e-12,
+      "final_weighted_visible_stress_RMS_MPa": 6.855379569913627e-13,
+      "final_weighted_self_stress_RMS_MPa": 11.181648339080548,
+      "full_history_max_free_residual_N": 6539.888133134035,
+      "max_final_stress_difference_MPa": 146.99687253472294
+    },
+    {
+      "name": "embedded17p5",
+      "final_free_equilibrium_difference_N": 3.6133318559450345e-12,
+      "final_weighted_visible_stress_RMS_MPa": 9.233606313466048e-13,
+      "final_weighted_self_stress_RMS_MPa": 13.446864091028768,
+      "full_history_max_free_residual_N": 6539.888133134034,
+      "max_final_stress_difference_MPa": 147.0321538362216
+    }
+  ],
+  "free_dofs": 504,
+  "stress_components": 4608,
+  "equilibrium_rank": 504,
+  "self_equilibrium_dimension": 4104,
+  "interpretation": "Free-node equilibrium uses normalized volume weights in Mandel coordinates. The constrained nodal reactions are separate observables."
+}

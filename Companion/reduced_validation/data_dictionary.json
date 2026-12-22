@@ -1,0 +1,98 @@
+{
+  "scenario": {
+    "description": "Deterministic input condition V01 to V12. Physical equivalence classes are given separately.",
+    "unit": "identifier"
+  },
+  "rho": {
+    "description": "Isotropic fraction of the fixed total hardening modulus 7000 MPa. H = rho * 7000 and C = (1-rho) * 7000.",
+    "unit": "dimensionless"
+  },
+  "asymmetry": {
+    "description": "Normalized transverse offset a. The three source centers are -a, 0 and a.",
+    "unit": "dimensionless"
+  },
+  "spacing_s": {
+    "description": "Start-to-start spacing of consecutive thermal pulses.",
+    "unit": "s"
+  },
+  "method": {
+    "description": "Actual method setting. E, R and M thresholds have different definitions.",
+    "unit": "identifier"
+  },
+  "family": {
+    "description": "Fixed-anchor, embedded terminal-stress, internal-resultant or microstep-trigger algorithm family. The local-node reference belongs to fixed.",
+    "unit": "category"
+  },
+  "quadrature_max_MPa": {
+    "description": "Maximum absolute terminal stress difference at integration points against the same-condition local-node reference.",
+    "unit": "MPa"
+  },
+  "quadrature_RMSE_MPa": {
+    "description": "Terminal stress root-mean-square difference at integration points using normalized quadrature weights.",
+    "unit": "MPa"
+  },
+  "probe_max_MPa": {
+    "description": "Maximum absolute terminal stress difference at common physical probes after constitutive replay.",
+    "unit": "MPa"
+  },
+  "probe_RMSE_MPa": {
+    "description": "Terminal stress root-mean-square difference at common physical probes using normalized trapezoidal weights.",
+    "unit": "MPa"
+  },
+  "primary_max_MPa": {
+    "description": "Maximum absolute terminal stress difference on the union of quadrature and common probe points against the same-quadrature 0.25 s equilibrium reference.",
+    "unit": "MPa"
+  },
+  "ep_max_error": {
+    "description": "Maximum absolute terminal signed plastic-strain difference at integration points.",
+    "unit": "dimensionless strain"
+  },
+  "p_max_error": {
+    "description": "Maximum absolute terminal accumulated plastic-strain difference at integration points.",
+    "unit": "dimensionless strain"
+  },
+  "b_max_error_MPa": {
+    "description": "Maximum absolute terminal backstress difference at integration points.",
+    "unit": "MPa"
+  },
+  "point_updates": {
+    "description": "Solution material-point increments summed across every constitutive call, including rejected and discarded work. Excludes the 3757200-update physical-probe replay.",
+    "unit": "count"
+  },
+  "calls": {
+    "description": "Invocations of the history integration and tangent routine across all material points, including unsuccessful trial candidates. Each call may traverse a different number of local increments.",
+    "unit": "count"
+  },
+  "anchors": {
+    "description": "Committed nodes satisfying exact resultant tolerance, excluding initial node. Not a count of attempted solves.",
+    "unit": "count"
+  },
+  "rejected": {
+    "description": "Interval algorithms count split candidate intervals. Microstep-trigger algorithms count rejected line-search trials. These branch-specific events must not be pooled as a common rejection frequency.",
+    "unit": "branch-specific count"
+  },
+  "solver_splits": {
+    "description": "Splits caused by a failed interval endpoint solve. Microstep-trigger implementation records zero because failed local solves terminate.",
+    "unit": "count"
+  },
+  "max_path_resultant_MPa": {
+    "description": "Maximum absolute component of the normalized assembled resultant over the complete committed path, including intermediate non-anchor local nodes.",
+    "unit": "MPa"
+  },
+  "terminal_resultant_MPa": {
+    "description": "Maximum absolute component of the normalized assembled resultant at the terminal node.",
+    "unit": "MPa"
+  },
+  "complete_seconds": {
+    "description": "Solver initialization and all calculation work through committed solution histories. Excludes model construction, probe replay and file saving.",
+    "unit": "s"
+  },
+  "solver_loop_seconds": {
+    "description": "Nested solver-loop timer after initialization.",
+    "unit": "s"
+  },
+  "probe_seconds": {
+    "description": "Constitutive loop of common-probe replay. Probe geometry and temperature construction precede this timer.",
+    "unit": "s"
+  }
+}

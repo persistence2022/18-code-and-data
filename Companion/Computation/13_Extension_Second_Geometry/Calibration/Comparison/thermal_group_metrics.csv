@@ -1,0 +1,7 @@
+method,curve_group,curves,equal_curve_RMSE_C
+Frozen transfer,fit,2,29.4276952039082
+Frozen transfer,outside_fit,8,31.4531676118529
+Frozen transfer,all,10,31.0586421348113
+Temperature calibration,fit,2,9.76392976432858
+Temperature calibration,outside_fit,8,16.3968858261335
+Temperature calibration,all,10,15.3020638060608

@@ -1,0 +1,8 @@
+{
+  "full_root_same_entry_fine_stress_difference_MPa": 125.88043110109359,
+  "accepted_two_half_same_entry_fine_stress_difference_MPa": 123.47982511675156,
+  "full_vs_accepted_two_half_difference_MPa": 2.400605984342036,
+  "minimum_relative_symmetric_eigenvalue_on_sampled_line": 2.5835844959739278e-05,
+  "maximum_relative_antisymmetry_on_sampled_line": 4.0286401877412364e-05,
+  "additional_offline_constitutive_updates": 3522048.0
+}

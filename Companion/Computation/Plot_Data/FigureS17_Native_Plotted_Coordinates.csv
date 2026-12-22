@@ -1,0 +1,80 @@
+panel,object_type,object_index,display_name,point_index,x,y
+(d),line,1,Temperature calibration,1,10,30.0789516918896
+(d),line,1,Temperature calibration,2,30,9.7714004085026
+(d),line,1,Temperature calibration,3,50,9.08441836365674
+(d),line,1,Temperature calibration,4,70,7.23655773213063
+(d),line,1,Temperature calibration,5,90,6.36796282899831
+(d),line,2,Frozen transfer,1,10,54.3785879164567
+(d),line,2,Frozen transfer,2,30,29.4610611566402
+(d),line,2,Frozen transfer,3,50,23.4472940230227
+(d),line,2,Frozen transfer,4,70,17.3513648532378
+(d),line,2,Frozen transfer,5,90,12.8576134877517
+(d),line,3,Symmetry floor,1,10,4.60988080934658
+(d),line,3,Symmetry floor,2,30,6.32839681108272
+(d),line,3,Symmetry floor,3,50,5.86168657026717
+(d),line,3,Symmetry floor,4,70,0.878724643439978
+(d),line,3,Symmetry floor,5,90,1.82169232623869
+(c),line,1,,1,1,38.7459032025003
+(c),line,1,,2,2,38.8750552723872
+(c),line,1,,3,3,64.1822793585152
+(c),line,1,,4,4,59.5105918330461
+(c),line,2,,1,1,39.8034309915418
+(c),line,2,,2,2,37.2600386316456
+(c),line,2,,3,3,67.8339201953232
+(c),line,2,,4,4,63.1890206071635
+(b),line,1,Temperature calibration,1,1,31.1176181168112
+(b),line,1,Temperature calibration,2,2,28.8440507635616
+(b),line,1,Temperature calibration,3,3,11.4092584105747
+(b),line,1,Temperature calibration,4,4,7.77801204718882
+(b),line,1,Temperature calibration,5,5,11.9322859628325
+(b),line,1,Temperature calibration,6,6,4.74042766132933
+(b),line,1,Temperature calibration,7,7,7.88638779356422
+(b),line,1,Temperature calibration,8,8,6.51652642164439
+(b),line,1,Temperature calibration,9,9,7.76547539376985
+(b),line,1,Temperature calibration,10,10,4.55670459988765
+(b),line,2,Frozen transfer,1,1,56.1418060390771
+(b),line,2,Frozen transfer,2,2,52.2716594073863
+(b),line,2,Frozen transfer,3,3,30.1789204461121
+(b),line,2,Frozen transfer,4,4,28.656783677438
+(b),line,2,Frozen transfer,5,5,27.498039501296
+(b),line,2,Frozen transfer,6,6,18.4926211732565
+(b),line,2,Frozen transfer,7,7,17.986688301895
+(b),line,2,Frozen transfer,8,8,16.6764108432
+(b),line,2,Frozen transfer,9,9,14.370557017287
+(b),line,2,Frozen transfer,10,10,11.1323628257044
+(a),patch,1,,1,2.5,2.5
+(a),patch,1,,2,3.5,2.5
+(a),patch,1,,3,3.5,3.5
+(a),patch,1,,4,2.5,3.5
+(a),patch,2,,1,1.5,2.5
+(a),patch,2,,2,2.5,2.5
+(a),patch,2,,3,2.5,3.5
+(a),patch,2,,4,1.5,3.5
+(a),patch,3,,1,0.5,2.5
+(a),patch,3,,2,1.5,2.5
+(a),patch,3,,3,1.5,3.5
+(a),patch,3,,4,0.5,3.5
+(a),patch,4,,1,2.5,1.5
+(a),patch,4,,2,3.5,1.5
+(a),patch,4,,3,3.5,2.5
+(a),patch,4,,4,2.5,2.5
+(a),patch,5,,1,1.5,1.5
+(a),patch,5,,2,2.5,1.5
+(a),patch,5,,3,2.5,2.5
+(a),patch,5,,4,1.5,2.5
+(a),patch,6,,1,0.5,1.5
+(a),patch,6,,2,1.5,1.5
+(a),patch,6,,3,1.5,2.5
+(a),patch,6,,4,0.5,2.5
+(a),patch,7,,1,2.5,0.5
+(a),patch,7,,2,3.5,0.5
+(a),patch,7,,3,3.5,1.5
+(a),patch,7,,4,2.5,1.5
+(a),patch,8,,1,1.5,0.5
+(a),patch,8,,2,2.5,0.5
+(a),patch,8,,3,2.5,1.5
+(a),patch,8,,4,1.5,1.5
+(a),patch,9,,1,0.5,0.5
+(a),patch,9,,2,1.5,0.5
+(a),patch,9,,3,1.5,1.5
+(a),patch,9,,4,0.5,1.5

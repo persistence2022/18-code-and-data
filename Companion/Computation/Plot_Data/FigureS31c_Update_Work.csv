@@ -1,0 +1,13 @@
+scenario,method,solver_update_ratio
+broader_lower_peak,fixed05s,1.097605893186
+broader_lower_peak,embedded1,10.6896869244936
+broader_lower_peak,embedded5,9.80110497237569
+broader_lower_peak,event1,11.8747697974217
+broader_lower_peak,event5,9.9060773480663
+broader_lower_peak,cached_newton,1.93001841620626
+narrower_reversed_pass,fixed05s,1.09293089753773
+narrower_reversed_pass,embedded1,13.8840349483717
+narrower_reversed_pass,embedded5,12.4138204924543
+narrower_reversed_pass,event1,13.7291501191422
+narrower_reversed_pass,event5,12.0111199364575
+narrower_reversed_pass,cached_newton,2.4241461477363

@@ -1,0 +1,9 @@
+{
+  "development_only": true,
+  "source": "Stationary-hold development cases",
+  "algorithm": "Detect maximal exactly constant full temperature fields, finish the preceding active segment with a true equilibrium anchor, copy the complete state through the constant interval, and restart the same embedded strategy in each nonconstant segment using local time indices. No fine reference enters event detection.",
+  "tolerances_MPa": [
+    1,
+    5
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "role": "Reference sensitivity and equivalent histories",
+  "cases_with_failed_time_reference": [
+    "V04",
+    "V10"
+  ],
+  "time_steps": [
+    0.25,
+    0.125,
+    0.0625,
+    0.03125
+  ],
+  "comparison": "Use the finest temporal reference for conditions outside the time thresholds. Evaluate the stored predictions against both references.",
+  "equivalent_pairs": [
+    [
+      2,
+      3
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      11,
+      12
+    ]
+  ],
+  "equivalence": "The 55 s pulses are separated by 60 s or 85 s between starts. Constitutive response is rate independent. Coarse anchors can fall at different phases of the two histories.",
+  "reference_agreement_tolerance_MPa": 1E-8
+}

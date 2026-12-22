@@ -1,0 +1,15 @@
+{
+  "job": "solid_refined_dt",
+  "final_stress_max_MPa": 1.04139562608907e-05,
+  "final_stress_RMSE_MPa": 9.8660696125947e-07,
+  "final_U_max_vector_mm": 1.81437390580951e-09,
+  "final_PE_max": 1.14215969581472e-10,
+  "final_PEEQ_max": 2.30795243159887e-10,
+  "final_deviatoric_backstress_max_MPa": 8.27129904124035e-07,
+  "selected_history_stress_max_MPa": 1.52498718080096e-05,
+  "selected_history_rows": 3848.0,
+  "stress_tolerance_MPa": 0.01,
+  "displacement_tolerance_mm": 1e-06,
+  "plastic_strain_tolerance": 1e-07,
+  "backstress_tolerance_MPa": 0.01
+}

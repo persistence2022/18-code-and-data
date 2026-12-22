@@ -1,0 +1,7 @@
+{
+  "temperature_step_end_max_difference_C": 0.0,
+  "active_element_validation_passed": true,
+  "steps": 65,
+  "released_net_force_N": 2.480032835621565e-10,
+  "released_net_moment_Nmm": 4.983656748150642e-09
+}

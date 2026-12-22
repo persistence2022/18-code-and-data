@@ -1,0 +1,6 @@
+﻿quantity,value,unit
+local_defect_max_MPa,123.479825116752,MPa
+inherited_effect_max_MPa,0.229964390985543,MPa
+linear_term_terminal_max_MPa,7.632384274284211,MPa
+actual_terminal_max_MPa,146.99687253472263,MPa
+complete_reconstruction_max_discrepancy_MPa,1.0457057442181394e-10,MPa

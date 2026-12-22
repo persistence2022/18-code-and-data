@@ -1,0 +1,13 @@
+{
+  "direction_floor_MPa": 5.21540641784668E-6,
+  "metric": "Normalized volume weights on all six Mandel entries. Directions require both norms above the floor.",
+  "posthoc_mechanism_diagnostic": true,
+  "methods": [
+    "embedded5",
+    "embedded1"
+  ],
+  "coverage": "Every accepted macro candidate with recorded entry U and all 13 material states",
+  "comparison": "Offline equilibrium at every original local thermal step from the same actual entry",
+  "identity": "actual-reference = actual-same_entry_fine + same_entry_fine-reference, componentwise",
+  "cost": "Additional offline diagnostic work is separate from controller work"
+}

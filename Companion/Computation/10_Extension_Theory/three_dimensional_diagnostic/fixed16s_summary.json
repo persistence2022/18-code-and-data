@@ -1,0 +1,42 @@
+{
+  "actual_terminal_physical_max_error_MPa": 261.68155042786174,
+  "predicted_terminal_physical_max_MPa": 110.45160933448166,
+  "prediction_vector_discrepancy_physical_max_MPa": 262.3392112531747,
+  "prediction_direction_cosine": 0.09559632662948332,
+  "components": [
+    {
+      "name": "linear_history_defect",
+      "terminal_physical_component_max_MPa": 110.45160933448166,
+      "terminal_weighted_tensor_RMSE_MPa": 18.624231462084012
+    },
+    {
+      "name": "switching_remainder",
+      "terminal_physical_component_max_MPa": 268.7602648778701,
+      "terminal_weighted_tensor_RMSE_MPa": 91.4399360385756
+    },
+    {
+      "name": "active_branch_remainder",
+      "terminal_physical_component_max_MPa": 66.72231576767089,
+      "terminal_weighted_tensor_RMSE_MPa": 14.589570277109152
+    },
+    {
+      "name": "elastic_branch_remainder",
+      "terminal_physical_component_max_MPa": 1.506935055340494e-13,
+      "terminal_weighted_tensor_RMSE_MPa": 2.5657650575021933e-14
+    },
+    {
+      "name": "reference_equilibrium_residual",
+      "terminal_physical_component_max_MPa": 2.631851357312933e-10,
+      "terminal_weighted_tensor_RMSE_MPa": 2.1772474908651886e-11
+    }
+  ],
+  "maximum_decomposition_stress_defect_MPa": 5.378915091114322e-10,
+  "maximum_decomposition_state_defect_scaled_MPa": 1.5699247457590104e-10,
+  "maximum_corrected_free_force_residual_N": 8.271605622667266e-11,
+  "maximum_constraint_reaction_change_N": 1966.3849202138972,
+  "active_point_time_changes": 3785,
+  "maximum_linear_replay_material_residual_MPa": 417.11644616626677,
+  "scope": "Post hoc signed linearized error decomposition of known 3D paths. Active-branch and switching remainders use the known reference. They are not online estimators or independent predictions.",
+  "equilibrium_scope": "The stress difference between equilibrated solutions is in the kernel of the free equilibrium map. Its constrained reactions may differ.",
+  "method": "fixed16s"
+}

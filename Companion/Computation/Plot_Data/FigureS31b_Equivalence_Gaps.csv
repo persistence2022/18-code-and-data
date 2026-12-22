@@ -1,0 +1,13 @@
+scenario,method,physical_gap_MPa,display_gap_MPa
+broader_lower_peak,fixed05s,0,1e-12
+broader_lower_peak,embedded1,83.4835197661857,83.4835197661857
+broader_lower_peak,embedded5,91.6948345983427,91.6948345983427
+broader_lower_peak,event1,0,1e-12
+broader_lower_peak,event5,0,1e-12
+broader_lower_peak,cached_newton,0,1e-12
+narrower_reversed_pass,fixed05s,0,1e-12
+narrower_reversed_pass,embedded1,1.91923974762975,1.91923974762975
+narrower_reversed_pass,embedded5,3.02427849788401,3.02427849788401
+narrower_reversed_pass,event1,0,1e-12
+narrower_reversed_pass,event5,0,1e-12
+narrower_reversed_pass,cached_newton,0,1e-12

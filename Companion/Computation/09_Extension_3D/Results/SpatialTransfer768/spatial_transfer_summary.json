@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "final_max_stress_error_MPa": 0,
+      "final_stress_RMSE_MPa": 0,
+      "solver_work": 21037056.0,
+      "output_work": 2949120.0,
+      "anchors": 480,
+      "rejections": 0,
+      "elapsed_s": 82.7745055,
+      "max_free_force_N": 9.8229654410531e-09
+    },
+    {
+      "name": "fixed05s",
+      "final_max_stress_error_MPa": 7.2720044654868445,
+      "final_stress_RMSE_MPa": 0.5922606260126726,
+      "solver_work": 22757376.0,
+      "output_work": 2949120.0,
+      "anchors": 120,
+      "rejections": 0,
+      "elapsed_s": 32.8253487,
+      "max_free_force_N": 9.792508692818558e-09
+    },
+    {
+      "name": "embedded1",
+      "final_max_stress_error_MPa": 17.73328826317639,
+      "final_stress_RMSE_MPa": 0.4822839936802732,
+      "solver_work": 282691584.0,
+      "output_work": 2949120.0,
+      "anchors": 237,
+      "rejections": 119,
+      "elapsed_s": 324.8215286,
+      "max_free_force_N": 9.845868564895e-09
+    },
+    {
+      "name": "embedded5",
+      "final_max_stress_error_MPa": 17.737865473073114,
+      "final_stress_RMSE_MPa": 0.5232831403645392,
+      "solver_work": 254066688.0,
+      "output_work": 2949120.0,
+      "anchors": 144,
+      "rejections": 68,
+      "elapsed_s": 291.2746621,
+      "max_free_force_N": 9.417497101593675e-09
+    }
+  ]
+}

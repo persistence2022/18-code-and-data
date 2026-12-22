@@ -1,0 +1,216 @@
+{
+  "role": "Exploratory quadrature and error-source study before new-condition evaluation",
+  "scenario": {
+    "id": "S06",
+    "rho": 0.5,
+    "asymmetry": 0,
+    "spacing": 70
+  },
+  "cfg": {
+    "design_id": "four_mode_factorial",
+    "dt": 0.25,
+    "end_time": 260,
+    "ny": 41,
+    "x": [
+      -1,
+      0,
+      1
+    ],
+    "material": {
+      "E": 200000,
+      "alpha": 1.2e-05,
+      "Tref": 20,
+      "sy0": 350,
+      "softening": 0.0008,
+      "sy_floor": 0.15,
+      "C": 0,
+      "H": 0
+    },
+    "K": 7000,
+    "rhos": [
+      0,
+      0.5,
+      1
+    ],
+    "asymmetries": [
+      0,
+      0.55
+    ],
+    "spacings": [
+      45,
+      70
+    ],
+    "amplitudes": [
+      750,
+      1000,
+      850
+    ],
+    "pulse_duration": 55,
+    "ywidth": [
+      0.35,
+      0.45,
+      0.35
+    ],
+    "xcenter": [
+      -0.6,
+      0,
+      0.6
+    ],
+    "xwidth": 1,
+    "newton_tolerance": 1e-08,
+    "newton_max_iterations": 60,
+    "max_backtracks": 20,
+    "fd_step": 1e-08,
+    "initial_block_steps": 64,
+    "error_threshold": 17.5,
+    "local_tolerances": [
+      1,
+      5,
+      17.5
+    ],
+    "timing_cases": [
+      "S01",
+      "S06",
+      "S12"
+    ],
+    "timing_repeats": 3,
+    "convergence_cases": [
+      "S01",
+      "S06",
+      "S12"
+    ],
+    "spatial_case": "S06",
+    "spatial_ny": [
+      21,
+      41,
+      81
+    ],
+    "reference_dts": [
+      0.5,
+      0.25,
+      0.125,
+      0.0625
+    ],
+    "random_seed": 20261115.0,
+    "units": {
+      "stress": "MPa",
+      "temperature": "degC",
+      "time": "s",
+      "x_y": "normalized dimensionless coordinates",
+      "q": "dimensionless generalized strain",
+      "resultant": "normalized virtual-work resultants in MPa"
+    },
+    "scope": "Restricted-kinematics axial stress projection with four strain modes. Not a 3D weld or physical experiment.",
+    "independence": "The 12 model conditions belong to one numerical family.",
+    "primary_decision": "Final maximum stress error <=17.5 MPa against dt0.25 equilibrium reference. The criterion concerns error against the numerical reference.",
+    "methods": [
+      {
+        "name": "reference",
+        "mode": "fixed",
+        "tolerance": null
+      },
+      {
+        "name": "fixed1s",
+        "mode": "fixed",
+        "tolerance": null
+      },
+      {
+        "name": "fixed4s",
+        "mode": "fixed",
+        "tolerance": null
+      },
+      {
+        "name": "fixed16s",
+        "mode": "fixed",
+        "tolerance": null
+      },
+      {
+        "name": "embedded1",
+        "mode": "embedded",
+        "tolerance": 1
+      },
+      {
+        "name": "embedded5",
+        "mode": "embedded",
+        "tolerance": 5
+      },
+      {
+        "name": "embedded17p5",
+        "mode": "embedded",
+        "tolerance": 17.5
+      },
+      {
+        "name": "residual1",
+        "mode": "residual",
+        "tolerance": 1
+      },
+      {
+        "name": "residual5",
+        "mode": "residual",
+        "tolerance": 5
+      },
+      {
+        "name": "residual17p5",
+        "mode": "residual",
+        "tolerance": 17.5
+      },
+      {
+        "name": "endpoint_only",
+        "mode": "endpoint",
+        "tolerance": null
+      }
+    ],
+    "estimator": "Maximum absolute terminal stress difference of full block and two sequential half blocks from the same immutable entry state. Accept the two-half path. Reject and bisect from original entry. Additional information and cost are explicitly counted.",
+    "residual_ablation": "Maximum absolute normalized generalized resultant over full candidate path. Endpoint-only ignores intermediate path residual.",
+    "solver_failure": "Every method bisects a failed Newton block; record solver_splits separately. No attempt to pass a failed coarse solve as fixed-step success.",
+    "timing": "One accuracy run per case/method followed by 3 repeats on prechosen S01/S06/S12 with rotated method order. Solver includes rejected estimates and rollback. MAT output I/O measured separately.",
+    "not_preregistered": true
+  },
+  "matrix": [
+    "equal",
+    "equal",
+    "equal",
+    "trapezoid",
+    "trapezoid",
+    "trapezoid",
+    "gauss",
+    "gauss",
+    "gauss",
+    "gauss",
+    "gauss",
+    "gauss",
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    5,
+    9,
+    17,
+    21,
+    41,
+    81,
+    21,
+    41,
+    81,
+    21,
+    41,
+    81,
+    81,
+    161,
+    321
+  ],
+  "probe_counts": [
+    31,
+    101
+  ],
+  "spatial_target_max_MPa": 0.5,
+  "spatial_target_RMSE_MPa": 0.1,
+  "target_basis": "0.5MPa is2.8571percent of inherited17.5MPa comparison gate and about0.1percent of a500MPa residual-field scale. Final observed field scale will also be reported.",
+  "matlab_version": "24.2.0.2712019 (R2024b)",
+  "parallel_workers": 0
+}

@@ -1,0 +1,7 @@
+﻿thickness_mm,surface,component,observations,minimum_x_mm,maximum_x_mm,source_figure
+20,Top,Sxx,21,-120.031,119.968,Fig. 12(c)
+20,Bot,Sxx,23,-120.032,120.031,Fig. 12(c)
+20,Top,Syy,21,-120.034,119.936,Fig. 12(d)
+20,Bot,Syy,23,-120.034,120.002,Fig. 12(d)
+10,top,S11,32,-160.0255127463273,160.00175123398918,Fig7a
+10,bottom,S11,30,-159.9842459363383,159.9843588578301,Fig7b

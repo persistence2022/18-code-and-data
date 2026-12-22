@@ -1,0 +1,76 @@
+{
+  "role": "Temperature-only calibration after exploratory frozen-transfer comparison",
+  "cases": [
+    {
+      "case": "ETA20_GAP25",
+      "eta": 0.2,
+      "first_interpass_s": 25,
+      "second_interpass_s": 5,
+      "config_sha256": "82071918210b551ba85103ecdf05582940646e7e634c5e50b2441e3a338d543a"
+    },
+    {
+      "case": "ETA20_GAP45",
+      "eta": 0.2,
+      "first_interpass_s": 45,
+      "second_interpass_s": 5,
+      "config_sha256": "e7143d7c043cdd429261f4e2c7ce77858cc4d72800899fe48afb4b6158902500"
+    },
+    {
+      "case": "ETA20_GAP65",
+      "eta": 0.2,
+      "first_interpass_s": 65,
+      "second_interpass_s": 5,
+      "config_sha256": "eeae84df90528940ca41d6431533a9d97a3e451ac18087a7f9f59d35dfe40711"
+    },
+    {
+      "case": "ETA28_GAP25",
+      "eta": 0.28,
+      "first_interpass_s": 25,
+      "second_interpass_s": 5,
+      "config_sha256": "a0858ee3b7c6efd39781a3ff51ab1ef7dbd791d76293196fa3a0f040984433c4"
+    },
+    {
+      "case": "ETA28_GAP45",
+      "eta": 0.28,
+      "first_interpass_s": 45,
+      "second_interpass_s": 5,
+      "config_sha256": "40d2c7bbbe48f577733ef74b7f3b40e844e055e69614b8eb5538c260e6dce872"
+    },
+    {
+      "case": "ETA28_GAP65",
+      "eta": 0.28,
+      "first_interpass_s": 65,
+      "second_interpass_s": 5,
+      "config_sha256": "ddbaf72d08bdc6ce9db105ed06ebbc04a104ad9b5a308e964fafa717ca2a6ab6"
+    },
+    {
+      "case": "ETA36_GAP25",
+      "eta": 0.36,
+      "first_interpass_s": 25,
+      "second_interpass_s": 5,
+      "config_sha256": "b0ac7489d49f31969d028ada5f4b889faf450051e6fd227eda2ee64122938a57"
+    },
+    {
+      "case": "ETA36_GAP45",
+      "eta": 0.36,
+      "first_interpass_s": 45,
+      "second_interpass_s": 5,
+      "config_sha256": "8be90d3ded055582d686e0040e5eefdd3cf097ef3ce725d78963edf745d7a1f5"
+    },
+    {
+      "case": "ETA36_GAP65",
+      "eta": 0.36,
+      "first_interpass_s": 65,
+      "second_interpass_s": 5,
+      "config_sha256": "127572aed1ae1fb9eabf932373305e2ae552f35e7de2893f44f6fb23afa77156"
+    }
+  ],
+  "fit_labels_mm": [
+    -30,
+    30
+  ],
+  "objective": "Mean of the two channel mean squared temperature errors. Integrate each squared error over 0 to 400 s on a 1 s grid and divide by 400 s.",
+  "selection": "Select the minimum over the grid. Break ties by case order.",
+  "fixed_parameters": "Effective absorption and the first interpass duration vary. The second interval is 5 s. Mechanical parameters remain fixed.",
+  "evaluation": "Two trajectories at nominal offsets of 30 mm enter the objective. Metrics cover all ten trajectories and 62 stress positions in the same geometry."
+}

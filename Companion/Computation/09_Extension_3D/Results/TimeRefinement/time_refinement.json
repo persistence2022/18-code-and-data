@@ -1,0 +1,75 @@
+{
+  "refinement": [
+    {
+      "dt_s": 0.125,
+      "adjacent_max_stress_difference_MPa": 3.4109136271048612,
+      "adjacent_stress_RMSE_MPa": 0.4958974138227399,
+      "elapsed_s": 11.1302658
+    },
+    {
+      "dt_s": 0.0625,
+      "adjacent_max_stress_difference_MPa": 1.879112935425752,
+      "adjacent_stress_RMSE_MPa": 0.2768743919776532,
+      "elapsed_s": 19.0132504
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "reference",
+      "max_stress_vs_dt00625_MPa": 5.290026562530613,
+      "RMSE_vs_dt00625_MPa": 0.7720010874695,
+      "solver_work": 1032192.0,
+      "committed_intervals": 240
+    },
+    {
+      "name": "fixed1s",
+      "max_stress_vs_dt00625_MPa": 21.522364857266297,
+      "RMSE_vs_dt00625_MPa": 2.462573190910075,
+      "solver_work": 1167360.0,
+      "committed_intervals": 60
+    },
+    {
+      "name": "fixed4s",
+      "max_stress_vs_dt00625_MPa": 151.18951019311712,
+      "RMSE_vs_dt00625_MPa": 20.659850103535643,
+      "solver_work": 1290240.0,
+      "committed_intervals": 15
+    },
+    {
+      "name": "fixed16s",
+      "max_stress_vs_dt00625_MPa": 262.86931332350173,
+      "RMSE_vs_dt00625_MPa": 34.30611203073578,
+      "solver_work": 1290240.0,
+      "committed_intervals": 4
+    },
+    {
+      "name": "embedded1",
+      "max_stress_vs_dt00625_MPa": 6.2619235300352045,
+      "RMSE_vs_dt00625_MPa": 0.7990844623804887,
+      "solver_work": 12275712.0,
+      "committed_intervals": 102
+    },
+    {
+      "name": "embedded5",
+      "max_stress_vs_dt00625_MPa": 150.51277919746448,
+      "RMSE_vs_dt00625_MPa": 10.576720872587863,
+      "solver_work": 9535488.0,
+      "committed_intervals": 66
+    },
+    {
+      "name": "embedded17p5",
+      "max_stress_vs_dt00625_MPa": 150.54806049896314,
+      "RMSE_vs_dt00625_MPa": 12.695826619684867,
+      "solver_work": 8044032.0,
+      "committed_intervals": 38
+    },
+    {
+      "name": "fixed05s",
+      "max_stress_vs_dt00625_MPa": 8.117832919240868,
+      "RMSE_vs_dt00625_MPa": 1.1051465445617379,
+      "solver_work": 1099776.0,
+      "committed_intervals": 120
+    }
+  ],
+  "same_piecewise_linear_temperature": true
+}

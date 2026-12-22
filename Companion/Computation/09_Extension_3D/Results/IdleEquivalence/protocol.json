@@ -1,0 +1,29 @@
+{
+  "fixed_case": "96 elements C6000 H1000 clamped",
+  "hold_original_times_s": [
+    20,
+    40
+  ],
+  "hold_added_duration_s": 20,
+  "variants": [
+    "original",
+    "idle_after20",
+    "idle_after40",
+    "idle_both"
+  ],
+  "methods": [
+    "reference",
+    "fixed4s",
+    "fixed16s",
+    "embedded1",
+    "embedded5"
+  ],
+  "preselected_accuracy_thresholds_MPa": [
+    1,
+    5,
+    17.5
+  ],
+  "invariance_conditions": "Identical ordered temperature columns, same geometry material initial state and fixed zero essential constraints, zero external force, no time-dependent material law or external event. Insert exactly repeated full-field ambient columns.",
+  "lower_bound": "For a common exact final stress, max(error_original,error_idle) >= norm(stress_idle-stress_original,infinity)/2. This bound uses neither fine reference. A small difference does not certify accuracy.",
+  "reference_role": "Fine micro-equilibrium and full-state comparisons separately check the implementation of the rate-independent equivalence."
+}

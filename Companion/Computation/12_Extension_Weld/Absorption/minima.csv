@@ -1,0 +1,3 @@
+criterion,mean_parameter,asymmetry,predicted_RMSE_C,penalized_objective_C2
+penalized,0.28,0.4,14.9800759605545,243.430275783984
+unpenalized,0.279,0.4,14.9778752186455,243.469646065316

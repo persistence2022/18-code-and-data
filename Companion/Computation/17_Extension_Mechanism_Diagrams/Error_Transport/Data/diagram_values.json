@@ -1,0 +1,40 @@
+{
+  "interval_s": [
+    8,
+    16
+  ],
+  "model": "96-element small-strain J2 block, embedded tolerance 5 MPa, development temperature microstep 0.25 s",
+  "local_defect_max_MPa": 123.479825116752,
+  "inherited_effect_max_MPa": 0.229964390985543,
+  "linear_term_terminal_max_MPa": 7.632384274284211,
+  "actual_terminal_max_MPa": 146.99687253472263,
+  "complete_reconstruction_max_discrepancy_MPa": 1.0457057442181394e-10,
+  "five_sources": [
+    {
+      "name": "linear_history_defect",
+      "terminal_physical_component_max_MPa": 7.632384274284211,
+      "terminal_weighted_tensor_RMSE_MPa": 0.6233961787271864
+    },
+    {
+      "name": "switching_remainder",
+      "terminal_physical_component_max_MPa": 146.95920966152613,
+      "terminal_weighted_tensor_RMSE_MPa": 27.249510250270074
+    },
+    {
+      "name": "active_branch_remainder",
+      "terminal_physical_component_max_MPa": 12.464146511582232,
+      "terminal_weighted_tensor_RMSE_MPa": 1.4585760171103617
+    },
+    {
+      "name": "elastic_branch_remainder",
+      "terminal_physical_component_max_MPa": 8.099152299794423e-14,
+      "terminal_weighted_tensor_RMSE_MPa": 1.721858913691089e-14
+    },
+    {
+      "name": "reference_equilibrium_residual",
+      "terminal_physical_component_max_MPa": 3.9679088456406894e-10,
+      "terminal_weighted_tensor_RMSE_MPa": 7.66457178763829e-11
+    }
+  ],
+  "interpretation": "The five signed fields sum to the reference stress minus the supplied stress at each step. Each maximum is evaluated separately."
+}

@@ -1,0 +1,3237 @@
+{
+  "unit_system": "mm N s tonne degrees Celsius",
+  "environment_target": {
+    "matlab": "R2024b",
+    "abaqus": "2025 Standard, Abaqus Python3, numpy",
+    "user_subroutines_required": false
+  },
+  "cases": [
+    {
+      "id": "plate20_C3D8R",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/3fdbb9218aed43d04f222bf4bf9facfe17a784e69347d4b682421fa20df246fd.inp",
+          "destination": "source_mech.inp",
+          "sha256": "3fdbb9218aed43d04f222bf4bf9facfe17a784e69347d4b682421fa20df246fd"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "model_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "mech",
+          "input": "source_mech.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_study.py",
+            "--run-dir",
+            "."
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 4
+    },
+    {
+      "id": "plate20_C3D8",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/af4fd05b7cfd7c76ce824a7b1053617772c98205597b73ae1c477b4c45792c2f.inp",
+          "destination": "order_C3D8.inp",
+          "sha256": "af4fd05b7cfd7c76ce824a7b1053617772c98205597b73ae1c477b4c45792c2f"
+        },
+        {
+          "asset": "Assets/912840847dcf28b80d8e0b2e311f5414adfe2aca389b1a2430577f50e29a5b8c.json",
+          "destination": "order_C3D8.json",
+          "sha256": "912840847dcf28b80d8e0b2e311f5414adfe2aca389b1a2430577f50e29a5b8c"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "order_C3D8",
+          "input": "order_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_order_variant.py",
+            "order_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "order_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "order_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 4
+    },
+    {
+      "id": "plate20_C3D20R",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/41ed583b3d335f6f0cf4077e4ada36c0ce773e931387ca275926dd0b862bfa44.inp",
+          "destination": "order_C3D20R.inp",
+          "sha256": "41ed583b3d335f6f0cf4077e4ada36c0ce773e931387ca275926dd0b862bfa44"
+        },
+        {
+          "asset": "Assets/d4357c123412e9186cefac37c0452d8a4709c2411895a785cc3935e4eb3ee4c7.json",
+          "destination": "order_C3D20R.json",
+          "sha256": "d4357c123412e9186cefac37c0452d8a4709c2411895a785cc3935e4eb3ee4c7"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "order_C3D20R",
+          "input": "order_C3D20R.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_order_variant.py",
+            "order_C3D20R"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 4
+    },
+    {
+      "id": "plate20_expansion",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/2848a421fe12a72fbd6820b458eea579346c15fa5e9ef10eafefa115ca224faa.inp",
+          "destination": "expansion_integrated.inp",
+          "sha256": "2848a421fe12a72fbd6820b458eea579346c15fa5e9ef10eafefa115ca224faa"
+        },
+        {
+          "asset": "Assets/dd21919ac0eacef16d44b791e81dc21d737d30b2cac2e5117aed807cc57e2004.json",
+          "destination": "expansion_integrated.json",
+          "sha256": "dd21919ac0eacef16d44b791e81dc21d737d30b2cac2e5117aed807cc57e2004"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "expansion_integrated",
+          "input": "expansion_integrated.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_order_variant.py",
+            "expansion_integrated"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/703e833507c9d0d127ab44c1841a4aeb00fd1864e5807120e72da51597ad17c0.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "703e833507c9d0d127ab44c1841a4aeb00fd1864e5807120e72da51597ad17c0"
+        },
+        {
+          "asset": "Assets/57942a62191e70fedfddb99c46372031d5fb55bcc81e4f1b40d1dd2e2aca7cb4.json",
+          "destination": "table_C3D8.json",
+          "sha256": "57942a62191e70fedfddb99c46372031d5fb55bcc81e4f1b40d1dd2e2aca7cb4"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830.py",
+          "destination": "export_table_variant.py",
+          "sha256": "5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609"
+        },
+        {
+          "asset": "Assets/5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_bilateral_gravity",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/a25a99af4ca51af1b3e909f77471e0b845e505c3ae6d55d1354a5dd465c507bb.inp",
+          "destination": "bilateral_gravity_C3D8.inp",
+          "sha256": "a25a99af4ca51af1b3e909f77471e0b845e505c3ae6d55d1354a5dd465c507bb"
+        },
+        {
+          "asset": "Assets/912840847dcf28b80d8e0b2e311f5414adfe2aca389b1a2430577f50e29a5b8c.json",
+          "destination": "bilateral_gravity_C3D8.json",
+          "sha256": "912840847dcf28b80d8e0b2e311f5414adfe2aca389b1a2430577f50e29a5b8c"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "bilateral_gravity_C3D8",
+          "input": "bilateral_gravity_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_order_variant.py",
+            "bilateral_gravity_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "bilateral_gravity_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "bilateral_gravity_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate10_frozen",
+      "files": [
+        {
+          "asset": "Assets/81cd171b564c4d65504cd54b08a1ab97c3711759e0e866c054dd15e60b2ee741.inp",
+          "destination": "heat.inp",
+          "sha256": "81cd171b564c4d65504cd54b08a1ab97c3711759e0e866c054dd15e60b2ee741"
+        },
+        {
+          "asset": "Assets/e0c6ea4135afd709022d16a0d9bf5170054f4909c2488001c5db25e10859c960.json",
+          "destination": "mesh.json",
+          "sha256": "e0c6ea4135afd709022d16a0d9bf5170054f4909c2488001c5db25e10859c960"
+        },
+        {
+          "asset": "Assets/4fd1460e92a6428b15f3d1b9968d3e1493ae1987a296f02ef52b3c1e48e89919.json",
+          "destination": "model_meta.json",
+          "sha256": "4fd1460e92a6428b15f3d1b9968d3e1493ae1987a296f02ef52b3c1e48e89919"
+        },
+        {
+          "asset": "Assets/314bd7491f643238040c3b44359b44fb4fa159a776822009a09f1b523fb697c1.json",
+          "destination": "config.json",
+          "sha256": "314bd7491f643238040c3b44359b44fb4fa159a776822009a09f1b523fb697c1"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/3098a5ee8e560dfe250cf738e83ac437afb1abe21bb29334dc4eda8c9ca861d8.inp",
+          "destination": "mech.inp",
+          "sha256": "3098a5ee8e560dfe250cf738e83ac437afb1abe21bb29334dc4eda8c9ca861d8"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "mech",
+          "input": "mech.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            "."
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA20_GAP25",
+      "files": [
+        {
+          "asset": "Assets/c7ca6f6006cc57a1b07f0428ac7102e71143ae7b25649a1bf996ae5260e17699.inp",
+          "destination": "heat.inp",
+          "sha256": "c7ca6f6006cc57a1b07f0428ac7102e71143ae7b25649a1bf996ae5260e17699"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/555e4f82848a25baa699235c93102a9302cde7189a7aa591311aa152e2d85e70.json",
+          "destination": "model_meta.json",
+          "sha256": "555e4f82848a25baa699235c93102a9302cde7189a7aa591311aa152e2d85e70"
+        },
+        {
+          "asset": "Assets/753fa6ebac11f5b23759edea95e4e60079590eb1bf8bd9f2a996b8366281f2ff.json",
+          "destination": "config.json",
+          "sha256": "753fa6ebac11f5b23759edea95e4e60079590eb1bf8bd9f2a996b8366281f2ff"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA20_GAP45",
+      "files": [
+        {
+          "asset": "Assets/1608072db70e7c17913bff29bd123c90d706833f66bb65c03633f3543656bb63.inp",
+          "destination": "heat.inp",
+          "sha256": "1608072db70e7c17913bff29bd123c90d706833f66bb65c03633f3543656bb63"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/49999b28110844eab88f944ba8ec1a12bae69de5072f58f3f36ce6f43bec83f8.json",
+          "destination": "model_meta.json",
+          "sha256": "49999b28110844eab88f944ba8ec1a12bae69de5072f58f3f36ce6f43bec83f8"
+        },
+        {
+          "asset": "Assets/0fccd64ecdf9b9363d9600a8eacf7a1c9d26bec45780bd5a13996ae005e0ce52.json",
+          "destination": "config.json",
+          "sha256": "0fccd64ecdf9b9363d9600a8eacf7a1c9d26bec45780bd5a13996ae005e0ce52"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/e954ea728683803aba2a0cf55a68cbb0416c4f2518ed079685adf0b031f3ec95.inp",
+          "destination": "mech.inp",
+          "sha256": "e954ea728683803aba2a0cf55a68cbb0416c4f2518ed079685adf0b031f3ec95"
+        },
+        {
+          "asset": "Assets/7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1.csv",
+          "destination": "material_wang_fig5.csv",
+          "sha256": "7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1"
+        },
+        {
+          "asset": "Assets/2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f.py",
+          "destination": "build_second_geometry.py",
+          "sha256": "2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f"
+        },
+        {
+          "asset": "Assets/5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee.py",
+          "destination": "audit_source_thresholds.py",
+          "sha256": "5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee"
+        },
+        {
+          "asset": "Assets/17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a.py",
+          "destination": "audit_heat_deposition.py",
+          "sha256": "17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "mech",
+          "input": "mech.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            "."
+          ]
+        },
+        {
+          "arguments": [
+            "audit_source_thresholds.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_heat_deposition.py"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA20_GAP65",
+      "files": [
+        {
+          "asset": "Assets/cfda7d283d44b920c855f1e9d94515cbb1907e16dc1c788e1862057b369a2f1a.inp",
+          "destination": "heat.inp",
+          "sha256": "cfda7d283d44b920c855f1e9d94515cbb1907e16dc1c788e1862057b369a2f1a"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/9225c5a327fa407989d233b233a6440a3526cc4d1aa875d9aae829eb26afbd90.json",
+          "destination": "model_meta.json",
+          "sha256": "9225c5a327fa407989d233b233a6440a3526cc4d1aa875d9aae829eb26afbd90"
+        },
+        {
+          "asset": "Assets/17047ac410a751766e6ccb894619d18ef2085690e09be21e8ab1b91f2a0c0f7b.json",
+          "destination": "config.json",
+          "sha256": "17047ac410a751766e6ccb894619d18ef2085690e09be21e8ab1b91f2a0c0f7b"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA28_GAP25",
+      "files": [
+        {
+          "asset": "Assets/436f3d49a182033d524478a245194a8231cb9a7ddfabe180ae1c514c413ebeaf.inp",
+          "destination": "heat.inp",
+          "sha256": "436f3d49a182033d524478a245194a8231cb9a7ddfabe180ae1c514c413ebeaf"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/ac17cbd7a02f2a85ccc5e3446f200989c99919db1152e9a026a228394e4eec0f.json",
+          "destination": "model_meta.json",
+          "sha256": "ac17cbd7a02f2a85ccc5e3446f200989c99919db1152e9a026a228394e4eec0f"
+        },
+        {
+          "asset": "Assets/2bb715ec14a2f41ebfd0a3ed27ace9575b94c6ea12f0552882ecd2f5ef844fd4.json",
+          "destination": "config.json",
+          "sha256": "2bb715ec14a2f41ebfd0a3ed27ace9575b94c6ea12f0552882ecd2f5ef844fd4"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA28_GAP45",
+      "files": [
+        {
+          "asset": "Assets/e69819f26dac14d18639f4388509d10dc08f1f235f99095c28071c96314a61be.inp",
+          "destination": "heat.inp",
+          "sha256": "e69819f26dac14d18639f4388509d10dc08f1f235f99095c28071c96314a61be"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/3c1529821ffe5bd5dff534445619909a5e62418edd15604addca053f6de18e9c.json",
+          "destination": "model_meta.json",
+          "sha256": "3c1529821ffe5bd5dff534445619909a5e62418edd15604addca053f6de18e9c"
+        },
+        {
+          "asset": "Assets/aa1752beb0134ecf3766e2dea52cb4ee39875c3fb51b049cfe3ebc216d57b28b.json",
+          "destination": "config.json",
+          "sha256": "aa1752beb0134ecf3766e2dea52cb4ee39875c3fb51b049cfe3ebc216d57b28b"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA28_GAP65",
+      "files": [
+        {
+          "asset": "Assets/9fea8226c117ba62f4afe29a03dec910fccf9d8ddb421afd52a04b3349d51f02.inp",
+          "destination": "heat.inp",
+          "sha256": "9fea8226c117ba62f4afe29a03dec910fccf9d8ddb421afd52a04b3349d51f02"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/6e6efbdb277df6d5bae87cc0413f0f1f2292126afdde7bcc06ba9df5ea1e97d2.json",
+          "destination": "model_meta.json",
+          "sha256": "6e6efbdb277df6d5bae87cc0413f0f1f2292126afdde7bcc06ba9df5ea1e97d2"
+        },
+        {
+          "asset": "Assets/20b4b7b6a1b4074a55b4e948be5c009c038ad76749c94400440f74787d0d3a02.json",
+          "destination": "config.json",
+          "sha256": "20b4b7b6a1b4074a55b4e948be5c009c038ad76749c94400440f74787d0d3a02"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA36_GAP25",
+      "files": [
+        {
+          "asset": "Assets/ea5fff615925be41d1ac6a80b69ad5b26c7cb99876cb45a91919990c3172467e.inp",
+          "destination": "heat.inp",
+          "sha256": "ea5fff615925be41d1ac6a80b69ad5b26c7cb99876cb45a91919990c3172467e"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/347a0c879ba2d95b1473294c8c743f93f486b6b2edd54e1dbbee2dc3f36244f3.json",
+          "destination": "model_meta.json",
+          "sha256": "347a0c879ba2d95b1473294c8c743f93f486b6b2edd54e1dbbee2dc3f36244f3"
+        },
+        {
+          "asset": "Assets/1ec4c921d8e84abf73fb5ee2e7872d27e3c5f83f3c0698cfc52f57d2f7dc883a.json",
+          "destination": "config.json",
+          "sha256": "1ec4c921d8e84abf73fb5ee2e7872d27e3c5f83f3c0698cfc52f57d2f7dc883a"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA36_GAP45",
+      "files": [
+        {
+          "asset": "Assets/98e7b27817029fde453ce80f087699c0297ed3de1114a6a67a95858cc8be20fa.inp",
+          "destination": "heat.inp",
+          "sha256": "98e7b27817029fde453ce80f087699c0297ed3de1114a6a67a95858cc8be20fa"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/f1721b74acabf3ea734b0f16a15f3ec5bad47928f26361020af760e43e923f0a.json",
+          "destination": "model_meta.json",
+          "sha256": "f1721b74acabf3ea734b0f16a15f3ec5bad47928f26361020af760e43e923f0a"
+        },
+        {
+          "asset": "Assets/1ef4dbaefdc876d77d5f3b5ec22e5032b6955bd45dd9b52d2b479c50bde16986.json",
+          "destination": "config.json",
+          "sha256": "1ef4dbaefdc876d77d5f3b5ec22e5032b6955bd45dd9b52d2b479c50bde16986"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "ETA36_GAP65",
+      "files": [
+        {
+          "asset": "Assets/3a678ecb60d2ea0b6b9707e955c7f255f33e4ddcf9dc263725d91f2602fdf258.inp",
+          "destination": "heat.inp",
+          "sha256": "3a678ecb60d2ea0b6b9707e955c7f255f33e4ddcf9dc263725d91f2602fdf258"
+        },
+        {
+          "asset": "Assets/98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d.json",
+          "destination": "mesh.json",
+          "sha256": "98e5db3d55d857571465abf6e0da9d84b5c27fc083f9574130e92ead1e37479d"
+        },
+        {
+          "asset": "Assets/6e2155b8aa54be3474c8f976a59370be3e98318264c0aa47c4b1a05765f6f348.json",
+          "destination": "model_meta.json",
+          "sha256": "6e2155b8aa54be3474c8f976a59370be3e98318264c0aa47c4b1a05765f6f348"
+        },
+        {
+          "asset": "Assets/7e8bc1ff8b714bfc85d7e28c88d281349263c9d4fc5b0ff90f366d087086e85d.json",
+          "destination": "config.json",
+          "sha256": "7e8bc1ff8b714bfc85d7e28c88d281349263c9d4fc5b0ff90f366d087086e85d"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "SOURCE_B08_C04",
+      "files": [
+        {
+          "asset": "Assets/b03f9273577b569691b20274aad57cdd00527949af09c192bdf6af301e7f1ca1.inp",
+          "destination": "heat.inp",
+          "sha256": "b03f9273577b569691b20274aad57cdd00527949af09c192bdf6af301e7f1ca1"
+        },
+        {
+          "asset": "Assets/b4bdcda594566b10d92bfd59f2ea9b0601817cf5e4663920b84fb19ee6938672.json",
+          "destination": "mesh.json",
+          "sha256": "b4bdcda594566b10d92bfd59f2ea9b0601817cf5e4663920b84fb19ee6938672"
+        },
+        {
+          "asset": "Assets/96f42537b96a125859cec8c0a2a700ea038d3289056225f0d429ccdb8f790ec3.json",
+          "destination": "model_meta.json",
+          "sha256": "96f42537b96a125859cec8c0a2a700ea038d3289056225f0d429ccdb8f790ec3"
+        },
+        {
+          "asset": "Assets/ca9bf466e502dcc9f8f4f2cabcceb0b8ede862e4562c8815e09b4f7b4bfdcf9d.json",
+          "destination": "config.json",
+          "sha256": "ca9bf466e502dcc9f8f4f2cabcceb0b8ede862e4562c8815e09b4f7b4bfdcf9d"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/5e845413d724e66e3ec68f299f545f987667d828779d3e5238eabe68187a5ad4.inp",
+          "destination": "mech.inp",
+          "sha256": "5e845413d724e66e3ec68f299f545f987667d828779d3e5238eabe68187a5ad4"
+        },
+        {
+          "asset": "Assets/7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1.csv",
+          "destination": "material_wang_fig5.csv",
+          "sha256": "7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1"
+        },
+        {
+          "asset": "Assets/2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f.py",
+          "destination": "build_second_geometry.py",
+          "sha256": "2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f"
+        },
+        {
+          "asset": "Assets/5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee.py",
+          "destination": "audit_source_thresholds.py",
+          "sha256": "5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee"
+        },
+        {
+          "asset": "Assets/17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a.py",
+          "destination": "audit_heat_deposition.py",
+          "sha256": "17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "mech",
+          "input": "mech.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            "."
+          ]
+        },
+        {
+          "arguments": [
+            "audit_source_thresholds.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_heat_deposition.py"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "SOURCE_B06_C03",
+      "files": [
+        {
+          "asset": "Assets/e20bfecbc80cb8fde805f864a32af75991aa4202a72fb615a1d3120f3791ffd9.inp",
+          "destination": "heat.inp",
+          "sha256": "e20bfecbc80cb8fde805f864a32af75991aa4202a72fb615a1d3120f3791ffd9"
+        },
+        {
+          "asset": "Assets/b4bdcda594566b10d92bfd59f2ea9b0601817cf5e4663920b84fb19ee6938672.json",
+          "destination": "mesh.json",
+          "sha256": "b4bdcda594566b10d92bfd59f2ea9b0601817cf5e4663920b84fb19ee6938672"
+        },
+        {
+          "asset": "Assets/84e1702e000fb3567e881b0dce217b6c698ae8002130bf5a5f472d3edefe58c7.json",
+          "destination": "model_meta.json",
+          "sha256": "84e1702e000fb3567e881b0dce217b6c698ae8002130bf5a5f472d3edefe58c7"
+        },
+        {
+          "asset": "Assets/054002353897a024869c78606c112d7daef5cfecca3bce063b0af3f0376aea5b.json",
+          "destination": "config.json",
+          "sha256": "054002353897a024869c78606c112d7daef5cfecca3bce063b0af3f0376aea5b"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1.csv",
+          "destination": "material_wang_fig5.csv",
+          "sha256": "7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1"
+        },
+        {
+          "asset": "Assets/2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f.py",
+          "destination": "build_second_geometry.py",
+          "sha256": "2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f"
+        },
+        {
+          "asset": "Assets/5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee.py",
+          "destination": "audit_source_thresholds.py",
+          "sha256": "5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee"
+        },
+        {
+          "asset": "Assets/17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a.py",
+          "destination": "audit_heat_deposition.py",
+          "sha256": "17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            ".",
+            "--thermal-only"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_source_thresholds.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_heat_deposition.py"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "SOURCE_B04_C02",
+      "files": [
+        {
+          "asset": "Assets/b7e5895bc86ff651bfaba4d374f4a33c4fac7af1ca06c5f0a3bc4f1e03819ede.inp",
+          "destination": "heat.inp",
+          "sha256": "b7e5895bc86ff651bfaba4d374f4a33c4fac7af1ca06c5f0a3bc4f1e03819ede"
+        },
+        {
+          "asset": "Assets/b4bdcda594566b10d92bfd59f2ea9b0601817cf5e4663920b84fb19ee6938672.json",
+          "destination": "mesh.json",
+          "sha256": "b4bdcda594566b10d92bfd59f2ea9b0601817cf5e4663920b84fb19ee6938672"
+        },
+        {
+          "asset": "Assets/efb25475d408653ffe2c0ad395ce067eb1d67afa02a0d804f6d410fce2e26356.json",
+          "destination": "model_meta.json",
+          "sha256": "efb25475d408653ffe2c0ad395ce067eb1d67afa02a0d804f6d410fce2e26356"
+        },
+        {
+          "asset": "Assets/393ef3a5a024ace31a7a584aafb5e07673b5f4c19a65ce8c5f3ee607e9015be6.json",
+          "destination": "config.json",
+          "sha256": "393ef3a5a024ace31a7a584aafb5e07673b5f4c19a65ce8c5f3ee607e9015be6"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_second_geometry.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/5e845413d724e66e3ec68f299f545f987667d828779d3e5238eabe68187a5ad4.inp",
+          "destination": "mech.inp",
+          "sha256": "5e845413d724e66e3ec68f299f545f987667d828779d3e5238eabe68187a5ad4"
+        },
+        {
+          "asset": "Assets/7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1.csv",
+          "destination": "material_wang_fig5.csv",
+          "sha256": "7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1"
+        },
+        {
+          "asset": "Assets/2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f.py",
+          "destination": "build_second_geometry.py",
+          "sha256": "2b4ec196a4d40cc5dd2c47e9a18f899f82c1ece891a87fcd0ac4456832590b1f"
+        },
+        {
+          "asset": "Assets/5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee.py",
+          "destination": "audit_source_thresholds.py",
+          "sha256": "5633a019ac33e1919c218ce6f942fac0c7674e03b6e22b64c40b5694138da7ee"
+        },
+        {
+          "asset": "Assets/17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a.py",
+          "destination": "audit_heat_deposition.py",
+          "sha256": "17d54633473772cefb981859cb1a397c23feca2d7e90a847cf976756eb79176a"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "mech",
+          "input": "mech.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_second_geometry.py",
+            "--run-dir",
+            "."
+          ]
+        },
+        {
+          "arguments": [
+            "audit_source_thresholds.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_heat_deposition.py"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_cap32",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/9ed6ee299475bcf4fdfec22deb1c6247d70d64a5bce1515ac751f795ba24a037.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "9ed6ee299475bcf4fdfec22deb1c6247d70d64a5bce1515ac751f795ba24a037"
+        },
+        {
+          "asset": "Assets/1608f69fd73de5c01fcc51bb4f140240b59f76b64b46f42a6742ec8a76afec40.json",
+          "destination": "table_C3D8.json",
+          "sha256": "1608f69fd73de5c01fcc51bb4f140240b59f76b64b46f42a6742ec8a76afec40"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830.py",
+          "destination": "export_table_variant.py",
+          "sha256": "5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609"
+        },
+        {
+          "asset": "Assets/5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_cap64",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/b45a6256f035eed6854fb0a1dfd6a53bff6d324243f2f1b1a1f5ccc30737b732.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "b45a6256f035eed6854fb0a1dfd6a53bff6d324243f2f1b1a1f5ccc30737b732"
+        },
+        {
+          "asset": "Assets/ab497dc528071446ee0081e8f59ce8bdaed604c367651417f95136c198a4af04.json",
+          "destination": "table_C3D8.json",
+          "sha256": "ab497dc528071446ee0081e8f59ce8bdaed604c367651417f95136c198a4af04"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830.py",
+          "destination": "export_table_variant.py",
+          "sha256": "5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609"
+        },
+        {
+          "asset": "Assets/5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_spring2",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/d9fb4f675ee861b41d60087501c7b813d3a927c0cc0742779e599f18fd712f47.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "d9fb4f675ee861b41d60087501c7b813d3a927c0cc0742779e599f18fd712f47"
+        },
+        {
+          "asset": "Assets/95d10b038a82d1b1dcc23f776bc28777c07d351bd26026af84ceee63b4fe4c6c.json",
+          "destination": "table_C3D8.json",
+          "sha256": "95d10b038a82d1b1dcc23f776bc28777c07d351bd26026af84ceee63b4fe4c6c"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/3eae26aeb68417b0386e4632ea97e3d175bc63fd7a6bebfe916fd22b32e1a253.py",
+          "destination": "export_table_variant.py",
+          "sha256": "3eae26aeb68417b0386e4632ea97e3d175bc63fd7a6bebfe916fd22b32e1a253"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/13b241461f6ee4bf4d37588e7a1fe481ceac908a8c138b95611178015d2343d5.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "13b241461f6ee4bf4d37588e7a1fe481ceac908a8c138b95611178015d2343d5"
+        },
+        {
+          "asset": "Assets/5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_spring3",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/55308f601c3d9934159c6950585f121aaabc7f05d22c83f6dec68bbe7d677e85.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "55308f601c3d9934159c6950585f121aaabc7f05d22c83f6dec68bbe7d677e85"
+        },
+        {
+          "asset": "Assets/6c4efc26af3e5f1134e9011007b9393d267db363531444b9d9a677d182b7bc09.json",
+          "destination": "table_C3D8.json",
+          "sha256": "6c4efc26af3e5f1134e9011007b9393d267db363531444b9d9a677d182b7bc09"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/3eae26aeb68417b0386e4632ea97e3d175bc63fd7a6bebfe916fd22b32e1a253.py",
+          "destination": "export_table_variant.py",
+          "sha256": "3eae26aeb68417b0386e4632ea97e3d175bc63fd7a6bebfe916fd22b32e1a253"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/13b241461f6ee4bf4d37588e7a1fe481ceac908a8c138b95611178015d2343d5.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "13b241461f6ee4bf4d37588e7a1fe481ceac908a8c138b95611178015d2343d5"
+        },
+        {
+          "asset": "Assets/5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_full32",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/6ce540376f86240fb0ed8a410c2f716e2b5ef56259f0891ddc3f687b4622ec16.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "6ce540376f86240fb0ed8a410c2f716e2b5ef56259f0891ddc3f687b4622ec16"
+        },
+        {
+          "asset": "Assets/845f9a76456708b2e2edd985d5b6a231730582d8c2f561e5551c622a3405d712.json",
+          "destination": "table_C3D8.json",
+          "sha256": "845f9a76456708b2e2edd985d5b6a231730582d8c2f561e5551c622a3405d712"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830.py",
+          "destination": "export_table_variant.py",
+          "sha256": "5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609"
+        },
+        {
+          "asset": "Assets/5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_full64",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e.py",
+          "destination": "export_study.py",
+          "sha256": "945b5577761bf932831db80ac8be3bbabf906b7be73e685cf731470479539f8e"
+        },
+        {
+          "asset": "Assets/22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb.py",
+          "destination": "export_order_variant.py",
+          "sha256": "22f978984c56b886674c621a5a3a9a665ef35b2858b57dcfbaa48bb9c8f20adb"
+        },
+        {
+          "asset": "Assets/ba34ff8fde7e927aa39f418d672d61190ccdb8c86638e4f61234337285045296.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "ba34ff8fde7e927aa39f418d672d61190ccdb8c86638e4f61234337285045296"
+        },
+        {
+          "asset": "Assets/31cd668c5f7dc7be9f4df3f36d7b27a0fdec025e306585801677ac6c186064a2.json",
+          "destination": "table_C3D8.json",
+          "sha256": "31cd668c5f7dc7be9f4df3f36d7b27a0fdec025e306585801677ac6c186064a2"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830.py",
+          "destination": "export_table_variant.py",
+          "sha256": "5fe09fe6a7bbb2ef393af448115ac8ec4e466fb4fa53b5065219e4b05d4c4830"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "d2e514c7cb30fca2a1361923f2e3dee39ba4aa9bcf09c59968e716ba139e6609"
+        },
+        {
+          "asset": "Assets/5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "5da29a28a2ea6508813f10529f7f2b20a1df57f3817a14e7a5bb75d930929c6a"
+        },
+        {
+          "asset": "Assets/0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501.py",
+          "destination": "export_support_strains.py",
+          "sha256": "0d54780e67db02fec2f481828b3336e2320e1a32928b47a3c8d22854d6ec8501"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_double",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/703e833507c9d0d127ab44c1841a4aeb00fd1864e5807120e72da51597ad17c0.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "703e833507c9d0d127ab44c1841a4aeb00fd1864e5807120e72da51597ad17c0"
+        },
+        {
+          "asset": "Assets/f1c23acf37fb6babf7aa3b12f5cdb0a050d39a38d1ab0824307c6dfc7744791b.json",
+          "destination": "table_C3D8.json",
+          "sha256": "f1c23acf37fb6babf7aa3b12f5cdb0a050d39a38d1ab0824307c6dfc7744791b"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4.py",
+          "destination": "export_table_variant.py",
+          "sha256": "ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tight",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/7eb7a2a30d8ded41dd745fabf5e5ef8c77a1dd2bb9150dfa75bbc6975e8f797b.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "7eb7a2a30d8ded41dd745fabf5e5ef8c77a1dd2bb9150dfa75bbc6975e8f797b"
+        },
+        {
+          "asset": "Assets/c73ef89d6f5e679b5c0c84aabbc3406a0b3a51bb8c9a01628506ceda64c02285.json",
+          "destination": "table_C3D8.json",
+          "sha256": "c73ef89d6f5e679b5c0c84aabbc3406a0b3a51bb8c9a01628506ceda64c02285"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4.py",
+          "destination": "export_table_variant.py",
+          "sha256": "ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightWeak",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/cfb72822edb928a85e7a42e336e2dea01d9bfef81723244b740e038f899e2504.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "cfb72822edb928a85e7a42e336e2dea01d9bfef81723244b740e038f899e2504"
+        },
+        {
+          "asset": "Assets/1026fa04ccf6abbc19db33e2a995008b826bf4061122f66e154187feaf11bfec.json",
+          "destination": "table_C3D8.json",
+          "sha256": "1026fa04ccf6abbc19db33e2a995008b826bf4061122f66e154187feaf11bfec"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76.py",
+          "destination": "export_table_variant.py",
+          "sha256": "747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightFine",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/af162b10475e483905cfe54f3bd2b61e6016e04e91a1e1fe043393d33de0b89f.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "af162b10475e483905cfe54f3bd2b61e6016e04e91a1e1fe043393d33de0b89f"
+        },
+        {
+          "asset": "Assets/2feb3d6b615c966e40cbaaf41877d5e5f920e1f55f51c7a9f8710f250689119e.json",
+          "destination": "table_C3D8.json",
+          "sha256": "2feb3d6b615c966e40cbaaf41877d5e5f920e1f55f51c7a9f8710f250689119e"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4.py",
+          "destination": "export_table_variant.py",
+          "sha256": "ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightExtreme",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/71beeceeafb9d2bcb5a4da27ada1ab1e396371d48ff1abede1373d708d9baea1.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "71beeceeafb9d2bcb5a4da27ada1ab1e396371d48ff1abede1373d708d9baea1"
+        },
+        {
+          "asset": "Assets/8ddc9d559693b349d798aa02f017b3ed5bf9f73c57a21bc9f8be457ee24a2857.json",
+          "destination": "table_C3D8.json",
+          "sha256": "8ddc9d559693b349d798aa02f017b3ed5bf9f73c57a21bc9f8be457ee24a2857"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4.py",
+          "destination": "export_table_variant.py",
+          "sha256": "ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightSwitch2",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/c746e4bdf1c32376b4b4858486cc9cf181a897102543c45c51731e35cf736f60.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "c746e4bdf1c32376b4b4858486cc9cf181a897102543c45c51731e35cf736f60"
+        },
+        {
+          "asset": "Assets/b55fa984ab7d6b583cfbd91357e8633a59a7f896726499ad4dcdc3601b09f6a0.json",
+          "destination": "table_C3D8.json",
+          "sha256": "b55fa984ab7d6b583cfbd91357e8633a59a7f896726499ad4dcdc3601b09f6a0"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4.py",
+          "destination": "export_table_variant.py",
+          "sha256": "ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightSwitch32",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/6076288e0f74802072e18adc9bfbe8ae6f046dcf55696e93a98c04f213ad87e1.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "6076288e0f74802072e18adc9bfbe8ae6f046dcf55696e93a98c04f213ad87e1"
+        },
+        {
+          "asset": "Assets/5d1f528ea0f0f012e9e630e79cc747a9c05fbb38c2c9ed04ab58b45371ccb744.json",
+          "destination": "table_C3D8.json",
+          "sha256": "5d1f528ea0f0f012e9e630e79cc747a9c05fbb38c2c9ed04ab58b45371ccb744"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4.py",
+          "destination": "export_table_variant.py",
+          "sha256": "ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightSwitch64",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/42dff8b9ce6fd77d2ca84f4fb75e51093f9b8ee1215913c171a54af1743bf064.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "42dff8b9ce6fd77d2ca84f4fb75e51093f9b8ee1215913c171a54af1743bf064"
+        },
+        {
+          "asset": "Assets/dd479acb7dfd1d5c46c52e09a441ee8127118b3d2ff5a0e56ca23a263546dcd8.json",
+          "destination": "table_C3D8.json",
+          "sha256": "dd479acb7dfd1d5c46c52e09a441ee8127118b3d2ff5a0e56ca23a263546dcd8"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4.py",
+          "destination": "export_table_variant.py",
+          "sha256": "ff4e35ebaebd2faf5ceedbd79510c99a24072c413f7f8535c2fcc2e9c9e9e1d4"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "9f008f370f79c36428f3fae5061b0fda6af687a0441eca1cafaadba4cb670f2e"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightSupport2",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/5e89eb56d406965f5024dab5a26a359ec601439b699372957a6ba0bdaa62da77.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "5e89eb56d406965f5024dab5a26a359ec601439b699372957a6ba0bdaa62da77"
+        },
+        {
+          "asset": "Assets/fe0ba17612dcc93a29f7aa5a14efee71520bf5c55845d7499ab76fbe75edcb65.json",
+          "destination": "table_C3D8.json",
+          "sha256": "fe0ba17612dcc93a29f7aa5a14efee71520bf5c55845d7499ab76fbe75edcb65"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76.py",
+          "destination": "export_table_variant.py",
+          "sha256": "747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightSupport32",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/c39d1e2a88ba399b657ef1a7d010ec4da35b0a7d27281c14c0c98867949d1605.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "c39d1e2a88ba399b657ef1a7d010ec4da35b0a7d27281c14c0c98867949d1605"
+        },
+        {
+          "asset": "Assets/da56ec3fbc72550bb009f3d847ec9af305c10ec5a44ed965d30cdbaef7c40c2d.json",
+          "destination": "table_C3D8.json",
+          "sha256": "da56ec3fbc72550bb009f3d847ec9af305c10ec5a44ed965d30cdbaef7c40c2d"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76.py",
+          "destination": "export_table_variant.py",
+          "sha256": "747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    },
+    {
+      "id": "plate20_contact_tightSupport64",
+      "files": [
+        {
+          "asset": "Assets/7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d.inp",
+          "destination": "heat.inp",
+          "sha256": "7e60190642763b2b17d5ec884b0dbb60a905706afce0bc03f9ab119af4b2ad4d"
+        },
+        {
+          "asset": "Assets/5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e.json",
+          "destination": "source_mesh.json",
+          "sha256": "5b1b08a9fae8644666f774f5131216b4d7c995369254fe749cdbf025f408971e"
+        },
+        {
+          "asset": "Assets/fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71.json",
+          "destination": "source_meta.json",
+          "sha256": "fb18427672e9eb438ca90a0407b91d3c1b4df2a78b932b382ef5625997fdfd71"
+        },
+        {
+          "asset": "Assets/fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493.json",
+          "destination": "source_config.json",
+          "sha256": "fbef47f571870c5ffbfbb8c4bb9c9c005858dcc4b0d2a5cd68f4afb08cf8c493"
+        },
+        {
+          "asset": "Assets/00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9.py",
+          "destination": "export_study.py",
+          "sha256": "00752e85f3396bcc2f3951e7c34a301b4f475917518d5995140f85c4d4ff7db9"
+        },
+        {
+          "asset": "Assets/341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f.py",
+          "destination": "export_order_variant.py",
+          "sha256": "341ebebfb3975c4ce2734eb083d51809707d498640b37ec464ba893e9879210f"
+        },
+        {
+          "asset": "Assets/b556f8c15c18a8a664c588ab59973b710db67136c07a179aa3123642040c1f49.inp",
+          "destination": "table_C3D8.inp",
+          "sha256": "b556f8c15c18a8a664c588ab59973b710db67136c07a179aa3123642040c1f49"
+        },
+        {
+          "asset": "Assets/76fe6dcb24e09eba3f54f89b71140e20c367d6a45c29626ba1da80b87b7592f7.json",
+          "destination": "table_C3D8.json",
+          "sha256": "76fe6dcb24e09eba3f54f89b71140e20c367d6a45c29626ba1da80b87b7592f7"
+        },
+        {
+          "asset": "Assets/4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f.json",
+          "destination": "table_manifest.json",
+          "sha256": "4ef0cac63006b307499c963787172a2cb71f1113f814662ce0b77a053bd8994f"
+        },
+        {
+          "asset": "Assets/747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76.py",
+          "destination": "export_table_variant.py",
+          "sha256": "747f0edd0272a7a58c6fbeef7a47d0672ce9db0e39117b91eb34ae7ed3db3a76"
+        },
+        {
+          "asset": "Assets/fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9.py",
+          "destination": "contact_geometry.py",
+          "sha256": "fdc6cbbe8290e8729db2e688764b2ecadda7fdad45a1a09953489e931e141bd9"
+        },
+        {
+          "asset": "Assets/c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905.py",
+          "destination": "audit_native_balance.py",
+          "sha256": "c75cd6344d4c82186f74001c203957905e6a778fbfa2932bb258416ee22db905"
+        },
+        {
+          "asset": "Assets/6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3.py",
+          "destination": "audit_contact_kinematics.py",
+          "sha256": "6d212f0b9adbe830875e460b1b733501799cee93f55bf71dcb81ce5c4a52b4b3"
+        },
+        {
+          "asset": "Assets/45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3.py",
+          "destination": "export_support_strains.py",
+          "sha256": "45204c7d302b1dd15206ba419b17a8efaa0ee2bad865cd10203b2051f84cdcb3"
+        }
+      ],
+      "jobs": [
+        {
+          "job": "heat",
+          "input": "heat.inp",
+          "kind": "thermal"
+        },
+        {
+          "job": "table_C3D8",
+          "input": "table_C3D8.inp",
+          "kind": "mechanical"
+        }
+      ],
+      "exports": [
+        {
+          "arguments": [
+            "export_table_variant.py"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_native_balance.py",
+            "table_C3D8"
+          ]
+        },
+        {
+          "arguments": [
+            "audit_contact_kinematics.py"
+          ]
+        },
+        {
+          "arguments": [
+            "export_support_strains.py",
+            "table_C3D8"
+          ]
+        }
+      ],
+      "cpus": 2,
+      "memory_gb": 2
+    }
+  ]
+}

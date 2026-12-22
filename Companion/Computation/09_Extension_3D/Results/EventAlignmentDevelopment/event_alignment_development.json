@@ -1,0 +1,101 @@
+{
+  "protocol": {
+    "development_only": true,
+    "source": "Stationary-hold development cases",
+    "algorithm": "Detect maximal exactly constant full temperature fields, finish the preceding active segment with a true equilibrium anchor, copy the complete state through the constant interval, and restart the same embedded strategy in each nonconstant segment using local time indices. No fine reference enters event detection.",
+    "tolerances_MPa": [
+      1,
+      5
+    ]
+  },
+  "cases": [
+    {
+      "variant": "original",
+      "tolerance_MPa": 1,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 2.4845322119911657,
+      "solver_work": 12696576.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 116,
+      "elapsed_s": 16.6685152,
+      "max_free_force_N": 9.8870356346481e-09
+    },
+    {
+      "variant": "original",
+      "tolerance_MPa": 5,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 107.03889679881661,
+      "solver_work": 10320384.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 80,
+      "elapsed_s": 11.7463334,
+      "max_free_force_N": 9.01880703452207e-09
+    },
+    {
+      "variant": "idle_after20",
+      "tolerance_MPa": 1,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 2.4845322119911657,
+      "solver_work": 12696576.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 116,
+      "elapsed_s": 17.1634161,
+      "max_free_force_N": 9.8870356346481e-09
+    },
+    {
+      "variant": "idle_after20",
+      "tolerance_MPa": 5,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 107.03889679881661,
+      "solver_work": 10320384.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 80,
+      "elapsed_s": 12.2576785,
+      "max_free_force_N": 9.01880703452207e-09
+    },
+    {
+      "variant": "idle_after40",
+      "tolerance_MPa": 1,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 2.4845322119911657,
+      "solver_work": 12696576.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 116,
+      "elapsed_s": 18.5203683,
+      "max_free_force_N": 9.8870356346481e-09
+    },
+    {
+      "variant": "idle_after40",
+      "tolerance_MPa": 5,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 107.03889679881661,
+      "solver_work": 10320384.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 80,
+      "elapsed_s": 13.0756961,
+      "max_free_force_N": 9.01880703452207e-09
+    },
+    {
+      "variant": "idle_both",
+      "tolerance_MPa": 1,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 2.4845322119911657,
+      "solver_work": 12696576.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 116,
+      "elapsed_s": 17.9235067,
+      "max_free_force_N": 9.8870356346481e-09
+    },
+    {
+      "variant": "idle_both",
+      "tolerance_MPa": 5,
+      "aligned_path_stress_difference_MPa": 0,
+      "final_stress_error_to_fine_MPa": 107.03889679881661,
+      "solver_work": 10320384.0,
+      "output_work": 147456,
+      "actual_solved_anchors": 80,
+      "elapsed_s": 13.7299304,
+      "max_free_force_N": 9.01880703452207e-09
+    }
+  ]
+}

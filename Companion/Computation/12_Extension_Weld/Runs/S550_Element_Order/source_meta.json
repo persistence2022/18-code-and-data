@@ -1,0 +1,3018 @@
+{
+  "case_name": "G01_gauss2_calibrated",
+  "source_config": "config.json",
+  "config": {
+    "case_name": "G01_gauss2_calibrated",
+    "runtime": {
+      "abaqus_command": "abaqus"
+    },
+    "solver": {
+      "cpus": 4,
+      "deltmx_C": 80,
+      "mechanical_element": "C3D8R",
+      "nlgeom": false
+    },
+    "material": {
+      "table_csv": "material_wang_fig5.csv",
+      "E_floor_MPa": 100,
+      "yield_floor_MPa": 1,
+      "poisson_ratio": 0.3,
+      "chaboche": {
+        "sigma0_MPa": 503.06,
+        "C1_MPa": 16907,
+        "gamma1": 64.008,
+        "C2_MPa": 21607,
+        "gamma2": 461.79,
+        "Qinf_MPa": -67.44,
+        "b": 1.048
+      }
+    },
+    "process": {
+      "current_A": [
+        140,
+        125,
+        125,
+        130,
+        135,
+        125,
+        135
+      ],
+      "voltage_V": 20,
+      "speed_mm_s": [
+        2.4,
+        1.4,
+        1.8,
+        1.7,
+        3.3,
+        3.1,
+        2.1
+      ],
+      "efficiency": [
+        0.28,
+        0.28,
+        0.168,
+        0.392,
+        0.168,
+        0.28,
+        0.392
+      ]
+    },
+    "heat_source": {
+      "a_front_mm": 7,
+      "a_rear_mm": 12,
+      "b_mm": 8,
+      "c_mm": 4,
+      "integration": "gauss2"
+    },
+    "mesh": {
+      "ny": 10,
+      "weld_columns": 6,
+      "near_base_columns": 4,
+      "mid_dx_mm": 5,
+      "max_dz_mm": 3.5
+    },
+    "time": {
+      "substeps_per_segment": 1,
+      "activation_s": 0.001,
+      "interpass_s": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "final_cooling_s": 3600
+    },
+    "thermal": {
+      "ambient_C": 36,
+      "film_W_m2K": 50,
+      "emissivity": 0.4
+    },
+    "probes": {
+      "fusion_offset_mm": 12.2970053838
+    },
+    "model_assumptions": {
+      "source": "Wang and Qian 2022, doi:10.1016/j.ijfatigue.2022.106992, 20 mm 7 passes",
+      "ambient": "36 C estimated from digitized initial measured temperature",
+      "probe_offset": "Distances interpreted from fusion boundary per text; coordinate ambiguity retained",
+      "calibration": "Only measured temperature curves at labels -30 and +30 mm may be used for calibration; all stresses and remaining 8 temperature curves held out",
+      "numerical_study": "Separate space and source-time changes, compared against G01; no convergence assertion from two resolutions"
+    },
+    "inverse_model": {
+      "eta_global": 0.28,
+      "beta": 0.4,
+      "pass_sides": [
+        0,
+        0,
+        -1,
+        1,
+        -1,
+        0,
+        1
+      ]
+    }
+  },
+  "units": {
+    "length": "mm",
+    "force": "N",
+    "time": "s",
+    "mass": "tonne",
+    "temperature": "C",
+    "heat_flux_BF": "N/(mm^2 s)",
+    "power_internal": "N mm/s",
+    "audit_power": "W"
+  },
+  "node_count": 5049,
+  "element_count": 4000,
+  "mesh_checks": {
+    "total_volume_mm3": 272000.0,
+    "analytical_volume_mm3": 272000.0,
+    "weld_volume_mm3": 10437.604307034013,
+    "analytical_weld_volume_mm3": 10437.604307034013,
+    "volume_by_pass_mm3": {
+      "0": 261562.39569296592,
+      "1": 609.504172281359,
+      "2": 1348.5125168440804,
+      "3": 1362.4355652982126,
+      "4": 1362.4355652982126,
+      "5": 1918.2388291040472,
+      "6": 1918.2388291040472,
+      "7": 1918.2388291040472
+    },
+    "nonmanifold_faces": 0,
+    "interior_face_count": 11020,
+    "external_face_count": 1960
+  },
+  "steps": [
+    {
+      "index": 1,
+      "name": "INITIAL_REMOVE",
+      "kind": "initial",
+      "pass_id": 0,
+      "segment": 0,
+      "duration_s": 0.001,
+      "start_s": 0.0,
+      "end_s": 0.001,
+      "expected_active_elements": 3520,
+      "exposed_face_count": 1904
+    },
+    {
+      "index": 2,
+      "name": "ADD_P1_S001",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 1,
+      "duration_s": 0.001,
+      "start_s": 0.001,
+      "end_s": 0.002,
+      "expected_active_elements": 3532,
+      "exposed_face_count": 1936
+    },
+    {
+      "index": 3,
+      "name": "WELD_P1_S001_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 1,
+      "duration_s": 1.6666666666666667,
+      "start_s": 0.002,
+      "end_s": 1.6686666666666667,
+      "expected_active_elements": 3532,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        2.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 4,
+      "name": "ADD_P1_S002",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 2,
+      "duration_s": 0.001,
+      "start_s": 1.6686666666666667,
+      "end_s": 1.6696666666666666,
+      "expected_active_elements": 3544,
+      "exposed_face_count": 1944
+    },
+    {
+      "index": 5,
+      "name": "WELD_P1_S002_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 2,
+      "duration_s": 1.6666666666666667,
+      "start_s": 1.6696666666666666,
+      "end_s": 3.336333333333333,
+      "expected_active_elements": 3544,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        6.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 6,
+      "name": "ADD_P1_S003",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 3,
+      "duration_s": 0.001,
+      "start_s": 3.336333333333333,
+      "end_s": 3.337333333333333,
+      "expected_active_elements": 3556,
+      "exposed_face_count": 1952
+    },
+    {
+      "index": 7,
+      "name": "WELD_P1_S003_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 3,
+      "duration_s": 1.6666666666666667,
+      "start_s": 3.337333333333333,
+      "end_s": 5.004,
+      "expected_active_elements": 3556,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        10.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 8,
+      "name": "ADD_P1_S004",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 4,
+      "duration_s": 0.001,
+      "start_s": 5.004,
+      "end_s": 5.005,
+      "expected_active_elements": 3568,
+      "exposed_face_count": 1960
+    },
+    {
+      "index": 9,
+      "name": "WELD_P1_S004_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 4,
+      "duration_s": 1.6666666666666667,
+      "start_s": 5.005,
+      "end_s": 6.671666666666667,
+      "expected_active_elements": 3568,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        14.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 10,
+      "name": "ADD_P1_S005",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 5,
+      "duration_s": 0.001,
+      "start_s": 6.671666666666667,
+      "end_s": 6.672666666666667,
+      "expected_active_elements": 3580,
+      "exposed_face_count": 1968
+    },
+    {
+      "index": 11,
+      "name": "WELD_P1_S005_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 5,
+      "duration_s": 1.6666666666666667,
+      "start_s": 6.672666666666667,
+      "end_s": 8.339333333333334,
+      "expected_active_elements": 3580,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        18.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 12,
+      "name": "ADD_P1_S006",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 6,
+      "duration_s": 0.001,
+      "start_s": 8.339333333333334,
+      "end_s": 8.340333333333334,
+      "expected_active_elements": 3592,
+      "exposed_face_count": 1976
+    },
+    {
+      "index": 13,
+      "name": "WELD_P1_S006_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 6,
+      "duration_s": 1.6666666666666667,
+      "start_s": 8.340333333333334,
+      "end_s": 10.007,
+      "expected_active_elements": 3592,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        22.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 14,
+      "name": "ADD_P1_S007",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 7,
+      "duration_s": 0.001,
+      "start_s": 10.007,
+      "end_s": 10.008,
+      "expected_active_elements": 3604,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 15,
+      "name": "WELD_P1_S007_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 7,
+      "duration_s": 1.6666666666666667,
+      "start_s": 10.008,
+      "end_s": 11.674666666666665,
+      "expected_active_elements": 3604,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        26.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 16,
+      "name": "ADD_P1_S008",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 8,
+      "duration_s": 0.001,
+      "start_s": 11.674666666666665,
+      "end_s": 11.675666666666665,
+      "expected_active_elements": 3616,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 17,
+      "name": "WELD_P1_S008_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 8,
+      "duration_s": 1.6666666666666667,
+      "start_s": 11.675666666666665,
+      "end_s": 13.34233333333333,
+      "expected_active_elements": 3616,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        30.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 18,
+      "name": "ADD_P1_S009",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 9,
+      "duration_s": 0.001,
+      "start_s": 13.34233333333333,
+      "end_s": 13.34333333333333,
+      "expected_active_elements": 3628,
+      "exposed_face_count": 2000
+    },
+    {
+      "index": 19,
+      "name": "WELD_P1_S009_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 9,
+      "duration_s": 1.6666666666666667,
+      "start_s": 13.34333333333333,
+      "end_s": 15.009999999999996,
+      "expected_active_elements": 3628,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        34.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 20,
+      "name": "ADD_P1_S010",
+      "kind": "activate",
+      "pass_id": 1,
+      "segment": 10,
+      "duration_s": 0.001,
+      "start_s": 15.009999999999996,
+      "end_s": 15.010999999999996,
+      "expected_active_elements": 3640,
+      "exposed_face_count": 2008
+    },
+    {
+      "index": 21,
+      "name": "WELD_P1_S010_U01",
+      "kind": "weld",
+      "pass_id": 1,
+      "segment": 10,
+      "duration_s": 1.6666666666666667,
+      "start_s": 15.010999999999996,
+      "end_s": 16.677666666666664,
+      "expected_active_elements": 3640,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        38.0,
+        4.0
+      ],
+      "target_power_W": 784.0,
+      "process": {
+        "current_A": 140.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 22,
+      "name": "INTERPASS_1",
+      "kind": "interpass",
+      "pass_id": 1,
+      "segment": 0,
+      "duration_s": 5.0,
+      "start_s": 16.677666666666664,
+      "end_s": 21.677666666666664,
+      "expected_active_elements": 3640
+    },
+    {
+      "index": 23,
+      "name": "ADD_P2_S001",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 1,
+      "duration_s": 0.001,
+      "start_s": 21.677666666666664,
+      "end_s": 21.678666666666665,
+      "expected_active_elements": 3652,
+      "exposed_face_count": 2028
+    },
+    {
+      "index": 24,
+      "name": "WELD_P2_S001_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 1,
+      "duration_s": 2.857142857142857,
+      "start_s": 21.678666666666665,
+      "end_s": 24.535809523809522,
+      "expected_active_elements": 3652,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        2.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 25,
+      "name": "ADD_P2_S002",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 2,
+      "duration_s": 0.001,
+      "start_s": 24.535809523809522,
+      "end_s": 24.536809523809524,
+      "expected_active_elements": 3664,
+      "exposed_face_count": 2024
+    },
+    {
+      "index": 26,
+      "name": "WELD_P2_S002_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 2,
+      "duration_s": 2.857142857142857,
+      "start_s": 24.536809523809524,
+      "end_s": 27.39395238095238,
+      "expected_active_elements": 3664,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        6.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 27,
+      "name": "ADD_P2_S003",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 3,
+      "duration_s": 0.001,
+      "start_s": 27.39395238095238,
+      "end_s": 27.394952380952382,
+      "expected_active_elements": 3676,
+      "exposed_face_count": 2020
+    },
+    {
+      "index": 28,
+      "name": "WELD_P2_S003_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 3,
+      "duration_s": 2.857142857142857,
+      "start_s": 27.394952380952382,
+      "end_s": 30.25209523809524,
+      "expected_active_elements": 3676,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        10.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 29,
+      "name": "ADD_P2_S004",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 4,
+      "duration_s": 0.001,
+      "start_s": 30.25209523809524,
+      "end_s": 30.25309523809524,
+      "expected_active_elements": 3688,
+      "exposed_face_count": 2016
+    },
+    {
+      "index": 30,
+      "name": "WELD_P2_S004_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 4,
+      "duration_s": 2.857142857142857,
+      "start_s": 30.25309523809524,
+      "end_s": 33.110238095238095,
+      "expected_active_elements": 3688,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        14.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 31,
+      "name": "ADD_P2_S005",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 5,
+      "duration_s": 0.001,
+      "start_s": 33.110238095238095,
+      "end_s": 33.11123809523809,
+      "expected_active_elements": 3700,
+      "exposed_face_count": 2012
+    },
+    {
+      "index": 32,
+      "name": "WELD_P2_S005_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 5,
+      "duration_s": 2.857142857142857,
+      "start_s": 33.11123809523809,
+      "end_s": 35.96838095238095,
+      "expected_active_elements": 3700,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        18.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 33,
+      "name": "ADD_P2_S006",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 6,
+      "duration_s": 0.001,
+      "start_s": 35.96838095238095,
+      "end_s": 35.969380952380945,
+      "expected_active_elements": 3712,
+      "exposed_face_count": 2008
+    },
+    {
+      "index": 34,
+      "name": "WELD_P2_S006_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 6,
+      "duration_s": 2.857142857142857,
+      "start_s": 35.969380952380945,
+      "end_s": 38.8265238095238,
+      "expected_active_elements": 3712,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        22.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 35,
+      "name": "ADD_P2_S007",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 7,
+      "duration_s": 0.001,
+      "start_s": 38.8265238095238,
+      "end_s": 38.8275238095238,
+      "expected_active_elements": 3724,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 36,
+      "name": "WELD_P2_S007_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 7,
+      "duration_s": 2.857142857142857,
+      "start_s": 38.8275238095238,
+      "end_s": 41.68466666666665,
+      "expected_active_elements": 3724,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        26.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 37,
+      "name": "ADD_P2_S008",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 8,
+      "duration_s": 0.001,
+      "start_s": 41.68466666666665,
+      "end_s": 41.68566666666665,
+      "expected_active_elements": 3736,
+      "exposed_face_count": 2000
+    },
+    {
+      "index": 38,
+      "name": "WELD_P2_S008_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 8,
+      "duration_s": 2.857142857142857,
+      "start_s": 41.68566666666665,
+      "end_s": 44.5428095238095,
+      "expected_active_elements": 3736,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        30.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 39,
+      "name": "ADD_P2_S009",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 9,
+      "duration_s": 0.001,
+      "start_s": 44.5428095238095,
+      "end_s": 44.5438095238095,
+      "expected_active_elements": 3748,
+      "exposed_face_count": 1996
+    },
+    {
+      "index": 40,
+      "name": "WELD_P2_S009_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 9,
+      "duration_s": 2.857142857142857,
+      "start_s": 44.5438095238095,
+      "end_s": 47.400952380952354,
+      "expected_active_elements": 3748,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        34.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 41,
+      "name": "ADD_P2_S010",
+      "kind": "activate",
+      "pass_id": 2,
+      "segment": 10,
+      "duration_s": 0.001,
+      "start_s": 47.400952380952354,
+      "end_s": 47.40195238095235,
+      "expected_active_elements": 3760,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 42,
+      "name": "WELD_P2_S010_U01",
+      "kind": "weld",
+      "pass_id": 2,
+      "segment": 10,
+      "duration_s": 2.857142857142857,
+      "start_s": 47.40195238095235,
+      "end_s": 50.259095238095206,
+      "expected_active_elements": 3760,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        38.0,
+        8.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.4,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 43,
+      "name": "INTERPASS_2",
+      "kind": "interpass",
+      "pass_id": 2,
+      "segment": 0,
+      "duration_s": 5.0,
+      "start_s": 50.259095238095206,
+      "end_s": 55.259095238095206,
+      "expected_active_elements": 3760
+    },
+    {
+      "index": 44,
+      "name": "ADD_P3_S001",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 1,
+      "duration_s": 0.001,
+      "start_s": 55.259095238095206,
+      "end_s": 55.260095238095204,
+      "expected_active_elements": 3766,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 45,
+      "name": "WELD_P3_S001_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 1,
+      "duration_s": 2.2222222222222223,
+      "start_s": 55.260095238095204,
+      "end_s": 57.482317460317425,
+      "expected_active_elements": 3766,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        2.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 46,
+      "name": "ADD_P3_S002",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 2,
+      "duration_s": 0.001,
+      "start_s": 57.482317460317425,
+      "end_s": 57.48331746031742,
+      "expected_active_elements": 3772,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 47,
+      "name": "WELD_P3_S002_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 2,
+      "duration_s": 2.2222222222222223,
+      "start_s": 57.48331746031742,
+      "end_s": 59.705539682539644,
+      "expected_active_elements": 3772,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        6.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 48,
+      "name": "ADD_P3_S003",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 3,
+      "duration_s": 0.001,
+      "start_s": 59.705539682539644,
+      "end_s": 59.70653968253964,
+      "expected_active_elements": 3778,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 49,
+      "name": "WELD_P3_S003_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 3,
+      "duration_s": 2.2222222222222223,
+      "start_s": 59.70653968253964,
+      "end_s": 61.92876190476186,
+      "expected_active_elements": 3778,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        10.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 50,
+      "name": "ADD_P3_S004",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 4,
+      "duration_s": 0.001,
+      "start_s": 61.92876190476186,
+      "end_s": 61.92976190476186,
+      "expected_active_elements": 3784,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 51,
+      "name": "WELD_P3_S004_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 4,
+      "duration_s": 2.2222222222222223,
+      "start_s": 61.92976190476186,
+      "end_s": 64.15198412698409,
+      "expected_active_elements": 3784,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        14.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 52,
+      "name": "ADD_P3_S005",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 5,
+      "duration_s": 0.001,
+      "start_s": 64.15198412698409,
+      "end_s": 64.1529841269841,
+      "expected_active_elements": 3790,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 53,
+      "name": "WELD_P3_S005_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 5,
+      "duration_s": 2.2222222222222223,
+      "start_s": 64.1529841269841,
+      "end_s": 66.37520634920632,
+      "expected_active_elements": 3790,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        18.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 54,
+      "name": "ADD_P3_S006",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 6,
+      "duration_s": 0.001,
+      "start_s": 66.37520634920632,
+      "end_s": 66.37620634920633,
+      "expected_active_elements": 3796,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 55,
+      "name": "WELD_P3_S006_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 6,
+      "duration_s": 2.2222222222222223,
+      "start_s": 66.37620634920633,
+      "end_s": 68.59842857142856,
+      "expected_active_elements": 3796,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        22.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 56,
+      "name": "ADD_P3_S007",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 7,
+      "duration_s": 0.001,
+      "start_s": 68.59842857142856,
+      "end_s": 68.59942857142856,
+      "expected_active_elements": 3802,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 57,
+      "name": "WELD_P3_S007_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 7,
+      "duration_s": 2.2222222222222223,
+      "start_s": 68.59942857142856,
+      "end_s": 70.82165079365079,
+      "expected_active_elements": 3802,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        26.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 58,
+      "name": "ADD_P3_S008",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 8,
+      "duration_s": 0.001,
+      "start_s": 70.82165079365079,
+      "end_s": 70.8226507936508,
+      "expected_active_elements": 3808,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 59,
+      "name": "WELD_P3_S008_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 8,
+      "duration_s": 2.2222222222222223,
+      "start_s": 70.8226507936508,
+      "end_s": 73.04487301587302,
+      "expected_active_elements": 3808,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        30.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 60,
+      "name": "ADD_P3_S009",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 9,
+      "duration_s": 0.001,
+      "start_s": 73.04487301587302,
+      "end_s": 73.04587301587303,
+      "expected_active_elements": 3814,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 61,
+      "name": "WELD_P3_S009_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 9,
+      "duration_s": 2.2222222222222223,
+      "start_s": 73.04587301587303,
+      "end_s": 75.26809523809526,
+      "expected_active_elements": 3814,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        34.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 62,
+      "name": "ADD_P3_S010",
+      "kind": "activate",
+      "pass_id": 3,
+      "segment": 10,
+      "duration_s": 0.001,
+      "start_s": 75.26809523809526,
+      "end_s": 75.26909523809526,
+      "expected_active_elements": 3820,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 63,
+      "name": "WELD_P3_S010_U01",
+      "kind": "weld",
+      "pass_id": 3,
+      "segment": 10,
+      "duration_s": 2.2222222222222223,
+      "start_s": 75.26909523809526,
+      "end_s": 77.49131746031749,
+      "expected_active_elements": 3820,
+      "subsegment": 1,
+      "source_position_mm": [
+        -4.1277767497325675,
+        38.0,
+        13.0
+      ],
+      "target_power_W": 420.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.8,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 64,
+      "name": "INTERPASS_3",
+      "kind": "interpass",
+      "pass_id": 3,
+      "segment": 0,
+      "duration_s": 5.0,
+      "start_s": 77.49131746031749,
+      "end_s": 82.49131746031749,
+      "expected_active_elements": 3820
+    },
+    {
+      "index": 65,
+      "name": "ADD_P4_S001",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 1,
+      "duration_s": 0.001,
+      "start_s": 82.49131746031749,
+      "end_s": 82.4923174603175,
+      "expected_active_elements": 3826,
+      "exposed_face_count": 2012
+    },
+    {
+      "index": 66,
+      "name": "WELD_P4_S001_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 1,
+      "duration_s": 2.3529411764705883,
+      "start_s": 82.4923174603175,
+      "end_s": 84.84525863678809,
+      "expected_active_elements": 3826,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        2.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 67,
+      "name": "ADD_P4_S002",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 2,
+      "duration_s": 0.001,
+      "start_s": 84.84525863678809,
+      "end_s": 84.8462586367881,
+      "expected_active_elements": 3832,
+      "exposed_face_count": 2008
+    },
+    {
+      "index": 68,
+      "name": "WELD_P4_S002_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 2,
+      "duration_s": 2.3529411764705883,
+      "start_s": 84.8462586367881,
+      "end_s": 87.19919981325869,
+      "expected_active_elements": 3832,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        6.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 69,
+      "name": "ADD_P4_S003",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 3,
+      "duration_s": 0.001,
+      "start_s": 87.19919981325869,
+      "end_s": 87.20019981325869,
+      "expected_active_elements": 3838,
+      "exposed_face_count": 2004
+    },
+    {
+      "index": 70,
+      "name": "WELD_P4_S003_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 3,
+      "duration_s": 2.3529411764705883,
+      "start_s": 87.20019981325869,
+      "end_s": 89.55314098972929,
+      "expected_active_elements": 3838,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        10.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 71,
+      "name": "ADD_P4_S004",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 4,
+      "duration_s": 0.001,
+      "start_s": 89.55314098972929,
+      "end_s": 89.55414098972929,
+      "expected_active_elements": 3844,
+      "exposed_face_count": 2000
+    },
+    {
+      "index": 72,
+      "name": "WELD_P4_S004_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 4,
+      "duration_s": 2.3529411764705883,
+      "start_s": 89.55414098972929,
+      "end_s": 91.90708216619988,
+      "expected_active_elements": 3844,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        14.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 73,
+      "name": "ADD_P4_S005",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 5,
+      "duration_s": 0.001,
+      "start_s": 91.90708216619988,
+      "end_s": 91.90808216619989,
+      "expected_active_elements": 3850,
+      "exposed_face_count": 1996
+    },
+    {
+      "index": 74,
+      "name": "WELD_P4_S005_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 5,
+      "duration_s": 2.3529411764705883,
+      "start_s": 91.90808216619989,
+      "end_s": 94.26102334267048,
+      "expected_active_elements": 3850,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        18.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 75,
+      "name": "ADD_P4_S006",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 6,
+      "duration_s": 0.001,
+      "start_s": 94.26102334267048,
+      "end_s": 94.26202334267049,
+      "expected_active_elements": 3856,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 76,
+      "name": "WELD_P4_S006_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 6,
+      "duration_s": 2.3529411764705883,
+      "start_s": 94.26202334267049,
+      "end_s": 96.61496451914108,
+      "expected_active_elements": 3856,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        22.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 77,
+      "name": "ADD_P4_S007",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 7,
+      "duration_s": 0.001,
+      "start_s": 96.61496451914108,
+      "end_s": 96.61596451914109,
+      "expected_active_elements": 3862,
+      "exposed_face_count": 1988
+    },
+    {
+      "index": 78,
+      "name": "WELD_P4_S007_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 7,
+      "duration_s": 2.3529411764705883,
+      "start_s": 96.61596451914109,
+      "end_s": 98.96890569561168,
+      "expected_active_elements": 3862,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        26.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 79,
+      "name": "ADD_P4_S008",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 8,
+      "duration_s": 0.001,
+      "start_s": 98.96890569561168,
+      "end_s": 98.96990569561169,
+      "expected_active_elements": 3868,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 80,
+      "name": "WELD_P4_S008_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 8,
+      "duration_s": 2.3529411764705883,
+      "start_s": 98.96990569561169,
+      "end_s": 101.32284687208228,
+      "expected_active_elements": 3868,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        30.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 81,
+      "name": "ADD_P4_S009",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 9,
+      "duration_s": 0.001,
+      "start_s": 101.32284687208228,
+      "end_s": 101.32384687208229,
+      "expected_active_elements": 3874,
+      "exposed_face_count": 1980
+    },
+    {
+      "index": 82,
+      "name": "WELD_P4_S009_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 9,
+      "duration_s": 2.3529411764705883,
+      "start_s": 101.32384687208229,
+      "end_s": 103.67678804855288,
+      "expected_active_elements": 3874,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        34.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 83,
+      "name": "ADD_P4_S010",
+      "kind": "activate",
+      "pass_id": 4,
+      "segment": 10,
+      "duration_s": 0.001,
+      "start_s": 103.67678804855288,
+      "end_s": 103.67778804855288,
+      "expected_active_elements": 3880,
+      "exposed_face_count": 1976
+    },
+    {
+      "index": 84,
+      "name": "WELD_P4_S010_U01",
+      "kind": "weld",
+      "pass_id": 4,
+      "segment": 10,
+      "duration_s": 2.3529411764705883,
+      "start_s": 103.67778804855288,
+      "end_s": 106.03072922502348,
+      "expected_active_elements": 3880,
+      "subsegment": 1,
+      "source_position_mm": [
+        4.1277767497325675,
+        38.0,
+        13.0
+      ],
+      "target_power_W": 1019.2,
+      "process": {
+        "current_A": 130.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 1.7,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 85,
+      "name": "INTERPASS_4",
+      "kind": "interpass",
+      "pass_id": 4,
+      "segment": 0,
+      "duration_s": 5.0,
+      "start_s": 106.03072922502348,
+      "end_s": 111.03072922502348,
+      "expected_active_elements": 3880
+    },
+    {
+      "index": 86,
+      "name": "ADD_P5_S001",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 1,
+      "duration_s": 0.001,
+      "start_s": 111.03072922502348,
+      "end_s": 111.03172922502348,
+      "expected_active_elements": 3884,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 87,
+      "name": "WELD_P5_S001_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 1,
+      "duration_s": 1.2121212121212122,
+      "start_s": 111.03172922502348,
+      "end_s": 112.2438504371447,
+      "expected_active_elements": 3884,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        2.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 88,
+      "name": "ADD_P5_S002",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 2,
+      "duration_s": 0.001,
+      "start_s": 112.2438504371447,
+      "end_s": 112.2448504371447,
+      "expected_active_elements": 3888,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 89,
+      "name": "WELD_P5_S002_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 2,
+      "duration_s": 1.2121212121212122,
+      "start_s": 112.2448504371447,
+      "end_s": 113.45697164926592,
+      "expected_active_elements": 3888,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        6.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 90,
+      "name": "ADD_P5_S003",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 3,
+      "duration_s": 0.001,
+      "start_s": 113.45697164926592,
+      "end_s": 113.45797164926593,
+      "expected_active_elements": 3892,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 91,
+      "name": "WELD_P5_S003_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 3,
+      "duration_s": 1.2121212121212122,
+      "start_s": 113.45797164926593,
+      "end_s": 114.67009286138715,
+      "expected_active_elements": 3892,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        10.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 92,
+      "name": "ADD_P5_S004",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 4,
+      "duration_s": 0.001,
+      "start_s": 114.67009286138715,
+      "end_s": 114.67109286138715,
+      "expected_active_elements": 3896,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 93,
+      "name": "WELD_P5_S004_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 4,
+      "duration_s": 1.2121212121212122,
+      "start_s": 114.67109286138715,
+      "end_s": 115.88321407350837,
+      "expected_active_elements": 3896,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        14.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 94,
+      "name": "ADD_P5_S005",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 5,
+      "duration_s": 0.001,
+      "start_s": 115.88321407350837,
+      "end_s": 115.88421407350837,
+      "expected_active_elements": 3900,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 95,
+      "name": "WELD_P5_S005_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 5,
+      "duration_s": 1.2121212121212122,
+      "start_s": 115.88421407350837,
+      "end_s": 117.09633528562959,
+      "expected_active_elements": 3900,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        18.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 96,
+      "name": "ADD_P5_S006",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 6,
+      "duration_s": 0.001,
+      "start_s": 117.09633528562959,
+      "end_s": 117.0973352856296,
+      "expected_active_elements": 3904,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 97,
+      "name": "WELD_P5_S006_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 6,
+      "duration_s": 1.2121212121212122,
+      "start_s": 117.0973352856296,
+      "end_s": 118.30945649775082,
+      "expected_active_elements": 3904,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        22.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 98,
+      "name": "ADD_P5_S007",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 7,
+      "duration_s": 0.001,
+      "start_s": 118.30945649775082,
+      "end_s": 118.31045649775082,
+      "expected_active_elements": 3908,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 99,
+      "name": "WELD_P5_S007_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 7,
+      "duration_s": 1.2121212121212122,
+      "start_s": 118.31045649775082,
+      "end_s": 119.52257770987204,
+      "expected_active_elements": 3908,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        26.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 100,
+      "name": "ADD_P5_S008",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 8,
+      "duration_s": 0.001,
+      "start_s": 119.52257770987204,
+      "end_s": 119.52357770987204,
+      "expected_active_elements": 3912,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 101,
+      "name": "WELD_P5_S008_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 8,
+      "duration_s": 1.2121212121212122,
+      "start_s": 119.52357770987204,
+      "end_s": 120.73569892199326,
+      "expected_active_elements": 3912,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        30.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 102,
+      "name": "ADD_P5_S009",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 9,
+      "duration_s": 0.001,
+      "start_s": 120.73569892199326,
+      "end_s": 120.73669892199327,
+      "expected_active_elements": 3916,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 103,
+      "name": "WELD_P5_S009_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 9,
+      "duration_s": 1.2121212121212122,
+      "start_s": 120.73669892199327,
+      "end_s": 121.94882013411448,
+      "expected_active_elements": 3916,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        34.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 104,
+      "name": "ADD_P5_S010",
+      "kind": "activate",
+      "pass_id": 5,
+      "segment": 10,
+      "duration_s": 0.001,
+      "start_s": 121.94882013411448,
+      "end_s": 121.94982013411449,
+      "expected_active_elements": 3920,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 105,
+      "name": "WELD_P5_S010_U01",
+      "kind": "weld",
+      "pass_id": 5,
+      "segment": 10,
+      "duration_s": 1.2121212121212122,
+      "start_s": 121.94982013411449,
+      "end_s": 123.16194134623571,
+      "expected_active_elements": 3920,
+      "subsegment": 1,
+      "source_position_mm": [
+        -8.19800358919501,
+        38.0,
+        20.0
+      ],
+      "target_power_W": 453.6,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.3,
+        "efficiency": 0.168
+      }
+    },
+    {
+      "index": 106,
+      "name": "INTERPASS_5",
+      "kind": "interpass",
+      "pass_id": 5,
+      "segment": 0,
+      "duration_s": 5.0,
+      "start_s": 123.16194134623571,
+      "end_s": 128.16194134623572,
+      "expected_active_elements": 3920
+    },
+    {
+      "index": 107,
+      "name": "ADD_P6_S001",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 1,
+      "duration_s": 0.001,
+      "start_s": 128.16194134623572,
+      "end_s": 128.16294134623573,
+      "expected_active_elements": 3924,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 108,
+      "name": "WELD_P6_S001_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 1,
+      "duration_s": 1.2903225806451613,
+      "start_s": 128.16294134623573,
+      "end_s": 129.45326392688088,
+      "expected_active_elements": 3924,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        2.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 109,
+      "name": "ADD_P6_S002",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 2,
+      "duration_s": 0.001,
+      "start_s": 129.45326392688088,
+      "end_s": 129.45426392688088,
+      "expected_active_elements": 3928,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 110,
+      "name": "WELD_P6_S002_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 2,
+      "duration_s": 1.2903225806451613,
+      "start_s": 129.45426392688088,
+      "end_s": 130.74458650752604,
+      "expected_active_elements": 3928,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        6.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 111,
+      "name": "ADD_P6_S003",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 3,
+      "duration_s": 0.001,
+      "start_s": 130.74458650752604,
+      "end_s": 130.74558650752604,
+      "expected_active_elements": 3932,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 112,
+      "name": "WELD_P6_S003_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 3,
+      "duration_s": 1.2903225806451613,
+      "start_s": 130.74558650752604,
+      "end_s": 132.0359090881712,
+      "expected_active_elements": 3932,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        10.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 113,
+      "name": "ADD_P6_S004",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 4,
+      "duration_s": 0.001,
+      "start_s": 132.0359090881712,
+      "end_s": 132.0369090881712,
+      "expected_active_elements": 3936,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 114,
+      "name": "WELD_P6_S004_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 4,
+      "duration_s": 1.2903225806451613,
+      "start_s": 132.0369090881712,
+      "end_s": 133.32723166881635,
+      "expected_active_elements": 3936,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        14.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 115,
+      "name": "ADD_P6_S005",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 5,
+      "duration_s": 0.001,
+      "start_s": 133.32723166881635,
+      "end_s": 133.32823166881636,
+      "expected_active_elements": 3940,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 116,
+      "name": "WELD_P6_S005_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 5,
+      "duration_s": 1.2903225806451613,
+      "start_s": 133.32823166881636,
+      "end_s": 134.6185542494615,
+      "expected_active_elements": 3940,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        18.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 117,
+      "name": "ADD_P6_S006",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 6,
+      "duration_s": 0.001,
+      "start_s": 134.6185542494615,
+      "end_s": 134.61955424946152,
+      "expected_active_elements": 3944,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 118,
+      "name": "WELD_P6_S006_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 6,
+      "duration_s": 1.2903225806451613,
+      "start_s": 134.61955424946152,
+      "end_s": 135.90987683010667,
+      "expected_active_elements": 3944,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        22.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 119,
+      "name": "ADD_P6_S007",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 7,
+      "duration_s": 0.001,
+      "start_s": 135.90987683010667,
+      "end_s": 135.91087683010667,
+      "expected_active_elements": 3948,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 120,
+      "name": "WELD_P6_S007_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 7,
+      "duration_s": 1.2903225806451613,
+      "start_s": 135.91087683010667,
+      "end_s": 137.20119941075183,
+      "expected_active_elements": 3948,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        26.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 121,
+      "name": "ADD_P6_S008",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 8,
+      "duration_s": 0.001,
+      "start_s": 137.20119941075183,
+      "end_s": 137.20219941075183,
+      "expected_active_elements": 3952,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 122,
+      "name": "WELD_P6_S008_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 8,
+      "duration_s": 1.2903225806451613,
+      "start_s": 137.20219941075183,
+      "end_s": 138.49252199139698,
+      "expected_active_elements": 3952,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        30.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 123,
+      "name": "ADD_P6_S009",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 9,
+      "duration_s": 0.001,
+      "start_s": 138.49252199139698,
+      "end_s": 138.493521991397,
+      "expected_active_elements": 3956,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 124,
+      "name": "WELD_P6_S009_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 9,
+      "duration_s": 1.2903225806451613,
+      "start_s": 138.493521991397,
+      "end_s": 139.78384457204214,
+      "expected_active_elements": 3956,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        34.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 125,
+      "name": "ADD_P6_S010",
+      "kind": "activate",
+      "pass_id": 6,
+      "segment": 10,
+      "duration_s": 0.001,
+      "start_s": 139.78384457204214,
+      "end_s": 139.78484457204215,
+      "expected_active_elements": 3960,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 126,
+      "name": "WELD_P6_S010_U01",
+      "kind": "weld",
+      "pass_id": 6,
+      "segment": 10,
+      "duration_s": 1.2903225806451613,
+      "start_s": 139.78484457204215,
+      "end_s": 141.0751671526873,
+      "expected_active_elements": 3960,
+      "subsegment": 1,
+      "source_position_mm": [
+        0.0,
+        38.0,
+        20.0
+      ],
+      "target_power_W": 700.0,
+      "process": {
+        "current_A": 125.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 3.1,
+        "efficiency": 0.28
+      }
+    },
+    {
+      "index": 127,
+      "name": "INTERPASS_6",
+      "kind": "interpass",
+      "pass_id": 6,
+      "segment": 0,
+      "duration_s": 5.0,
+      "start_s": 141.0751671526873,
+      "end_s": 146.0751671526873,
+      "expected_active_elements": 3960
+    },
+    {
+      "index": 128,
+      "name": "ADD_P7_S001",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 1,
+      "duration_s": 0.001,
+      "start_s": 146.0751671526873,
+      "end_s": 146.0761671526873,
+      "expected_active_elements": 3964,
+      "exposed_face_count": 1996
+    },
+    {
+      "index": 129,
+      "name": "WELD_P7_S001_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 1,
+      "duration_s": 1.9047619047619047,
+      "start_s": 146.0761671526873,
+      "end_s": 147.9809290574492,
+      "expected_active_elements": 3964,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        2.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 130,
+      "name": "ADD_P7_S002",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 2,
+      "duration_s": 0.001,
+      "start_s": 147.9809290574492,
+      "end_s": 147.9819290574492,
+      "expected_active_elements": 3968,
+      "exposed_face_count": 1992
+    },
+    {
+      "index": 131,
+      "name": "WELD_P7_S002_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 2,
+      "duration_s": 1.9047619047619047,
+      "start_s": 147.9819290574492,
+      "end_s": 149.8866909622111,
+      "expected_active_elements": 3968,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        6.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 132,
+      "name": "ADD_P7_S003",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 3,
+      "duration_s": 0.001,
+      "start_s": 149.8866909622111,
+      "end_s": 149.8876909622111,
+      "expected_active_elements": 3972,
+      "exposed_face_count": 1988
+    },
+    {
+      "index": 133,
+      "name": "WELD_P7_S003_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 3,
+      "duration_s": 1.9047619047619047,
+      "start_s": 149.8876909622111,
+      "end_s": 151.792452866973,
+      "expected_active_elements": 3972,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        10.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 134,
+      "name": "ADD_P7_S004",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 4,
+      "duration_s": 0.001,
+      "start_s": 151.792452866973,
+      "end_s": 151.793452866973,
+      "expected_active_elements": 3976,
+      "exposed_face_count": 1984
+    },
+    {
+      "index": 135,
+      "name": "WELD_P7_S004_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 4,
+      "duration_s": 1.9047619047619047,
+      "start_s": 151.793452866973,
+      "end_s": 153.6982147717349,
+      "expected_active_elements": 3976,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        14.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 136,
+      "name": "ADD_P7_S005",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 5,
+      "duration_s": 0.001,
+      "start_s": 153.6982147717349,
+      "end_s": 153.69921477173492,
+      "expected_active_elements": 3980,
+      "exposed_face_count": 1980
+    },
+    {
+      "index": 137,
+      "name": "WELD_P7_S005_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 5,
+      "duration_s": 1.9047619047619047,
+      "start_s": 153.69921477173492,
+      "end_s": 155.6039766764968,
+      "expected_active_elements": 3980,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        18.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 138,
+      "name": "ADD_P7_S006",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 6,
+      "duration_s": 0.001,
+      "start_s": 155.6039766764968,
+      "end_s": 155.60497667649682,
+      "expected_active_elements": 3984,
+      "exposed_face_count": 1976
+    },
+    {
+      "index": 139,
+      "name": "WELD_P7_S006_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 6,
+      "duration_s": 1.9047619047619047,
+      "start_s": 155.60497667649682,
+      "end_s": 157.50973858125872,
+      "expected_active_elements": 3984,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        22.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 140,
+      "name": "ADD_P7_S007",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 7,
+      "duration_s": 0.001,
+      "start_s": 157.50973858125872,
+      "end_s": 157.51073858125872,
+      "expected_active_elements": 3988,
+      "exposed_face_count": 1972
+    },
+    {
+      "index": 141,
+      "name": "WELD_P7_S007_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 7,
+      "duration_s": 1.9047619047619047,
+      "start_s": 157.51073858125872,
+      "end_s": 159.41550048602062,
+      "expected_active_elements": 3988,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        26.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 142,
+      "name": "ADD_P7_S008",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 8,
+      "duration_s": 0.001,
+      "start_s": 159.41550048602062,
+      "end_s": 159.41650048602062,
+      "expected_active_elements": 3992,
+      "exposed_face_count": 1968
+    },
+    {
+      "index": 143,
+      "name": "WELD_P7_S008_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 8,
+      "duration_s": 1.9047619047619047,
+      "start_s": 159.41650048602062,
+      "end_s": 161.32126239078252,
+      "expected_active_elements": 3992,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        30.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 144,
+      "name": "ADD_P7_S009",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 9,
+      "duration_s": 0.001,
+      "start_s": 161.32126239078252,
+      "end_s": 161.32226239078253,
+      "expected_active_elements": 3996,
+      "exposed_face_count": 1964
+    },
+    {
+      "index": 145,
+      "name": "WELD_P7_S009_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 9,
+      "duration_s": 1.9047619047619047,
+      "start_s": 161.32226239078253,
+      "end_s": 163.22702429554442,
+      "expected_active_elements": 3996,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        34.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 146,
+      "name": "ADD_P7_S010",
+      "kind": "activate",
+      "pass_id": 7,
+      "segment": 10,
+      "duration_s": 0.001,
+      "start_s": 163.22702429554442,
+      "end_s": 163.22802429554443,
+      "expected_active_elements": 4000,
+      "exposed_face_count": 1960
+    },
+    {
+      "index": 147,
+      "name": "WELD_P7_S010_U01",
+      "kind": "weld",
+      "pass_id": 7,
+      "segment": 10,
+      "duration_s": 1.9047619047619047,
+      "start_s": 163.22802429554443,
+      "end_s": 165.13278620030633,
+      "expected_active_elements": 4000,
+      "subsegment": 1,
+      "source_position_mm": [
+        8.19800358919501,
+        38.0,
+        20.0
+      ],
+      "target_power_W": 1058.4,
+      "process": {
+        "current_A": 135.0,
+        "voltage_V": 20.0,
+        "speed_mm_s": 2.1,
+        "efficiency": 0.392
+      }
+    },
+    {
+      "index": 148,
+      "name": "COOL_FINAL",
+      "kind": "cooling",
+      "pass_id": 7,
+      "segment": 0,
+      "duration_s": 3600.0,
+      "start_s": 165.13278620030633,
+      "end_s": 3765.1327862003063,
+      "expected_active_elements": 4000
+    },
+    {
+      "index": 149,
+      "name": "RELEASE",
+      "kind": "release",
+      "pass_id": 7,
+      "segment": 0,
+      "duration_s": 1.0,
+      "start_s": 3765.1327862003063,
+      "end_s": 3766.1327862003063,
+      "expected_active_elements": 4000
+    }
+  ],
+  "thermal_step_count": 148,
+  "mechanical_step_count": 149,
+  "material": {
+    "table_csv": "material_wang_fig5.csv",
+    "table_sha256": "7c16bb929efa73bc8f019619f1f8cead105474caa2ac8a86a9749dc0d4ccdff1",
+    "chaboche_20C": {
+      "sigma0_MPa": 503.06,
+      "C1_MPa": 16907.0,
+      "gamma1": 64.008,
+      "C2_MPa": 21607.0,
+      "gamma2": 461.79,
+      "Qinf_MPa": -67.44,
+      "b": 1.048
+    },
+    "E_floor_MPa": 100.0,
+    "yield_floor_MPa": 1.0,
+    "poisson_ratio": 0.3,
+    "density_tonne_mm3": 7.85e-09,
+    "anneal_temperature_C": null,
+    "anneal_assumption": "Disabled; accumulated material history is retained.",
+    "green_curve_interpretation": "Assumed secant thermal-expansion coefficient 1/K; figure label is thermal elongation; ZERO=ambient.",
+    "strength_temperature_assumption": "sigma0,C1,C2,Qinf scaled by figure-yield/reference-figure-yield; b,gamma1,gamma2 constant; yield floor applied to scale.",
+    "extension": "Properties held constant from 1200 to 2000 C; Abaqus endpoint extrapolation also remains constant.",
+    "rows_used": [
+      {
+        "temperature_C": 20.0,
+        "specific_heat_J_kgK": 433.815,
+        "thermal_conductivity_W_mK": 53.7749,
+        "thermal_elongation_fig5": 1.1928684e-05,
+        "youngs_modulus_MPa": 209003.36,
+        "yield_stress_MPa": 502.2801,
+        "E_input_MPa": 209003.36,
+        "sigma0_input_MPa": 503.06,
+        "C1_input_MPa": 16907.0,
+        "C2_input_MPa": 21607.0,
+        "Qinf_input_MPa": -67.44,
+        "strength_scale": 1.0
+      },
+      {
+        "temperature_C": 100.0,
+        "specific_heat_J_kgK": 502.525,
+        "thermal_conductivity_W_mK": 50.576,
+        "thermal_elongation_fig5": 1.087825e-05,
+        "youngs_modulus_MPa": 209003.36,
+        "yield_stress_MPa": 502.2801,
+        "E_input_MPa": 209003.36,
+        "sigma0_input_MPa": 503.06,
+        "C1_input_MPa": 16907.0,
+        "C2_input_MPa": 21607.0,
+        "Qinf_input_MPa": -67.44,
+        "strength_scale": 1.0
+      },
+      {
+        "temperature_C": 200.0,
+        "specific_heat_J_kgK": 523.199,
+        "thermal_conductivity_W_mK": 47.0875,
+        "thermal_elongation_fig5": 1.2078745e-05,
+        "youngs_modulus_MPa": 187853.46,
+        "yield_stress_MPa": 502.2801,
+        "E_input_MPa": 187853.46,
+        "sigma0_input_MPa": 503.06,
+        "C1_input_MPa": 16907.0,
+        "C2_input_MPa": 21607.0,
+        "Qinf_input_MPa": -67.44,
+        "strength_scale": 1.0
+      },
+      {
+        "temperature_C": 300.0,
+        "specific_heat_J_kgK": 561.42,
+        "thermal_conductivity_W_mK": 43.8091,
+        "thermal_elongation_fig5": 1.2368277e-05,
+        "youngs_modulus_MPa": 165936.66,
+        "yield_stress_MPa": 502.2801,
+        "E_input_MPa": 165936.66,
+        "sigma0_input_MPa": 503.06,
+        "C1_input_MPa": 16907.0,
+        "C2_input_MPa": 21607.0,
+        "Qinf_input_MPa": -67.44,
+        "strength_scale": 1.0
+      },
+      {
+        "temperature_C": 400.0,
+        "specific_heat_J_kgK": 611.117,
+        "thermal_conductivity_W_mK": 40.6207,
+        "thermal_elongation_fig5": 1.2816674e-05,
+        "youngs_modulus_MPa": 146641.17,
+        "yield_stress_MPa": 502.2801,
+        "E_input_MPa": 146641.17,
+        "sigma0_input_MPa": 503.06,
+        "C1_input_MPa": 16907.0,
+        "C2_input_MPa": 21607.0,
+        "Qinf_input_MPa": -67.44,
+        "strength_scale": 1.0
+      },
+      {
+        "temperature_C": 500.0,
+        "specific_heat_J_kgK": 659.949,
+        "thermal_conductivity_W_mK": 37.201,
+        "thermal_elongation_fig5": 1.3266882e-05,
+        "youngs_modulus_MPa": 125290.72,
+        "yield_stress_MPa": 391.7639,
+        "E_input_MPa": 125290.72,
+        "sigma0_input_MPa": 392.3721993644582,
+        "C1_input_MPa": 13186.969297210859,
+        "C2_input_MPa": 16852.83288607293,
+        "Qinf_input_MPa": -52.60124264528895,
+        "strength_scale": 0.7799709763536321
+      },
+      {
+        "temperature_C": 600.0,
+        "specific_heat_J_kgK": 747.868,
+        "thermal_conductivity_W_mK": 33.8503,
+        "thermal_elongation_fig5": 1.3872426e-05,
+        "youngs_modulus_MPa": 64852.15,
+        "yield_stress_MPa": 236.1656,
+        "E_input_MPa": 64852.15,
+        "sigma0_input_MPa": 236.53229888263542,
+        "C1_input_MPa": 7949.452505086306,
+        "C2_input_MPa": 10159.33165419056,
+        "Qinf_input_MPa": -31.709414854381052,
+        "strength_scale": 0.4701870530009053
+      },
+      {
+        "temperature_C": 700.0,
+        "specific_heat_J_kgK": 993.069,
+        "thermal_conductivity_W_mK": 30.5824,
+        "thermal_elongation_fig5": 1.417255e-05,
+        "youngs_modulus_MPa": 26854.37,
+        "yield_stress_MPa": 115.9749,
+        "E_input_MPa": 26854.37,
+        "sigma0_input_MPa": 116.15497646432738,
+        "C1_input_MPa": 3903.773281680879,
+        "C2_input_MPa": 4988.988543046002,
+        "Qinf_input_MPa": -15.57168451626891,
+        "strength_scale": 0.23089686412023888
+      },
+      {
+        "temperature_C": 800.0,
+        "specific_heat_J_kgK": 797.529,
+        "thermal_conductivity_W_mK": 27.2316,
+        "thermal_elongation_fig5": 1.3718833e-05,
+        "youngs_modulus_MPa": 18826.59,
+        "yield_stress_MPa": 54.8626,
+        "E_input_MPa": 18826.59,
+        "sigma0_input_MPa": 54.947786217291906,
+        "C1_input_MPa": 1846.7026230981478,
+        "C2_input_MPa": 2360.070005162458,
+        "Qinf_input_MPa": -7.366275797110019,
+        "strength_scale": 0.10922710256687454
+      },
+      {
+        "temperature_C": 900.0,
+        "specific_heat_J_kgK": 651.528,
+        "thermal_conductivity_W_mK": 27.2316,
+        "thermal_elongation_fig5": 1.2897907e-05,
+        "youngs_modulus_MPa": 13848.06,
+        "yield_stress_MPa": 29.9206,
+        "E_input_MPa": 13848.06,
+        "sigma0_input_MPa": 29.967058292773295,
+        "C1_input_MPa": 1007.1423976382898,
+        "C2_input_MPa": 1287.119287027298,
+        "Qinf_input_MPa": -4.017370514977599,
+        "strength_scale": 0.05956955093383154
+      },
+      {
+        "temperature_C": 1000.0,
+        "specific_heat_J_kgK": 640.9,
+        "thermal_conductivity_W_mK": 27.2316,
+        "thermal_elongation_fig5": 1.3568772e-05,
+        "youngs_modulus_MPa": 9143.54,
+        "yield_stress_MPa": 20.7827,
+        "E_input_MPa": 9143.54,
+        "sigma0_input_MPa": 20.81496969917781,
+        "C1_input_MPa": 699.5561020633706,
+        "C2_input_MPa": 894.0266574367569,
+        "Qinf_input_MPa": -2.790445586038547,
+        "strength_scale": 0.04137671390923112
+      },
+      {
+        "temperature_C": 1200.0,
+        "specific_heat_J_kgK": 651.528,
+        "thermal_conductivity_W_mK": 27.2316,
+        "thermal_elongation_fig5": 1.4691588e-05,
+        "youngs_modulus_MPa": 0.0,
+        "yield_stress_MPa": 0.0,
+        "E_input_MPa": 100.0,
+        "sigma0_input_MPa": 1.0,
+        "C1_input_MPa": 33.608317099351964,
+        "C2_input_MPa": 42.95113902914165,
+        "Qinf_input_MPa": -0.13405955552021626,
+        "strength_scale": 0.001987834453146742
+      },
+      {
+        "temperature_C": 2000.0,
+        "specific_heat_J_kgK": 651.528,
+        "thermal_conductivity_W_mK": 27.2316,
+        "thermal_elongation_fig5": 1.4691588e-05,
+        "youngs_modulus_MPa": 0.0,
+        "yield_stress_MPa": 0.0,
+        "E_input_MPa": 100.0,
+        "sigma0_input_MPa": 1.0,
+        "C1_input_MPa": 33.608317099351964,
+        "C2_input_MPa": 42.95113902914165,
+        "Qinf_input_MPa": -0.13405955552021626,
+        "strength_scale": 0.001987834453146742
+      }
+    ]
+  },
+  "heat_source": {
+    "a_front_mm": 7.0,
+    "a_rear_mm": 12.0,
+    "b_mm": 8.0,
+    "c_mm": 4.0,
+    "ff": 0.7368421052631579,
+    "fr": 1.263157894736842,
+    "integration": "gauss2"
+  },
+  "source_quadrature_audit": {
+    "rule": "2x2x2 Gauss-Legendre on actual mapped HEX geometry",
+    "max_constant_field_volume_relative_error": 1.5543122344752192e-15,
+    "minimum_gauss_jacobian_mm3": 0.3313389786187639
+  },
+  "heat_source_audit": {
+    "csv": "heat_source_audit.csv",
+    "maximum_relative_power_error": 1.191491350027718e-12,
+    "total_target_energy_J": 101071.61635328618,
+    "total_actual_energy_J": 101071.61635328655
+  },
+  "assumptions": [
+    "S550 340x40x20 mm flat rectangular plate; 60 degree V groove and 1.5 mm root gap; no reinforcement.",
+    "The idealized filler layers have interfaces at heights 10/3, 20/3 and 10 mm.",
+    "Shared mapped HEX nodes; passes 1/2 full groove, 3/4 two halves, 5/6/7 three thirds.",
+    "All passes move in positive y; no weaving, run-on/off tabs, filler mass-transfer or melt-flow model.",
+    "Full weld is removed in the initial step; each spatial segment is added before separate heating, with an unheated activation interval.",
+    "Source is averaged using 2x2x2 Gauss quadrature over actual element geometry; element-constant loads are held in each temporal subsegment.",
+    "Goldak front/rear weights ff=2*af/(af+ar), fr=2*ar/(af+ar) ensure ff+fr=2 and continuity ff/af=fr/ar; this partition is an assumption.",
+    "Source is truncated at z<=source_z and inactive material. Its discrete integral over actual active mesh volumes is renormalized to eta*U*I each substep.",
+    "Thermal radiation/convection act on all currently exposed faces, including groove walls; faces bordering inactive elements count as exposed.",
+    "Latent heat and solid-state phase transformations are omitted.",
+    "Density 7850 kg/m3 and Poisson ratio 0.3; same material for base and deposited weld.",
+    "Thermal elongation figure values are interpreted as secant expansion coefficients in 1/K, referenced to ambient.",
+    "Temperature-dependent Chaboche strengths use figure-yield scaling; gamma and b are constant; high-temperature floors/extension are explicit in material metadata.",
+    "Disabled; accumulated material history is retained.",
+    "Initial stress-free ambient state; possible pre-existing manufacturing stress is excluded.",
+    "During welding all bottom nodes have U3=0 and top x in +/-[120,150] mm bands have U1=U2=0.",
+    "RELEASE retains final mapped temperatures and replaces clamps by three-point 3-2-1 supports; COOL_FINAL remains available as clamped comparison.",
+    "Temperature transfer uses identical labels, synchronized step periods, BSTEP=ESTEP and BINC=1.",
+    "NT is stored each thermal increment; mechanical fields/energies are saved at step ends; energy output supports hourglass assessment."
+  ]
+}

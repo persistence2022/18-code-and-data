@@ -1,0 +1,9 @@
+variant,tolerance_MPa,identical_segment_input_columns,identical_local_controller_traces,aligned_13state_difference,aligned_U_difference_mm,aligned_stress_difference_MPa,all_plateau_entries_solved,maximum_plateau_entry_free_force_N,maximum_replayed_plateau_state_drift,identical_solver_work
+original,1,1,1,0,0,0,1,2.5667315495248e-12,0,1
+idle_after20,1,1,1,0,0,0,1,2.5667315495248e-12,0,1
+idle_after40,1,1,1,0,0,0,1,2.5667315495248e-12,0,1
+idle_both,1,1,1,0,0,0,1,2.5667315495248e-12,0,1
+original,5,1,1,0,0,0,1,1.13686907110555e-11,1.77635683940025e-15,1
+idle_after20,5,1,1,0,0,0,1,1.13686907110555e-11,1.77635683940025e-15,1
+idle_after40,5,1,1,1.77635683940025e-15,0,0,1,1.13686907110555e-11,1.77635683940025e-15,1
+idle_both,5,1,1,1.77635683940025e-15,0,0,1,1.13686907110555e-11,1.77635683940025e-15,1

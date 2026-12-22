@@ -1,0 +1,29 @@
+{
+  "mapping": "Pure kinematic C7000/H0 native combined hardening; pure isotropic C0/H7000 native isotropic plasticity table",
+  "cases": [
+    {
+      "job": "native_pure_kinematic7000",
+      "final_stress_max_MPa": 5.602261069270753e-06,
+      "final_stress_RMSE_MPa": 2.2871133563223395e-06,
+      "final_U_max_vector_mm": 8.104551896967611e-12,
+      "final_PE_max": 4.4991506180369623e-13,
+      "final_PEEQ_max": 5.853492864027476e-10,
+      "final_deviatoric_backstress_max_MPa": 7.985680827715669e-08,
+      "selected_history_stress_max_MPa": 1.518507525588575e-05,
+      "selected_history_rows": 1032,
+      "scope": "Independent MATLAB global FE compared to native Abaqus with identical mesh, nodal temperatures, material, constraints and fine equilibrium times."
+    },
+    {
+      "job": "native_pure_isotropic7000",
+      "final_stress_max_MPa": 6.374892620897299e-06,
+      "final_stress_RMSE_MPa": 2.6025388751346513e-06,
+      "final_U_max_vector_mm": 7.11624803742131e-12,
+      "final_PE_max": 9.125558902284281e-11,
+      "final_PEEQ_max": 1.592546337858547e-10,
+      "final_deviatoric_backstress_max_MPa": 0,
+      "selected_history_stress_max_MPa": 1.518507525588575e-05,
+      "selected_history_rows": 1032,
+      "scope": "Independent MATLAB global FE compared to native Abaqus with identical mesh, nodal temperatures, material, constraints and fine equilibrium times."
+    }
+  ]
+}

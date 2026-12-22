@@ -1,0 +1,9 @@
+{
+  "deliberate_negative_tolerance_only_for_test": true,
+  "actual_rejections": 28,
+  "max_stress_difference": 0,
+  "max_U_difference": 0,
+  "max_final_ep_difference": 0,
+  "max_final_p_difference": 0,
+  "max_final_backstress_difference": 0
+}

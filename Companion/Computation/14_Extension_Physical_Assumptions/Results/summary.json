@@ -1,0 +1,12 @@
+{
+  "observations": 88,
+  "benchmark_geometry_families": 1,
+  "coefficient_interpretations": 2,
+  "fixture_states": 2,
+  "paths": 4,
+  "native_temperature_transfer_error_C": 0,
+  "activation_identity": true,
+  "conversion_strain_error": 3.0935846154732383e-09,
+  "convention_maximum_shared_node_effect_MPa": 45.67688488960266,
+  "fixture_maximum_shared_node_effect_MPa": 618.0787696838379
+}

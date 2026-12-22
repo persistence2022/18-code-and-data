@@ -1,0 +1,10 @@
+{
+  "posthoc": true,
+  "prescribed_temperature": "Linear interpolation of the prescribed 0.25 s nodal temperature table.",
+  "new_microsteps_s": [
+    0.125,
+    0.0625
+  ],
+  "additional_fixed_global_interval_s": 0.5,
+  "comparison": "Same final six-component stress and identical physical points"
+}

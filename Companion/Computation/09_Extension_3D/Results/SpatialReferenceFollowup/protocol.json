@@ -1,0 +1,6 @@
+{
+  "posthoc": true,
+  "trigger": "768-element embedded-1 primary result 17.7332883 MPa lies near the 17.5 MPa numerical criterion",
+  "method": "Equilibrate at 0.0625 s using interpolation of the prescribed temperature table. Compare all completed 768-element methods, preserving the original primary results.",
+  "elements": 768
+}

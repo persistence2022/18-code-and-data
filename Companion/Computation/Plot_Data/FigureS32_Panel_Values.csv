@@ -1,0 +1,5 @@
+scenario,maximum_history_difference_MPa,fresh_factorizations,cached_factorizations,fresh_linear_solves,cached_linear_solves,median_fresh_runtime_s,median_cached_runtime_s
+n96_balanced_clamp,5.62590685149189e-09,1046,45,1046,4721,6.2788342,2.4021783
+n96_isotropic_dominant_axial_restrained,6.33173158348654e-09,1307,45,1307,6430,11.9949222,3.9513525
+n768_balanced_clamp,2.1940309125057e-08,1450,117,1450,5216,93.5021751,35.7325895
+n768_isotropic_dominant_axial_restrained,1.9573872910747e-08,1512,108,1512,5828,89.8719161,31.2439484

@@ -1,0 +1,61 @@
+{
+  "question": "How well do fixed20mm calibrated physical and numerical assumptions transfer to the10mm three-pass geometry from the same publication?",
+  "geometry_mm": [
+    340,
+    40,
+    10
+  ],
+  "layers_mm": [
+    3.3333333333333335,
+    6.666666666666667,
+    10
+  ],
+  "passes": 3,
+  "process_source": "Table2",
+  "current_A": [
+    140,
+    125,
+    125
+  ],
+  "voltage_V": 20,
+  "speed_mm_s": [
+    2.2,
+    2.9,
+    2.5
+  ],
+  "preserved": [
+    "Temperature-dependent material and combined hardening",
+    "Goldak dimensions7,12,8,4mm",
+    "Effective global absorption0.28",
+    "Ambient36C, film50W/m2K and emissivity0.4",
+    "5s interpass assumption and3600s final cooling",
+    "Bottom support and top end-band clamps followed by3-2-1 release",
+    "DC3D8 and C3D8R discretization family and source-time rules"
+  ],
+  "changed": [
+    "Thickness10mm",
+    "Three centered full-width deposited layers",
+    "Reported three-pass currents and speeds",
+    "Geometric offset of 6.5235 mm to the idealized fusion boundary"
+  ],
+  "unknown_inputs": [
+    "Actual bead interfaces and reinforcement",
+    "Exact deposition and interpass timestamps",
+    "Actual heat efficiency",
+    "Thermocouple coordinate ambiguity between fusion-boundary distance and plotted x labels",
+    "High-temperature cyclic hardening and clamp release details"
+  ],
+  "primary_observations": [
+    "All ten graph-extracted thermal curves inFig6b",
+    "All four signed half-path series fromFig7a,b for transverse residual stress on top and bottom surfaces"
+  ],
+  "evaluation": "Report complete thermal-history errors, peak differences and timing differences per curve. Report stress RMSE, MAE, bias and maximum absolute difference per signed half-path and full surface. Published error bars are retained without assuming a distribution or confidence level. No numerical pass threshold is promoted to a physical accuracy guarantee.",
+  "independence": "Second geometry from the same experimental series. The digitized measurements were known during model design. Repeated readings share a specimen.",
+  "verification": {
+    "mesh_volume_absolute_tolerance_mm3": 1e-06,
+    "source_power_relative_tolerance": 1e-10,
+    "mapped_step_end_temperature_tolerance_C": 0.005,
+    "activation": "Exact element counts at every saved step end",
+    "solver": "Both successful STA endings and no lock files"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "development_excluded": "24-element C6000 H1000 clamped case used once to verify implementation, not tune parameters",
+  "meshes": [
+    [
+      8,
+      6,
+      2
+    ],
+    [
+      16,
+      12,
+      4
+    ]
+  ],
+  "new_conditions": [
+    "C3500 H3500 clamped left face",
+    "C1000 H6000 clamped left face plus right U1 fixed"
+  ],
+  "local_step_s": 0.125,
+  "temperature": "Original analytic nodal table at .25s, linearly interpolated to .125s. Every microstep equilibrates.",
+  "methods": [
+    "fresh tangent Newton",
+    "cached sparse LU modified Newton"
+  ],
+  "refresh_rule": "0.5 observed residual contraction, any accepted damped line search, or failed cached-factor search. No parameter retuning after this protocol.",
+  "force_tolerance_N": 1e-08,
+  "repetitions": 3,
+  "order": "Alternate fresh/cached order across scenarios and repeats. Same functions and output fields. One original code reference per scenario is an accuracy crosscheck, not a repeated timing arm.",
+  "accuracy_gate": "Full stored stress history difference <1e-4 MPa, full U history <1e-8 mm, final plastic strain and backstress <1e-8 and 1e-4 MPa, accumulated plastic strain history <1e-8.",
+  "performance": "Elapsed times, material updates, tangent assemblies, factorizations, substitutions and line searches under shared workstation load.",
+  "routine_algorithm": "Modified Newton iteration with sparse LU factor reuse."
+}

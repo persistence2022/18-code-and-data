@@ -1,0 +1,144 @@
+{
+  "definition": "Narrow fine 4/2 prediction minus wide fine 8/4 prediction at identical coordinates.",
+  "observation_location_summary": [
+    {
+      "state": "clamped",
+      "surface": "top",
+      "observation_locations": 32,
+      "RMS_prediction_difference_MPa": 106.0534834316392,
+      "maximum_absolute_prediction_difference_MPa": 270.099461239563,
+      "mean_signed_prediction_difference_MPa": 72.60208675827572
+    },
+    {
+      "state": "clamped",
+      "surface": "bottom",
+      "observation_locations": 30,
+      "RMS_prediction_difference_MPa": 54.656072073657256,
+      "maximum_absolute_prediction_difference_MPa": 146.37268438833433,
+      "mean_signed_prediction_difference_MPa": 11.76095299760837
+    },
+    {
+      "state": "clamped",
+      "surface": "all",
+      "observation_locations": 62,
+      "RMS_prediction_difference_MPa": 85.15010556043914,
+      "maximum_absolute_prediction_difference_MPa": 270.099461239563,
+      "mean_signed_prediction_difference_MPa": 43.16282848698507
+    },
+    {
+      "state": "released",
+      "surface": "top",
+      "observation_locations": 32,
+      "RMS_prediction_difference_MPa": 43.18455595591047,
+      "maximum_absolute_prediction_difference_MPa": 125.36972604933312,
+      "mean_signed_prediction_difference_MPa": 15.069050095739643
+    },
+    {
+      "state": "released",
+      "surface": "bottom",
+      "observation_locations": 30,
+      "RMS_prediction_difference_MPa": 10.425561362535246,
+      "maximum_absolute_prediction_difference_MPa": 27.385170667157695,
+      "mean_signed_prediction_difference_MPa": -6.1003028762818605
+    },
+    {
+      "state": "released",
+      "surface": "all",
+      "observation_locations": 62,
+      "RMS_prediction_difference_MPa": 31.86102833101726,
+      "maximum_absolute_prediction_difference_MPa": 125.36972604933312,
+      "mean_signed_prediction_difference_MPa": 4.825814786696981
+    }
+  ],
+  "full_path_summary": [
+    {
+      "state": "clamped",
+      "surface": "top",
+      "component": "S11",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 100.01077622198451,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 57.72564404880122,
+      "maximum_absolute_difference_MPa": 270.597038269043
+    },
+    {
+      "state": "clamped",
+      "surface": "top",
+      "component": "S22",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 40.37603700599129,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 18.70647771219685,
+      "maximum_absolute_difference_MPa": 120.865608215332
+    },
+    {
+      "state": "clamped",
+      "surface": "bottom",
+      "component": "S11",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 64.9736898717846,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 38.99652936330024,
+      "maximum_absolute_difference_MPa": 147.35654258728
+    },
+    {
+      "state": "clamped",
+      "surface": "bottom",
+      "component": "S22",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 76.8796016642593,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 16.01404142057635,
+      "maximum_absolute_difference_MPa": 250.469857037067
+    },
+    {
+      "state": "released",
+      "surface": "top",
+      "component": "S11",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 38.89864680210167,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 17.889468544869363,
+      "maximum_absolute_difference_MPa": 125.795239210129
+    },
+    {
+      "state": "released",
+      "surface": "top",
+      "component": "S22",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 28.97998442792237,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 13.871649626489189,
+      "maximum_absolute_difference_MPa": 82.5115280151367
+    },
+    {
+      "state": "released",
+      "surface": "bottom",
+      "component": "S11",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 9.36587299320147,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 5.970759257356109,
+      "maximum_absolute_difference_MPa": 30.3388214111328
+    },
+    {
+      "state": "released",
+      "surface": "bottom",
+      "component": "S22",
+      "common_nodes": 65,
+      "coordinate_min_mm": -170,
+      "coordinate_max_mm": 170,
+      "equal_node_RMS_difference_MPa": 33.47233106498251,
+      "normalized_trapezoidal_spatial_RMS_difference_MPa": 7.576505048707188,
+      "maximum_absolute_difference_MPa": 115.685836791992
+    }
+  ],
+  "integration": "Observation-location RMS uses equal weights for the 62 reported graph observations. Full-path equal-node RMS is reported separately from normalized trapezoidal spatial RMS over the actual nonuniform common nodes. No new observations or independent specimens are introduced."
+}

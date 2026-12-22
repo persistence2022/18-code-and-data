@@ -1,0 +1,90 @@
+{
+  "case_name": "SOURCE_B06_C03",
+  "runtime": {
+    "abaqus_command": "abaqus"
+  },
+  "solver": {
+    "cpus": 2,
+    "deltmx_C": 80,
+    "mechanical_element": "C3D8R",
+    "nlgeom": false
+  },
+  "material": {
+    "table_csv": "material_wang_fig5.csv",
+    "E_floor_MPa": 100,
+    "yield_floor_MPa": 1,
+    "poisson_ratio": 0.3,
+    "chaboche": {
+      "sigma0_MPa": 503.06,
+      "C1_MPa": 16907,
+      "gamma1": 64.008,
+      "C2_MPa": 21607,
+      "gamma2": 461.79,
+      "Qinf_MPa": -67.44,
+      "b": 1.048
+    }
+  },
+  "process": {
+    "current_A": [
+      140,
+      125,
+      125
+    ],
+    "voltage_V": 20,
+    "speed_mm_s": [
+      2.2,
+      2.9,
+      2.5
+    ],
+    "efficiency": [
+      0.2,
+      0.2,
+      0.2
+    ]
+  },
+  "heat_source": {
+    "a_front_mm": 7,
+    "a_rear_mm": 12,
+    "b_mm": 6,
+    "c_mm": 3,
+    "integration": "gauss2"
+  },
+  "mesh": {
+    "ny": 10,
+    "weld_columns": 12,
+    "near_base_columns": 8,
+    "mid_dx_mm": 5,
+    "max_dz_mm": 1
+  },
+  "time": {
+    "substeps_per_segment": 1,
+    "activation_s": 0.001,
+    "interpass_s": [
+      45,
+      5
+    ],
+    "final_cooling_s": 3600
+  },
+  "thermal": {
+    "ambient_C": 36,
+    "film_W_m2K": 50,
+    "emissivity": 0.4
+  },
+  "probes": {
+    "fusion_offset_mm": 6.523502691896257
+  },
+  "model_assumptions": {
+    "role": "Controlled heat-source concentration diagnostic",
+    "parameter_source": "ETA20_GAP45",
+    "physical_scope": "The imposed net power and mesh are common to all three source scales. Temperature thresholds describe the extent of heating. The two extreme scales also supply mechanical histories."
+  },
+  "inverse_model": {
+    "eta_global": 0.2,
+    "beta": 0.4,
+    "pass_sides": [
+      0,
+      0,
+      0
+    ]
+  }
+}

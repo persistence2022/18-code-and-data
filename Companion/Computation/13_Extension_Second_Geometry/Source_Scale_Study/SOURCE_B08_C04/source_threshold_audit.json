@@ -1,0 +1,91 @@
+{
+  "scope": "Temperature thresholds use trilinear interpolation at eight integration points per active brick. Pass 0 denotes the union over the saved frames.",
+  "elements": 7680,
+  "nodes": 9295,
+  "saved_frames": 900,
+  "total_integrated_volume_mm3": 135999.99999999997,
+  "quadrature_check": {
+    "rule": "2x2x2 Gauss-Legendre on actual mapped HEX geometry",
+    "max_constant_field_volume_relative_error": 1.5543122344752192e-15,
+    "minimum_gauss_jacobian_mm3": 0.05914400856065653
+  },
+  "threshold_rows": [
+    {
+      "pass_index": 1,
+      "threshold_C": 1400.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": 0.0,
+      "maximum_gauss_temperature_C": 835.1161397996057
+    },
+    {
+      "pass_index": 1,
+      "threshold_C": 1500.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": 0.0,
+      "maximum_gauss_temperature_C": 835.1161397996057
+    },
+    {
+      "pass_index": 2,
+      "threshold_C": 1400.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": 0.0,
+      "maximum_gauss_temperature_C": 704.08157271811
+    },
+    {
+      "pass_index": 2,
+      "threshold_C": 1500.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": 0.0,
+      "maximum_gauss_temperature_C": 704.08157271811
+    },
+    {
+      "pass_index": 3,
+      "threshold_C": 1400.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": 0.0,
+      "maximum_gauss_temperature_C": 889.7061176018498
+    },
+    {
+      "pass_index": 3,
+      "threshold_C": 1500.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": 0.0,
+      "maximum_gauss_temperature_C": 889.7061176018498
+    },
+    {
+      "pass_index": 0,
+      "threshold_C": 1400.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": null,
+      "maximum_gauss_temperature_C": 889.7061176018498
+    },
+    {
+      "pass_index": 0,
+      "threshold_C": 1500.0,
+      "ever_exceeded_volume_mm3": 0.0,
+      "ever_exceeded_base_volume_mm3": 0.0,
+      "ever_exceeded_deposit_volume_mm3": 0.0,
+      "maximum_instantaneous_volume_mm3": null,
+      "maximum_gauss_temperature_C": 889.7061176018498
+    }
+  ],
+  "maximum_saved_gauss_temperature_C": 889.7061176018498,
+  "volume_ever_above1200C_mm3": 0.0,
+  "volume_ever_above2000C_mm3": 0.0,
+  "field_definition": "Maximum temperature at a trilinear Gauss point over saved frames in which its element is active.",
+  "uncertainty_scope": "Spatial quadrature and the output times define the sampled isotherms. The heat equation uses sensible heat at activation."
+}

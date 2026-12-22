@@ -1,0 +1,3 @@
+element,elements,original_nodes,structural_nodes,steps,corner_temperature_max_difference_C,midside_temperature_max_difference_C,maximum_net_reaction_force_N,maximum_net_reaction_moment_Nmm,released_force_N,released_moment_Nmm,maximum_artificial_internal_energy_ratio
+C3D8,4000,5049,5049,149,0.0,0.0,0.07467186876609527,2.897961086354209,6.142108196834006e-12,4.120912908873736e-10,0.0
+C3D20R,4000,5049,19077,149,0.0,6.103515625e-05,0.12421011932882217,4.141301095485687,1.1920185205757598e-11,3.6678155653664965e-10,0.0

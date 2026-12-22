@@ -1,0 +1,72 @@
+{
+  "protocol": {
+    "posthoc": true,
+    "selection": "Intervals from 8 to 16 s and from 48 to 60 s selected from the local defect field.",
+    "intervention": "Replace only the selected original accepted anchor intervals by equilibrium at every existing thermal microstep. Retain every other original accepted anchor. Start each full run from zero state. Recompute all subsequent material and displacement states. No adaptive decisions are repeated.",
+    "methods": [
+      "frozen_original",
+      "refine_8_16",
+      "refine_48_60",
+      "refine_both"
+    ],
+    "scope": "Controlled refinements in intervals selected from local defects relative to the reference."
+  },
+  "cases": [
+    {
+      "name": "frozen_original",
+      "anchors": 66,
+      "final_max_stress_error_MPa": 146.99687253472294,
+      "final_stress_RMSE_MPa": 10.464629286878642,
+      "path_max_stress_error_MPa": 1465.3018272473432,
+      "final_difference_from_original_MPa": 0,
+      "original_entry48_stress_change_MPa": 0,
+      "original_entry48_displacement_change_mm": 0,
+      "solver_work": 1173504.0,
+      "output_work": 184320,
+      "elapsed_s": 2.1472524,
+      "max_free_force_N": 9.01486529869544e-09
+    },
+    {
+      "name": "refine_8_16",
+      "anchors": 96,
+      "final_max_stress_error_MPa": 148.4783979408926,
+      "final_stress_RMSE_MPa": 8.666814816649643,
+      "path_max_stress_error_MPa": 1463.5999227246668,
+      "final_difference_from_original_MPa": 107.4057981658402,
+      "original_entry48_stress_change_MPa": 107.40632039966819,
+      "original_entry48_displacement_change_mm": 0.001321830573011995,
+      "solver_work": 1153536.0,
+      "output_work": 184320,
+      "elapsed_s": 2.1828299,
+      "max_free_force_N": 9.768282183131305e-09
+    },
+    {
+      "name": "refine_48_60",
+      "anchors": 112,
+      "final_max_stress_error_MPa": 107.01759801507347,
+      "final_stress_RMSE_MPa": 5.605657060861904,
+      "path_max_stress_error_MPa": 1004.944807023106,
+      "final_difference_from_original_MPa": 147.3691286582477,
+      "original_entry48_stress_change_MPa": 0,
+      "original_entry48_displacement_change_mm": 0,
+      "solver_work": 1142784.0,
+      "output_work": 184320,
+      "elapsed_s": 2.1953442,
+      "max_free_force_N": 9.01486529869544e-09
+    },
+    {
+      "name": "refine_both",
+      "anchors": 142,
+      "final_max_stress_error_MPa": 2.7855228096452436,
+      "final_stress_RMSE_MPa": 0.21714721791663244,
+      "path_max_stress_error_MPa": 477.2399562926937,
+      "final_difference_from_original_MPa": 146.9179773764472,
+      "original_entry48_stress_change_MPa": 107.40632039966819,
+      "original_entry48_displacement_change_mm": 0.001321830573011995,
+      "solver_work": 1136640.0,
+      "output_work": 184320,
+      "elapsed_s": 2.5095124,
+      "max_free_force_N": 9.962568103816238e-09
+    }
+  ]
+}

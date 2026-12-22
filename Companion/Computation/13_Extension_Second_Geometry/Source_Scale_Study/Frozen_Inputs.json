@@ -1,0 +1,30 @@
+{
+  "selected_temperature_case": {
+    "case": "ETA20_GAP45",
+    "eta": 0.2,
+    "first_interpass_s": 45,
+    "negative_fit_MSE_C2": 130.1711774792689,
+    "positive_fit_MSE_C2": 60.49747140621435,
+    "objective_MSE_C2": 95.33432444274162
+  },
+  "cases": [
+    {
+      "case": "SOURCE_B08_C04",
+      "b_mm": 8,
+      "c_mm": 4,
+      "config_sha256": "2174e8c61863243001f20c6d68850997d18f63ffb5c32fbb1b3ba71463c3df3a"
+    },
+    {
+      "case": "SOURCE_B06_C03",
+      "b_mm": 6,
+      "c_mm": 3,
+      "config_sha256": "9b350d0ccaadb03710b587a90de10b460f7f586f10f69e17db0dbaf604acbac9"
+    },
+    {
+      "case": "SOURCE_B04_C02",
+      "b_mm": 4,
+      "c_mm": 2,
+      "config_sha256": "675b70e1d70b8f3607aa1c85203d0670ab81a598c90604bed7e4fc0a068cb4d3"
+    }
+  ]
+}

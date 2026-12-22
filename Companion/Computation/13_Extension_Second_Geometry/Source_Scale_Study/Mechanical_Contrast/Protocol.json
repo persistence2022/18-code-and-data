@@ -1,0 +1,19 @@
+{
+  "selection_rule": "After all three source-scale heat calculations finish, launch the fine8/4 and fine4/2 mechanical pair if the fine4/2 saved-frame active Gauss-volume union above1400C is positive. Record the1500C volume separately. If the1400C proxy is zero, preserve results without continuing source searches.",
+  "cases": [
+    "SOURCE_B08_C04",
+    "SOURCE_B04_C02"
+  ],
+  "controlled_conditions": "Identical mechanical input decks, mesh, material, activation schedule, clamps and release. Each case reads its own temperature history. Only the source concentration that generated that thermal field differs.",
+  "stress_selection": "No stress result selects a source or changes parameters. Both triggered cases and any failures are retained.",
+  "evaluation": [
+    "All62 published10mm transverse stress observations",
+    "Top and bottom surfaces, signed half-paths and whole-surface aggregates",
+    "Clamped and released predictions with released state primary",
+    "RMSE, MAE, signed bias, maximum absolute difference and descriptive count inside published graphical limits",
+    "Common-node source-concentration stress differences",
+    "Complete saved-step activation and thermal-mapping audit, reaction and artificial-energy diagnostics"
+  ],
+  "data_identity": "The same 62 observations from the Wang and Qian three-pass specimen enter both source comparisons.",
+  "scope": "Sequential thermal and mechanical solution in Abaqus. The temperature threshold describes exposure at the saved times."
+}

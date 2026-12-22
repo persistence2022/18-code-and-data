@@ -1,0 +1,63 @@
+{
+  "protocol": {
+    "development_case": "24 elements C6000 H1000 clamped with the complete original 60 s .25 s temperature table",
+    "candidate": "Across-step sparse LU reuse, refresh when observed residual contraction exceeds 0.5 or a line search is damped, refresh after cached-factor search failure, residual force tolerance 1e-8 N",
+    "accuracy_gate": "All stored physical stress components differ from original full Newton by less than 1e-4 MPa, plastic strain and accumulated p by less than 1e-8, and U by less than 1e-8 mm"
+  },
+  "original_elapsed_s": 0.6241357,
+  "original_solver_work": 129024,
+  "cases": [
+    {
+      "mode": "fresh",
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 1.0842021724855044e-19,
+      "max_final_ep_difference": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 0.5279579,
+      "solver_work": 129024,
+      "counts": {
+        "residual_evaluations": 672,
+        "tangent_evaluations": 216,
+        "assemblies": 216,
+        "factorizations": 216,
+        "linear_solves": 216,
+        "line_search_trials": 216,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 0.12094790000000015,
+        "assembly_s": 0.1670567999999999,
+        "factorization_s": 0.1876945000000001,
+        "linear_solve_s": 0.015785900000000002
+      },
+      "maximum_free_force_N": 2.207278915200561e-09
+    },
+    {
+      "mode": "cached",
+      "max_history_stress_difference_MPa": 9.662244337960146e-10,
+      "max_history_U_difference_mm": 4.6705694867199554e-14,
+      "max_final_ep_difference": 4.266416863893396e-15,
+      "max_history_p_difference": 6.123411239872256e-15,
+      "elapsed_s": 0.0608993,
+      "solver_work": 107328,
+      "counts": {
+        "residual_evaluations": 559,
+        "tangent_evaluations": 1,
+        "assemblies": 1,
+        "factorizations": 1,
+        "linear_solves": 318,
+        "line_search_trials": 318,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 0.02222609999999998,
+        "assembly_s": 0.00097,
+        "factorization_s": 0.0011223,
+        "linear_solve_s": 0.0125172
+      },
+      "maximum_free_force_N": 9.109085041814069e-09
+    }
+  ]
+}

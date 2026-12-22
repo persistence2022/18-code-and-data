@@ -1,0 +1,5 @@
+method,maximizing_variant,one_member_lower_bound_MPa
+fixed4s,idle_after40,9.47353306912646e-13
+fixed16s,idle_after20,153.319849435744
+embedded1,idle_both,2.18440256464952
+embedded5,idle_both,87.4279012486976

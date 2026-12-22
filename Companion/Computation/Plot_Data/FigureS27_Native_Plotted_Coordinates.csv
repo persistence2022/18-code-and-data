@@ -1,0 +1,504 @@
+panel,object_type,object_index,display_name,point_index,x,y
+(d),bar,1,Contact,1,1,63.8045580813863
+(d),bar,1,Contact,2,2,125.474166895684
+(d),bar,1,Contact,3,3,186.204868570392
+(d),bar,1,Contact,4,4,56.3425451472381
+(d),bar,2,Bilateral,1,1,93.4405971209595
+(d),bar,2,Bilateral,2,2,88.858691858152
+(d),bar,2,Bilateral,3,3,107.734393099317
+(d),bar,2,Bilateral,4,4,41.0949270663168
+(c),line,1,Table reaction,1,1,20.1425285339355
+(c),line,1,Table reaction,2,2,20.1472206115723
+(c),line,1,Table reaction,3,3,20.1472206115723
+(c),line,1,Table reaction,4,4,20.1519145965576
+(c),line,1,Table reaction,5,5,20.1519145965576
+(c),line,1,Table reaction,6,6,20.156608581543
+(c),line,1,Table reaction,7,7,20.156608581543
+(c),line,1,Table reaction,8,8,20.1613025665283
+(c),line,1,Table reaction,9,9,20.1613025665283
+(c),line,1,Table reaction,10,10,20.1659965515137
+(c),line,1,Table reaction,11,11,20.1659965515137
+(c),line,1,Table reaction,12,12,20.170690536499
+(c),line,1,Table reaction,13,13,20.170690536499
+(c),line,1,Table reaction,14,14,20.1753845214844
+(c),line,1,Table reaction,15,15,20.1753845214844
+(c),line,1,Table reaction,16,16,20.1800765991211
+(c),line,1,Table reaction,17,17,20.1800765991211
+(c),line,1,Table reaction,18,18,20.1847705841064
+(c),line,1,Table reaction,19,19,20.1847705841064
+(c),line,1,Table reaction,20,20,20.1894645690918
+(c),line,1,Table reaction,21,21,20.1894645690918
+(c),line,1,Table reaction,22,22,20.1894645690918
+(c),line,1,Table reaction,23,23,20.1998500823975
+(c),line,1,Table reaction,24,24,20.1998500823975
+(c),line,1,Table reaction,25,25,20.2102336883545
+(c),line,1,Table reaction,26,26,20.2102336883545
+(c),line,1,Table reaction,27,27,20.2206192016602
+(c),line,1,Table reaction,28,28,20.2206192016602
+(c),line,1,Table reaction,29,29,20.2310028076172
+(c),line,1,Table reaction,30,30,20.2310028076172
+(c),line,1,Table reaction,31,31,20.2413883209229
+(c),line,1,Table reaction,32,32,20.2413883209229
+(c),line,1,Table reaction,33,33,20.2517738342285
+(c),line,1,Table reaction,34,34,20.2517738342285
+(c),line,1,Table reaction,35,35,20.2621574401855
+(c),line,1,Table reaction,36,36,20.2621574401855
+(c),line,1,Table reaction,37,37,20.2725429534912
+(c),line,1,Table reaction,38,38,20.2725429534912
+(c),line,1,Table reaction,39,39,20.2829265594482
+(c),line,1,Table reaction,40,40,20.2829265594482
+(c),line,1,Table reaction,41,41,20.2933120727539
+(c),line,1,Table reaction,42,42,20.2933120727539
+(c),line,1,Table reaction,43,43,20.2933120727539
+(c),line,1,Table reaction,44,44,20.303804397583
+(c),line,1,Table reaction,45,45,20.303804397583
+(c),line,1,Table reaction,46,46,20.3142948150635
+(c),line,1,Table reaction,47,47,20.3142948150635
+(c),line,1,Table reaction,48,48,20.3247871398926
+(c),line,1,Table reaction,49,49,20.3247871398926
+(c),line,1,Table reaction,50,50,20.3352794647217
+(c),line,1,Table reaction,51,51,20.3352794647217
+(c),line,1,Table reaction,52,52,20.3457717895508
+(c),line,1,Table reaction,53,53,20.3457717895508
+(c),line,1,Table reaction,54,54,20.3562622070312
+(c),line,1,Table reaction,55,55,20.3562622070312
+(c),line,1,Table reaction,56,56,20.3667545318604
+(c),line,1,Table reaction,57,57,20.3667545318604
+(c),line,1,Table reaction,58,58,20.3772468566895
+(c),line,1,Table reaction,59,59,20.3772468566895
+(c),line,1,Table reaction,60,60,20.3877391815186
+(c),line,1,Table reaction,61,61,20.3877391815186
+(c),line,1,Table reaction,62,62,20.3982315063477
+(c),line,1,Table reaction,63,63,20.3982315063477
+(c),line,1,Table reaction,64,64,20.3982315063477
+(c),line,1,Table reaction,65,65,20.4087219238281
+(c),line,1,Table reaction,66,66,20.4087219238281
+(c),line,1,Table reaction,67,67,20.4192142486572
+(c),line,1,Table reaction,68,68,20.4192142486572
+(c),line,1,Table reaction,69,69,20.4297065734863
+(c),line,1,Table reaction,70,70,20.4297065734863
+(c),line,1,Table reaction,71,71,20.4401988983154
+(c),line,1,Table reaction,72,72,20.4401988983154
+(c),line,1,Table reaction,73,73,20.4506912231445
+(c),line,1,Table reaction,74,74,20.4506912231445
+(c),line,1,Table reaction,75,75,20.461181640625
+(c),line,1,Table reaction,76,76,20.461181640625
+(c),line,1,Table reaction,77,77,20.4716739654541
+(c),line,1,Table reaction,78,78,20.4716739654541
+(c),line,1,Table reaction,79,79,20.4821662902832
+(c),line,1,Table reaction,80,80,20.4821662902832
+(c),line,1,Table reaction,81,81,20.4926586151123
+(c),line,1,Table reaction,82,82,20.4926586151123
+(c),line,1,Table reaction,83,83,20.5031490325928
+(c),line,1,Table reaction,84,84,20.5031490325928
+(c),line,1,Table reaction,85,85,20.5031490325928
+(c),line,1,Table reaction,86,86,20.5179214477539
+(c),line,1,Table reaction,87,87,20.5179214477539
+(c),line,1,Table reaction,88,88,20.532693862915
+(c),line,1,Table reaction,89,89,20.532693862915
+(c),line,1,Table reaction,90,90,20.5474662780762
+(c),line,1,Table reaction,91,91,20.5474662780762
+(c),line,1,Table reaction,92,92,20.5622386932373
+(c),line,1,Table reaction,93,93,20.5622386932373
+(c),line,1,Table reaction,94,94,20.5770111083984
+(c),line,1,Table reaction,95,95,20.5770111083984
+(c),line,1,Table reaction,96,96,20.5917816162109
+(c),line,1,Table reaction,97,97,20.5917816162109
+(c),line,1,Table reaction,98,98,20.6065540313721
+(c),line,1,Table reaction,99,99,20.6065540313721
+(c),line,1,Table reaction,100,100,20.6213264465332
+(c),line,1,Table reaction,101,101,20.6213264465332
+(c),line,1,Table reaction,102,102,20.6360988616943
+(c),line,1,Table reaction,103,103,20.6360988616943
+(c),line,1,Table reaction,104,104,20.6508712768555
+(c),line,1,Table reaction,105,105,20.6508712768555
+(c),line,1,Table reaction,106,106,20.6508712768555
+(c),line,1,Table reaction,107,107,20.665641784668
+(c),line,1,Table reaction,108,108,20.665641784668
+(c),line,1,Table reaction,109,109,20.6804141998291
+(c),line,1,Table reaction,110,110,20.6804141998291
+(c),line,1,Table reaction,111,111,20.6951866149902
+(c),line,1,Table reaction,112,112,20.6951866149902
+(c),line,1,Table reaction,113,113,20.7099590301514
+(c),line,1,Table reaction,114,114,20.7099590301514
+(c),line,1,Table reaction,115,115,20.7247314453125
+(c),line,1,Table reaction,116,116,20.7247314453125
+(c),line,1,Table reaction,117,117,20.7395038604736
+(c),line,1,Table reaction,118,118,20.7395038604736
+(c),line,1,Table reaction,119,119,20.7542743682861
+(c),line,1,Table reaction,120,120,20.7542743682861
+(c),line,1,Table reaction,121,121,20.7690467834473
+(c),line,1,Table reaction,122,122,20.7690467834473
+(c),line,1,Table reaction,123,123,20.7838191986084
+(c),line,1,Table reaction,124,124,20.7838191986084
+(c),line,1,Table reaction,125,125,20.7985916137695
+(c),line,1,Table reaction,126,126,20.7985916137695
+(c),line,1,Table reaction,127,127,20.7985916137695
+(c),line,1,Table reaction,128,128,20.8133640289307
+(c),line,1,Table reaction,129,129,20.8133640289307
+(c),line,1,Table reaction,130,130,20.8281345367432
+(c),line,1,Table reaction,131,131,20.8281345367432
+(c),line,1,Table reaction,132,132,20.8429069519043
+(c),line,1,Table reaction,133,133,20.8429069519043
+(c),line,1,Table reaction,134,134,20.8576793670654
+(c),line,1,Table reaction,135,135,20.8576793670654
+(c),line,1,Table reaction,136,136,20.8724517822266
+(c),line,1,Table reaction,137,137,20.8724517822266
+(c),line,1,Table reaction,138,138,20.8872241973877
+(c),line,1,Table reaction,139,139,20.8872241973877
+(c),line,1,Table reaction,140,140,20.9019966125488
+(c),line,1,Table reaction,141,141,20.9019966125488
+(c),line,1,Table reaction,142,142,20.9167671203613
+(c),line,1,Table reaction,143,143,20.9167671203613
+(c),line,1,Table reaction,144,144,20.9315395355225
+(c),line,1,Table reaction,145,145,20.9315395355225
+(c),line,1,Table reaction,146,146,20.9463119506836
+(c),line,1,Table reaction,147,147,20.9463119506836
+(c),line,1,Table reaction,148,148,20.9463119506836
+(c),line,2,Active specimen weight,1,1,20.1425277487218
+(c),line,2,Active specimen weight,2,2,20.1472214489269
+(c),line,2,Active specimen weight,3,3,20.1472214489269
+(c),line,2,Active specimen weight,4,4,20.151915149132
+(c),line,2,Active specimen weight,5,5,20.151915149132
+(c),line,2,Active specimen weight,6,6,20.1566088493371
+(c),line,2,Active specimen weight,7,7,20.1566088493371
+(c),line,2,Active specimen weight,8,8,20.1613025495422
+(c),line,2,Active specimen weight,9,9,20.1613025495422
+(c),line,2,Active specimen weight,10,10,20.1659962497473
+(c),line,2,Active specimen weight,11,11,20.1659962497473
+(c),line,2,Active specimen weight,12,12,20.1706899499524
+(c),line,2,Active specimen weight,13,13,20.1706899499524
+(c),line,2,Active specimen weight,14,14,20.1753836501576
+(c),line,2,Active specimen weight,15,15,20.1753836501576
+(c),line,2,Active specimen weight,16,16,20.1800773503627
+(c),line,2,Active specimen weight,17,17,20.1800773503627
+(c),line,2,Active specimen weight,18,18,20.1847710505678
+(c),line,2,Active specimen weight,19,19,20.1847710505678
+(c),line,2,Active specimen weight,20,20,20.1894647507729
+(c),line,2,Active specimen weight,21,21,20.1894647507729
+(c),line,2,Active specimen weight,22,22,20.1894647507729
+(c),line,2,Active specimen weight,23,23,20.1998494433882
+(c),line,2,Active specimen weight,24,24,20.1998494433882
+(c),line,2,Active specimen weight,25,25,20.2102341360036
+(c),line,2,Active specimen weight,26,26,20.2102341360036
+(c),line,2,Active specimen weight,27,27,20.2206188286189
+(c),line,2,Active specimen weight,28,28,20.2206188286189
+(c),line,2,Active specimen weight,29,29,20.2310035212343
+(c),line,2,Active specimen weight,30,30,20.2310035212343
+(c),line,2,Active specimen weight,31,31,20.2413882138496
+(c),line,2,Active specimen weight,32,32,20.2413882138496
+(c),line,2,Active specimen weight,33,33,20.2517729064649
+(c),line,2,Active specimen weight,34,34,20.2517729064649
+(c),line,2,Active specimen weight,35,35,20.2621575990803
+(c),line,2,Active specimen weight,36,36,20.2621575990803
+(c),line,2,Active specimen weight,37,37,20.2725422916956
+(c),line,2,Active specimen weight,38,38,20.2725422916956
+(c),line,2,Active specimen weight,39,39,20.282926984311
+(c),line,2,Active specimen weight,40,40,20.282926984311
+(c),line,2,Active specimen weight,41,41,20.2933116769263
+(c),line,2,Active specimen weight,42,42,20.2933116769263
+(c),line,2,Active specimen weight,43,43,20.2933116769263
+(c),line,2,Active specimen weight,44,44,20.3038035888493
+(c),line,2,Active specimen weight,45,45,20.3038035888493
+(c),line,2,Active specimen weight,46,46,20.3142955007723
+(c),line,2,Active specimen weight,47,47,20.3142955007723
+(c),line,2,Active specimen weight,48,48,20.3247874126954
+(c),line,2,Active specimen weight,49,49,20.3247874126954
+(c),line,2,Active specimen weight,50,50,20.3352793246184
+(c),line,2,Active specimen weight,51,51,20.3352793246184
+(c),line,2,Active specimen weight,52,52,20.3457712365414
+(c),line,2,Active specimen weight,53,53,20.3457712365414
+(c),line,2,Active specimen weight,54,54,20.3562631484645
+(c),line,2,Active specimen weight,55,55,20.3562631484645
+(c),line,2,Active specimen weight,56,56,20.3667550603875
+(c),line,2,Active specimen weight,57,57,20.3667550603875
+(c),line,2,Active specimen weight,58,58,20.3772469723105
+(c),line,2,Active specimen weight,59,59,20.3772469723105
+(c),line,2,Active specimen weight,60,60,20.3877388842336
+(c),line,2,Active specimen weight,61,61,20.3877388842336
+(c),line,2,Active specimen weight,62,62,20.3982307961566
+(c),line,2,Active specimen weight,63,63,20.3982307961566
+(c),line,2,Active specimen weight,64,64,20.3982307961566
+(c),line,2,Active specimen weight,65,65,20.4087227080796
+(c),line,2,Active specimen weight,66,66,20.4087227080796
+(c),line,2,Active specimen weight,67,67,20.4192146200026
+(c),line,2,Active specimen weight,68,68,20.4192146200026
+(c),line,2,Active specimen weight,69,69,20.4297065319257
+(c),line,2,Active specimen weight,70,70,20.4297065319257
+(c),line,2,Active specimen weight,71,71,20.4401984438487
+(c),line,2,Active specimen weight,72,72,20.4401984438487
+(c),line,2,Active specimen weight,73,73,20.4506903557717
+(c),line,2,Active specimen weight,74,74,20.4506903557717
+(c),line,2,Active specimen weight,75,75,20.4611822676948
+(c),line,2,Active specimen weight,76,76,20.4611822676948
+(c),line,2,Active specimen weight,77,77,20.4716741796178
+(c),line,2,Active specimen weight,78,78,20.4716741796178
+(c),line,2,Active specimen weight,79,79,20.4821660915408
+(c),line,2,Active specimen weight,80,80,20.4821660915408
+(c),line,2,Active specimen weight,81,81,20.4926580034638
+(c),line,2,Active specimen weight,82,82,20.4926580034638
+(c),line,2,Active specimen weight,83,83,20.5031499153869
+(c),line,2,Active specimen weight,84,84,20.5031499153869
+(c),line,2,Active specimen weight,85,85,20.5031499153869
+(c),line,2,Active specimen weight,86,86,20.517921984874
+(c),line,2,Active specimen weight,87,87,20.517921984874
+(c),line,2,Active specimen weight,88,88,20.5326940543611
+(c),line,2,Active specimen weight,89,89,20.5326940543611
+(c),line,2,Active specimen weight,90,90,20.5474661238482
+(c),line,2,Active specimen weight,91,91,20.5474661238482
+(c),line,2,Active specimen weight,92,92,20.5622381933353
+(c),line,2,Active specimen weight,93,93,20.5622381933353
+(c),line,2,Active specimen weight,94,94,20.5770102628224
+(c),line,2,Active specimen weight,95,95,20.5770102628224
+(c),line,2,Active specimen weight,96,96,20.5917823323095
+(c),line,2,Active specimen weight,97,97,20.5917823323095
+(c),line,2,Active specimen weight,98,98,20.6065544017966
+(c),line,2,Active specimen weight,99,99,20.6065544017966
+(c),line,2,Active specimen weight,100,100,20.6213264712837
+(c),line,2,Active specimen weight,101,101,20.6213264712837
+(c),line,2,Active specimen weight,102,102,20.6360985407708
+(c),line,2,Active specimen weight,103,103,20.6360985407708
+(c),line,2,Active specimen weight,104,104,20.6508706102579
+(c),line,2,Active specimen weight,105,105,20.6508706102579
+(c),line,2,Active specimen weight,106,106,20.6508706102579
+(c),line,2,Active specimen weight,107,107,20.665642679745
+(c),line,2,Active specimen weight,108,108,20.665642679745
+(c),line,2,Active specimen weight,109,109,20.6804147492321
+(c),line,2,Active specimen weight,110,110,20.6804147492321
+(c),line,2,Active specimen weight,111,111,20.6951868187192
+(c),line,2,Active specimen weight,112,112,20.6951868187192
+(c),line,2,Active specimen weight,113,113,20.7099588882063
+(c),line,2,Active specimen weight,114,114,20.7099588882063
+(c),line,2,Active specimen weight,115,115,20.7247309576934
+(c),line,2,Active specimen weight,116,116,20.7247309576934
+(c),line,2,Active specimen weight,117,117,20.7395030271805
+(c),line,2,Active specimen weight,118,118,20.7395030271805
+(c),line,2,Active specimen weight,119,119,20.7542750966676
+(c),line,2,Active specimen weight,120,120,20.7542750966676
+(c),line,2,Active specimen weight,121,121,20.7690471661547
+(c),line,2,Active specimen weight,122,122,20.7690471661547
+(c),line,2,Active specimen weight,123,123,20.7838192356418
+(c),line,2,Active specimen weight,124,124,20.7838192356418
+(c),line,2,Active specimen weight,125,125,20.7985913051289
+(c),line,2,Active specimen weight,126,126,20.7985913051289
+(c),line,2,Active specimen weight,127,127,20.7985913051289
+(c),line,2,Active specimen weight,128,128,20.813363374616
+(c),line,2,Active specimen weight,129,129,20.813363374616
+(c),line,2,Active specimen weight,130,130,20.8281354441032
+(c),line,2,Active specimen weight,131,131,20.8281354441032
+(c),line,2,Active specimen weight,132,132,20.8429075135903
+(c),line,2,Active specimen weight,133,133,20.8429075135903
+(c),line,2,Active specimen weight,134,134,20.8576795830774
+(c),line,2,Active specimen weight,135,135,20.8576795830774
+(c),line,2,Active specimen weight,136,136,20.8724516525645
+(c),line,2,Active specimen weight,137,137,20.8724516525645
+(c),line,2,Active specimen weight,138,138,20.8872237220516
+(c),line,2,Active specimen weight,139,139,20.8872237220516
+(c),line,2,Active specimen weight,140,140,20.9019957915387
+(c),line,2,Active specimen weight,141,141,20.9019957915387
+(c),line,2,Active specimen weight,142,142,20.9167678610258
+(c),line,2,Active specimen weight,143,143,20.9167678610258
+(c),line,2,Active specimen weight,144,144,20.9315399305129
+(c),line,2,Active specimen weight,145,145,20.9315399305129
+(c),line,2,Active specimen weight,146,146,20.946312
+(c),line,2,Active specimen weight,147,147,20.946312
+(c),line,2,Active specimen weight,148,148,20.946312
+(b),line,1,,1,1,-2.01126165070732e-35
+(b),line,1,,2,2,-1.47896761773562e-35
+(b),line,1,,3,3,0.425519913434982
+(b),line,1,,4,4,0.425731480121613
+(b),line,1,,5,5,0.649176299571991
+(b),line,1,,6,6,0.649375259876251
+(b),line,1,,7,7,0.826181292533875
+(b),line,1,,8,8,0.826341331005096
+(b),line,1,,9,9,0.954681575298309
+(b),line,1,,10,10,0.954817175865173
+(b),line,1,,11,11,1.49698746204376
+(b),line,1,,12,12,1.49108743667603
+(b),line,1,,13,13,2.09526443481445
+(b),line,1,,14,14,2.09537196159363
+(b),line,1,,15,15,1.94382846355438
+(b),line,1,,16,16,1.9419881105423
+(b),line,1,,17,17,1.2663322687149
+(b),line,1,,18,18,1.26644694805145
+(b),line,1,,19,19,1.31148672103882
+(b),line,1,,20,20,1.31158876419067
+(b),line,1,,21,21,1.33953285217285
+(b),line,1,,22,22,1.23446202278137
+(b),line,1,,23,23,1.23444771766663
+(b),line,1,,24,24,1.25779342651367
+(b),line,1,,25,25,1.25780558586121
+(b),line,1,,26,26,1.30367398262024
+(b),line,1,,27,27,1.30368888378143
+(b),line,1,,28,28,1.35067939758301
+(b),line,1,,29,29,1.35069370269775
+(b),line,1,,30,30,1.39108765125275
+(b),line,1,,31,31,1.39110040664673
+(b),line,1,,32,32,1.42879819869995
+(b),line,1,,33,33,1.42881143093109
+(b),line,1,,34,34,1.46764707565308
+(b),line,1,,35,35,1.46766006946564
+(b),line,1,,36,36,1.51038920879364
+(b),line,1,,37,37,1.51040256023407
+(b),line,1,,38,38,1.56092965602875
+(b),line,1,,39,39,1.56094264984131
+(b),line,1,,40,40,1.62099659442902
+(b),line,1,,41,41,1.62100768089294
+(b),line,1,,42,42,1.67740786075592
+(b),line,1,,43,43,1.61499881744385
+(b),line,1,,44,44,1.61502957344055
+(b),line,1,,45,45,1.75503289699554
+(b),line,1,,46,46,1.75509583950043
+(b),line,1,,47,47,1.79292333126068
+(b),line,1,,48,48,1.79294395446777
+(b),line,1,,49,49,1.81583201885223
+(b),line,1,,50,50,1.8158016204834
+(b),line,1,,51,51,1.80071115493774
+(b),line,1,,52,52,1.80069208145142
+(b),line,1,,53,53,1.78498089313507
+(b),line,1,,54,54,1.78498530387878
+(b),line,1,,55,55,1.77292084693909
+(b),line,1,,56,56,1.77293717861176
+(b),line,1,,57,57,1.76449382305145
+(b),line,1,,58,58,1.76451778411865
+(b),line,1,,59,59,1.7606714963913
+(b),line,1,,60,60,1.76070129871368
+(b),line,1,,61,61,1.76185047626495
+(b),line,1,,62,62,1.76188635826111
+(b),line,1,,63,63,1.76827430725098
+(b),line,1,,64,64,1.79554545879364
+(b),line,1,,65,65,1.79542756080627
+(b),line,1,,66,66,2.01279449462891
+(b),line,1,,67,67,2.01283025741577
+(b),line,1,,68,68,2.18523740768433
+(b),line,1,,69,69,2.18524599075317
+(b),line,1,,70,70,2.22892546653748
+(b),line,1,,71,71,2.2289080619812
+(b),line,1,,72,72,2.23184776306152
+(b),line,1,,73,73,2.23183751106262
+(b),line,1,,74,74,2.28298282623291
+(b),line,1,,75,75,2.28299260139465
+(b),line,1,,76,76,2.3454282283783
+(b),line,1,,77,77,2.34542369842529
+(b),line,1,,78,78,2.40483069419861
+(b),line,1,,79,79,2.40482711791992
+(b),line,1,,80,80,2.47636032104492
+(b),line,1,,81,81,2.47635889053345
+(b),line,1,,82,82,2.5578761100769
+(b),line,1,,83,83,2.55787658691406
+(b),line,1,,84,84,2.63239049911499
+(b),line,1,,85,85,2.66693472862244
+(b),line,1,,86,86,2.66703677177429
+(b),line,1,,87,87,2.74004793167114
+(b),line,1,,88,88,2.74015641212463
+(b),line,1,,89,89,2.7792055606842
+(b),line,1,,90,90,2.77928900718689
+(b),line,1,,91,91,2.79518342018127
+(b),line,1,,92,92,2.79525351524353
+(b),line,1,,93,93,2.79348945617676
+(b),line,1,,94,94,2.79356026649475
+(b),line,1,,95,95,2.78220963478088
+(b),line,1,,96,96,2.78228116035461
+(b),line,1,,97,97,2.76824569702148
+(b),line,1,,98,98,2.76832222938538
+(b),line,1,,99,99,2.75519990921021
+(b),line,1,,100,100,2.75528049468994
+(b),line,1,,101,101,2.74448394775391
+(b),line,1,,102,102,2.74456739425659
+(b),line,1,,103,103,2.73649740219116
+(b),line,1,,104,104,2.73658394813538
+(b),line,1,,105,105,2.73143410682678
+(b),line,1,,106,106,2.73066115379333
+(b),line,1,,107,107,2.73067855834961
+(b),line,1,,108,108,2.81995368003845
+(b),line,1,,109,109,2.81997990608215
+(b),line,1,,110,110,2.85991144180298
+(b),line,1,,111,111,2.85992527008057
+(b),line,1,,112,112,2.88532209396362
+(b),line,1,,113,113,2.88532567024231
+(b),line,1,,114,114,2.89601612091064
+(b),line,1,,115,115,2.89600920677185
+(b),line,1,,116,116,2.88991618156433
+(b),line,1,,117,117,2.88990235328674
+(b),line,1,,118,118,2.87192463874817
+(b),line,1,,119,119,2.87190771102905
+(b),line,1,,120,120,2.84935188293457
+(b),line,1,,121,121,2.84933590888977
+(b),line,1,,122,122,2.82873272895813
+(b),line,1,,123,123,2.82872033119202
+(b),line,1,,124,124,2.81347441673279
+(b),line,1,,125,125,2.81346869468689
+(b),line,1,,126,126,2.80659055709839
+(b),line,1,,127,127,2.84723567962646
+(b),line,1,,128,128,2.84711194038391
+(b),line,1,,129,129,2.86877489089966
+(b),line,1,,130,130,2.8686797618866
+(b),line,1,,131,131,2.91010451316833
+(b),line,1,,132,132,2.91001868247986
+(b),line,1,,133,133,2.9443519115448
+(b),line,1,,134,134,2.94427442550659
+(b),line,1,,135,135,2.96844077110291
+(b),line,1,,136,136,2.96835970878601
+(b),line,1,,137,137,2.99862194061279
+(b),line,1,,138,138,2.99854898452759
+(b),line,1,,139,139,3.04595422744751
+(b),line,1,,140,140,3.04588580131531
+(b),line,1,,141,141,3.09565567970276
+(b),line,1,,142,142,3.09558463096619
+(b),line,1,,143,143,3.13787746429443
+(b),line,1,,144,144,3.13780283927917
+(b),line,1,,145,145,3.17916464805603
+(b),line,1,,146,146,3.17909359931946
+(b),line,1,,147,147,3.22793698310852
+(b),line,1,,148,148,1.81715750694275
+(a),line,1,Table contact,1,-170,0.162426695227623
+(a),line,1,Table contact,2,-160,0.201117053627968
+(a),line,1,Table contact,3,-150,0.23979814350605
+(a),line,1,Table contact,4,-140,0.278553456068039
+(a),line,1,Table contact,5,-130,0.317306727170944
+(a),line,1,Table contact,6,-120,0.354390233755112
+(a),line,1,Table contact,7,-110,0.385965764522552
+(a),line,1,Table contact,8,-100,0.408921182155609
+(a),line,1,Table contact,9,-90,0.422620058059692
+(a),line,1,Table contact,10,-80,0.427241265773773
+(a),line,1,Table contact,11,-70,0.422749102115631
+(a),line,1,Table contact,12,-60,0.409034609794617
+(a),line,1,Table contact,13,-50,0.386059641838074
+(a),line,1,Table contact,14,-45,0.370971977710724
+(a),line,1,Table contact,15,-40,0.353332847356796
+(a),line,1,Table contact,16,-35,0.333105355501175
+(a),line,1,Table contact,17,-30,0.310206294059753
+(a),line,1,Table contact,18,-25,0.284505367279053
+(a),line,1,Table contact,19,-20,0.255784958600998
+(a),line,1,Table contact,20,-15.1875,0.224704191088676
+(a),line,1,Table contact,21,-10.375,0.18832990527153
+(a),line,1,Table contact,22,-5.5625,0.145160645246506
+(a),line,1,Table contact,23,-0.75,0.097129724919796
+(a),line,1,Table contact,24,-0.5,0.0537120066583157
+(a),line,1,Table contact,25,-0.25,0.0514637641608715
+(a),line,1,Table contact,26,0,0.0503610484302044
+(a),line,1,Table contact,27,0.25,0.0515319667756557
+(a),line,1,Table contact,28,0.5,0.0538432598114014
+(a),line,1,Table contact,29,0.75,0.097344271838665
+(a),line,1,Table contact,30,5.5625,0.156362533569336
+(a),line,1,Table contact,31,10.375,0.227523744106293
+(a),line,1,Table contact,32,15.1875,0.304055243730545
+(a),line,1,Table contact,33,20,0.379089295864105
+(a),line,1,Table contact,34,25,0.453868716955185
+(a),line,1,Table contact,35,30,0.525359451770782
+(a),line,1,Table contact,36,35,0.593818008899689
+(a),line,1,Table contact,37,40,0.659496605396271
+(a),line,1,Table contact,38,45,0.722553133964539
+(a),line,1,Table contact,39,50,0.783051252365112
+(a),line,1,Table contact,40,60,0.896838009357452
+(a),line,1,Table contact,41,70,1.00136017799377
+(a),line,1,Table contact,42,80,1.09665620326996
+(a),line,1,Table contact,43,90,1.1828385591507
+(a),line,1,Table contact,44,100,1.25994312763214
+(a),line,1,Table contact,45,110,1.32779133319855
+(a),line,1,Table contact,46,120,1.38701939582825
+(a),line,1,Table contact,47,130,1.44073939323425
+(a),line,1,Table contact,48,140,1.49278962612152
+(a),line,1,Table contact,49,150,1.54483783245087
+(a),line,1,Table contact,50,160,1.5969603061676
+(a),line,1,Table contact,51,170,1.64907348155975

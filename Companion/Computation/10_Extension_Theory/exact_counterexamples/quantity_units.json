@@ -1,0 +1,7 @@
+{
+  "scope": "Interpretation of unit-valued analytical examples and associated figure labels only",
+  "three_fibre_rational": "Stresses divided by physical initial yield stress, strains divided by physical yield strain, and moduli divided by physical elastic modulus",
+  "two_fibre_kinematic": "Same normalization as the three-fibre rational example",
+  "three_fibre_scaled": "Dimensional case with elastic modulus 200000 MPa, yield stress 350 MPa and both hardening moduli equal to 3500 MPa.",
+  "unit_convention": "The two normalized cases use dimensionless stresses even in arrays with an _MPa suffix. The dimensional construction and three-dimensional stress fields use MPa."
+}

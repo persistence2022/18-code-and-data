@@ -1,0 +1,80 @@
+{
+  "purpose": "Assess the sensitivity of the existing S550 seven-pass development comparison to unilateral table support plus self-weight.",
+  "classification": "Paired comparison of two prescribed support models.",
+  "source_geometry_mm": [
+    340,
+    40,
+    20
+  ],
+  "source_solid_elements": 4000,
+  "source_element": "C3D8 full integration",
+  "fixed": [
+    "Original nodal geometry and connectivity",
+    "Identical thermal ODB and temperature transfer directives",
+    "Seven passes and all strain-free activation times",
+    "All constitutive tables including the existing secant thermal expansion convention",
+    "Original top-strip U1 and U2 constraints",
+    "NLGEOM=NO",
+    "Final original 3-2-1 constraints"
+  ],
+  "changes": [
+    "Replace whole-bottom U3=0 by hard frictionless node-to-surface contact to an initially coincident fixed rigid R3D4 plane",
+    "Add original thermal density 7.85e-9 tonne/mm3 and acceleration 9810 mm/s2",
+    "Assign each bottom node to exactly one contact group when it first connects to active material",
+    "Activate root contact groups with their solid segment",
+    "Remove all table contact, gravity and top-strip clamps in the final release step"
+  ],
+  "contact_approximation": {
+    "small_sliding": true,
+    "normal_law": "hard",
+    "friction": 0,
+    "stabilization": false,
+    "large_displacement_kinematics": false,
+    "justification": "Retain the original small-displacement kinematics. The oversized fixed planar main surface has constant normal. This test does not measure friction, table compliance or clamp preload."
+  },
+  "thermal_scope": "Mechanical-only reuse. Table thermal conduction and its feedback on the temperature field are not introduced.",
+  "solver": {
+    "cpus": 2,
+    "memory": "2 gb",
+    "task_local_environment": true,
+    "Abaqus": "2025",
+    "orchestrator": "MATLAB R2024b"
+  },
+  "numerical_gates": {
+    "temperature_max_C": 0.005,
+    "exact_activation_labels": true,
+    "contact_node_active_and_unique": true,
+    "step_end_force_balance_N": 0.0002,
+    "step_end_moment_balance_Nmm": 0.03,
+    "pressure_integral_and_RP_difference_N": 0.0002,
+    "increment_contact_and_RP_difference_N": 0.0002,
+    "constant_weight_history_difference_N": 0.0002,
+    "minimum_CPRESS_MPa": -1e-06,
+    "minimum_COPEN_mm": -1e-05,
+    "max_frictional_shear_MPa": 1e-08,
+    "stabilization_energy_Nmm": 0
+  },
+  "measurement_comparison": {
+    "observations": 88,
+    "paths": [
+      "top S11 transverse",
+      "top S22 longitudinal",
+      "bottom S11 transverse",
+      "bottom S22 longitudinal"
+    ],
+    "states": [
+      "fixtures retained",
+      "released"
+    ],
+    "sampling": "Identical exporter and linear interpolation at the same graph-extracted XRD x locations",
+    "metrics": [
+      "RMSE",
+      "MAE",
+      "bias",
+      "maximum absolute error",
+      "signed pointwise differences",
+      "paired same-node path differences"
+    ],
+    "inference": "All observed paths enter without adjustment of the material parameters. The reported error bars have unspecified statistical meaning. Ranges describe changes across prescribed assumptions."
+  }
+}

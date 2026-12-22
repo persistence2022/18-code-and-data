@@ -1,0 +1,44 @@
+panel,object_type,object_index,display_name,point_index,x,y
+(d),line,1,Fine 4/2,1,1734.52172851562,15.02443091489
+(d),line,2,Fine 6/3,1,1248.95361328125,15.1895266152549
+(d),line,3,Fine 8/4,1,907.37353515625,15.3328522048796
+(d),line,4,Coarse 8/4,1,773.861145019531,15.3020638060608
+(c),line,1,All ten curves,1,1,15.3328522048796
+(c),line,1,All ten curves,2,0.75,15.1895266152549
+(c),line,1,All ten curves,3,0.5,15.02443091489
+(c),line,2,Eight other curves,1,1,16.4291572549176
+(c),line,2,Eight other curves,2,0.75,16.2744608659612
+(c),line,2,Eight other curves,3,0.5,16.0944024938821
+(c),line,3,Two fitted curves,1,1,9.78840902578938
+(c),line,3,Two fitted curves,2,0.75,9.70444681921052
+(c),line,3,Two fitted curves,3,0.5,9.62021075866813
+(b),line,1,1500°C base,1,1,0
+(b),line,1,1500°C base,2,0.75,0
+(b),line,1,1500°C base,3,0.5,0
+(b),line,2,1500°C all,1,1,0
+(b),line,2,1500°C all,2,0.75,0
+(b),line,2,1500°C all,3,0.5,10.0456016702595
+(b),line,3,1400°C base,1,1,0
+(b),line,3,1400°C base,2,0.75,0
+(b),line,3,1400°C base,3,0.5,0
+(b),line,4,1400°C all,1,1,0
+(b),line,4,1400°C all,2,0.75,0
+(b),line,4,1400°C all,3,0.5,21.4562018788498
+(a),line,1,Pass 3 Gauss,1,1,889.70611760185
+(a),line,1,Pass 3 Gauss,2,0.75,1215.70900789893
+(a),line,1,Pass 3 Gauss,3,0.5,1657.49763271357
+(a),line,2,Pass 3 nodal,1,1,907.37353515625
+(a),line,2,Pass 3 nodal,2,0.75,1248.95361328125
+(a),line,2,Pass 3 nodal,3,0.5,1729.11193847656
+(a),line,3,Pass 2 Gauss,1,1,704.08157271811
+(a),line,3,Pass 2 Gauss,2,0.75,1008.36932729094
+(a),line,3,Pass 2 Gauss,3,0.5,1492.60802309998
+(a),line,4,Pass 2 nodal,1,1,715.825073242188
+(a),line,4,Pass 2 nodal,2,0.75,1034.74047851562
+(a),line,4,Pass 2 nodal,3,0.5,1549.73229980469
+(a),line,5,Pass 1 Gauss,1,1,835.116139799606
+(a),line,5,Pass 1 Gauss,2,0.75,1125.75380551586
+(a),line,5,Pass 1 Gauss,3,0.5,1673.74866087441
+(a),line,6,Pass 1 nodal,1,1,854.126403808594
+(a),line,6,Pass 1 nodal,2,0.75,1157.27062988281
+(a),line,6,Pass 1 nodal,3,0.5,1734.52172851562

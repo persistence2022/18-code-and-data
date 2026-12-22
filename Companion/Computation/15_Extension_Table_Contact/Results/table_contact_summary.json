@@ -1,0 +1,224 @@
+{
+  "observations": 88,
+  "paths": 4,
+  "fixture_states": 2,
+  "support_models": 2,
+  "pooled_metrics": [
+    {
+      "support": "Bilateral",
+      "fixture_state": "retained",
+      "observations": 88,
+      "RMSE_MPa": 156.60846287887065,
+      "MAE_MPa": 115.36866027798827,
+      "bias_MPa": 66.18477867027688,
+      "maximum_error_MPa": 409.5355963517385
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "released",
+      "observations": 88,
+      "RMSE_MPa": 86.27147859655852,
+      "MAE_MPa": 57.90846752871587,
+      "bias_MPa": 27.048637306095074,
+      "maximum_error_MPa": 272.9336162969416
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "retained",
+      "observations": 88,
+      "RMSE_MPa": 166.64831865029714,
+      "MAE_MPa": 119.52090083203106,
+      "bias_MPa": 75.88095314695653,
+      "maximum_error_MPa": 476.4738834838867
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "released",
+      "observations": 88,
+      "RMSE_MPa": 120.91438875348477,
+      "MAE_MPa": 69.02510727089853,
+      "bias_MPa": 48.382507832273205,
+      "maximum_error_MPa": 605.3409495544433
+    }
+  ],
+  "path_metrics": [
+    {
+      "support": "Bilateral",
+      "fixture_state": "retained",
+      "surface": "top",
+      "component": "S11_MPa",
+      "observations": 21,
+      "RMSE_MPa": 225.45741365889558,
+      "MAE_MPa": 203.31042848666328,
+      "bias_MPa": 203.31042848666328,
+      "maximum_error_MPa": 409.5355963517385
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "released",
+      "surface": "top",
+      "component": "S11_MPa",
+      "observations": 21,
+      "RMSE_MPa": 93.44059712095947,
+      "MAE_MPa": 69.67997721176928,
+      "bias_MPa": -25.723247871091807,
+      "maximum_error_MPa": 216.38892321606983
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "retained",
+      "surface": "top",
+      "component": "S11_MPa",
+      "observations": 21,
+      "RMSE_MPa": 266.8213462256924,
+      "MAE_MPa": 259.5223621052211,
+      "bias_MPa": 259.5223621052211,
+      "maximum_error_MPa": 344.2727497864272
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "released",
+      "surface": "top",
+      "component": "S11_MPa",
+      "observations": 21,
+      "RMSE_MPa": 63.804558081386254,
+      "MAE_MPa": 50.70669131279512,
+      "bias_MPa": 11.890240350808389,
+      "maximum_error_MPa": 168.36325801066508
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "retained",
+      "surface": "top",
+      "component": "S22_MPa",
+      "observations": 21,
+      "RMSE_MPa": 131.61705915495952,
+      "MAE_MPa": 73.25091184918763,
+      "bias_MPa": 66.31907171160462,
+      "maximum_error_MPa": 367.03377846293455
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "released",
+      "surface": "top",
+      "component": "S22_MPa",
+      "observations": 21,
+      "RMSE_MPa": 88.858691858152,
+      "MAE_MPa": 52.988061728694184,
+      "bias_MPa": 23.796282829374363,
+      "maximum_error_MPa": 255.02900423238083
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "retained",
+      "surface": "top",
+      "component": "S22_MPa",
+      "observations": 21,
+      "RMSE_MPa": 125.11094967932627,
+      "MAE_MPa": 77.63090741167554,
+      "bias_MPa": 27.302177062191195,
+      "maximum_error_MPa": 334.8498176051086
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "released",
+      "surface": "top",
+      "component": "S22_MPa",
+      "observations": 21,
+      "RMSE_MPa": 125.47416689568425,
+      "MAE_MPa": 72.13790208577711,
+      "bias_MPa": 35.457330102132346,
+      "maximum_error_MPa": 349.1020238868718
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "retained",
+      "surface": "bottom",
+      "component": "S11_MPa",
+      "observations": 23,
+      "RMSE_MPa": 159.46650517433557,
+      "MAE_MPa": 142.6831773428441,
+      "bias_MPa": 37.64052862530194,
+      "maximum_error_MPa": 372.85967477416995
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "released",
+      "surface": "bottom",
+      "component": "S11_MPa",
+      "observations": 23,
+      "RMSE_MPa": 107.73439309931732,
+      "MAE_MPa": 81.90362643990301,
+      "bias_MPa": 81.90362643990301,
+      "maximum_error_MPa": 272.9336162969416
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "retained",
+      "surface": "bottom",
+      "component": "S11_MPa",
+      "observations": 23,
+      "RMSE_MPa": 152.05499308074096,
+      "MAE_MPa": 107.5173401655418,
+      "bias_MPa": -12.343582360205941,
+      "maximum_error_MPa": 476.4738834838867
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "released",
+      "surface": "bottom",
+      "component": "S11_MPa",
+      "observations": 23,
+      "RMSE_MPa": 186.20486857039248,
+      "MAE_MPa": 114.32873939902497,
+      "bias_MPa": 106.17333355361981,
+      "maximum_error_MPa": 605.3409495544433
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "retained",
+      "surface": "bottom",
+      "component": "S22_MPa",
+      "observations": 23,
+      "RMSE_MPa": 78.62694089550615,
+      "MAE_MPa": 46.21482080542106,
+      "bias_MPa": -30.595266937443785,
+      "maximum_error_MPa": 223.27223092289714
+    },
+    {
+      "support": "Bilateral",
+      "fixture_state": "released",
+      "surface": "bottom",
+      "component": "S22_MPa",
+      "observations": 23,
+      "RMSE_MPa": 41.09492706631684,
+      "MAE_MPa": 27.657952898238904,
+      "bias_MPa": 23.346214812811468,
+      "maximum_error_MPa": 140.5797718811035
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "retained",
+      "surface": "bottom",
+      "component": "S22_MPa",
+      "observations": 23,
+      "RMSE_MPa": 61.98025395692087,
+      "MAE_MPa": 41.94442563288877,
+      "bias_MPa": 40.787432552228346,
+      "maximum_error_MPa": 213.65513305664064
+    },
+    {
+      "support": "Contact",
+      "fixture_state": "released",
+      "surface": "bottom",
+      "component": "S22_MPa",
+      "observations": 23,
+      "RMSE_MPa": 56.34254514723814,
+      "MAE_MPa": 37.60486836049908,
+      "bias_MPa": 35.71195817369705,
+      "maximum_error_MPa": 195.69277801513675
+    }
+  ],
+  "maximum_shared_path_node_support_effect_MPa": 857.1184310913086,
+  "axis_convention": "S11 transverse across 340 mm width. S22 longitudinal along 40 mm weld."
+}

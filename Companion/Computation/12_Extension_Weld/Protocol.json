@@ -1,0 +1,37 @@
+{
+  "question": "How much does the S550 seven-pass residual-stress prediction change when structural and compatible thermal interpolation are enriched while the solved nodal thermal history is held fixed?",
+  "source_case": "G01_gauss2_calibrated",
+  "variants": [
+    "C3D8R baseline",
+    "C3D8",
+    "C3D20R with supported MIDSIDE temperature mapping"
+  ],
+  "fixed": [
+    "Corner geometry and original node identities",
+    "All heat ODB values and pass timing",
+    "Element activation sets",
+    "Material and hardening",
+    "Clamp and release definition",
+    "Numerical step controls"
+  ],
+  "changed": [
+    "Displacement interpolation and integration rule",
+    "Compatible within-element temperature and thermal-strain interpolation",
+    "Midside constraints on the same physical clamping faces"
+  ],
+  "verification": {
+    "geometry_edge_midpoint_tolerance_mm": 1e-10,
+    "corner_temperature_tolerance_C": 0.005,
+    "midside_temperature_tolerance_C": 0.005,
+    "activation": "Exact element-set identity at every saved step end",
+    "mesh_order_test": "Thermal transfer on one element and at all corners of the plate mesh"
+  },
+  "primary_numerical_outputs": [
+    "Shared original-node residual-stress path differences",
+    "Changes in the four complete measured surface paths",
+    "Force and moment balance",
+    "Artificial energy and internal energy",
+    "Actual solver cost"
+  ],
+  "interpretation": "The comparison holds the thermal record fixed across three mechanical element formulations."
+}

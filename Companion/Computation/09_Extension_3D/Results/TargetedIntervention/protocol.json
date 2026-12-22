@@ -1,0 +1,12 @@
+{
+  "posthoc": true,
+  "selection": "Intervals from 8 to 16 s and from 48 to 60 s selected from the local defect field.",
+  "intervention": "Replace only the selected original accepted anchor intervals by equilibrium at every existing thermal microstep. Retain every other original accepted anchor. Start each full run from zero state. Recompute all subsequent material and displacement states. No adaptive decisions are repeated.",
+  "methods": [
+    "frozen_original",
+    "refine_8_16",
+    "refine_48_60",
+    "refine_both"
+  ],
+  "scope": "Controlled refinements in intervals selected from local defects relative to the reference."
+}

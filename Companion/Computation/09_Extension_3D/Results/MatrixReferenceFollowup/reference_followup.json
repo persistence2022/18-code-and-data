@@ -1,0 +1,445 @@
+{
+  "selection": "Two preselected corner cases plus all scenarios with a result within 3 MPa of the criterion, as frozen in the matrix protocol",
+  "selected": [
+    "C7000_H0_rigid_modes_only",
+    "C0_H7000_clamped_face",
+    "C7000_H0_clamped_face",
+    "C6000_H1000_clamped_face",
+    "C6000_H1000_rigid_modes_only",
+    "C0_H7000_rigid_modes_only"
+  ],
+  "rows": [
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "reference",
+      "original_error_to_dt0125_MPa": 0,
+      "error_to_dt00625_MPa": 1.8723862278736192,
+      "RMSE_to_dt00625_MPa": 0.27848085085831836,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "fixed05s",
+      "original_error_to_dt0125_MPa": 4.504949447081174,
+      "error_to_dt00625_MPa": 5.892020122723977,
+      "RMSE_to_dt00625_MPa": 0.6763305255216538,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "fixed1s",
+      "original_error_to_dt0125_MPa": 18.900755813648715,
+      "error_to_dt00625_MPa": 19.99608082637556,
+      "RMSE_to_dt00625_MPa": 2.1204290856360344,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "fixed4s",
+      "original_error_to_dt0125_MPa": 141.98060619008925,
+      "error_to_dt00625_MPa": 142.5401596625736,
+      "RMSE_to_dt00625_MPa": 20.277207481658085,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "fixed16s",
+      "original_error_to_dt0125_MPa": 257.42124711850255,
+      "error_to_dt00625_MPa": 257.872574659535,
+      "RMSE_to_dt00625_MPa": 33.77830717279197,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "embedded1",
+      "original_error_to_dt0125_MPa": 5.041824386447445,
+      "error_to_dt00625_MPa": 5.329592402194521,
+      "RMSE_to_dt00625_MPa": 0.33433395124036697,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "embedded5",
+      "original_error_to_dt0125_MPa": 149.44019771042574,
+      "error_to_dt00625_MPa": 150.7844595083054,
+      "RMSE_to_dt00625_MPa": 10.682900284800903,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_rigid_modes_only",
+      "method": "embedded17p5",
+      "original_error_to_dt0125_MPa": 149.62088083633134,
+      "error_to_dt00625_MPa": 150.965142634211,
+      "RMSE_to_dt00625_MPa": 12.669049555462639,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "reference",
+      "original_error_to_dt0125_MPa": 0,
+      "error_to_dt00625_MPa": 2.1985155024651704,
+      "RMSE_to_dt00625_MPa": 0.26983055756830376,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "fixed05s",
+      "original_error_to_dt0125_MPa": 4.111401125292929,
+      "error_to_dt00625_MPa": 5.070024066052554,
+      "RMSE_to_dt00625_MPa": 0.6608990491733722,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "fixed1s",
+      "original_error_to_dt0125_MPa": 18.561456593574775,
+      "error_to_dt00625_MPa": 19.32393954999762,
+      "RMSE_to_dt00625_MPa": 2.203897083653309,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "fixed4s",
+      "original_error_to_dt0125_MPa": 146.78496554349488,
+      "error_to_dt00625_MPa": 147.54744849991772,
+      "RMSE_to_dt00625_MPa": 20.51665589963079,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "fixed16s",
+      "original_error_to_dt0125_MPa": 287.90138875750927,
+      "error_to_dt00625_MPa": 288.3378142035699,
+      "RMSE_to_dt00625_MPa": 35.46618078902916,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "embedded1",
+      "original_error_to_dt0125_MPa": 2.9319647123971038,
+      "error_to_dt00625_MPa": 2.7831491134469672,
+      "RMSE_to_dt00625_MPa": 0.3108813335752582,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "embedded5",
+      "original_error_to_dt0125_MPa": 147.9531006772701,
+      "error_to_dt00625_MPa": 148.946410519789,
+      "RMSE_to_dt00625_MPa": 10.424117917766141,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_clamped_face",
+      "method": "embedded17p5",
+      "original_error_to_dt0125_MPa": 149.2808608720654,
+      "error_to_dt00625_MPa": 149.23975895260875,
+      "RMSE_to_dt00625_MPa": 15.396398521679703,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "reference",
+      "original_error_to_dt0125_MPa": 0,
+      "error_to_dt00625_MPa": 1.8722963344983654,
+      "RMSE_to_dt00625_MPa": 0.27917174818976154,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "fixed05s",
+      "original_error_to_dt0125_MPa": 4.294033108704696,
+      "error_to_dt00625_MPa": 5.675858329678334,
+      "RMSE_to_dt00625_MPa": 0.6779784279921803,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "fixed1s",
+      "original_error_to_dt0125_MPa": 18.859421147150073,
+      "error_to_dt00625_MPa": 19.955733561944584,
+      "RMSE_to_dt00625_MPa": 2.1217133143089284,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "fixed4s",
+      "original_error_to_dt0125_MPa": 148.51525118298477,
+      "error_to_dt00625_MPa": 149.18734057514345,
+      "RMSE_to_dt00625_MPa": 20.600951736511007,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "fixed16s",
+      "original_error_to_dt0125_MPa": 257.72891571362595,
+      "error_to_dt00625_MPa": 258.1905636410031,
+      "RMSE_to_dt00625_MPa": 34.05087171152023,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "embedded1",
+      "original_error_to_dt0125_MPa": 5.045109004037215,
+      "error_to_dt00625_MPa": 5.331826407876974,
+      "RMSE_to_dt00625_MPa": 0.34032280146425553,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "embedded5",
+      "original_error_to_dt0125_MPa": 149.97987437326853,
+      "error_to_dt00625_MPa": 151.3247028943578,
+      "RMSE_to_dt00625_MPa": 10.686051236849082,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C7000_H0_clamped_face",
+      "method": "embedded17p5",
+      "original_error_to_dt0125_MPa": 150.08149292066807,
+      "error_to_dt00625_MPa": 151.42632144175735,
+      "RMSE_to_dt00625_MPa": 12.731992798044303,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "reference",
+      "original_error_to_dt0125_MPa": 0,
+      "error_to_dt00625_MPa": 1.8791129354258373,
+      "RMSE_to_dt00625_MPa": 0.27687439197765673,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "fixed05s",
+      "original_error_to_dt0125_MPa": 4.220052354123027,
+      "error_to_dt00625_MPa": 5.5564948733326105,
+      "RMSE_to_dt00625_MPa": 0.6726511193532111,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "fixed1s",
+      "original_error_to_dt0125_MPa": 18.8728300177915,
+      "error_to_dt00625_MPa": 19.65726026758449,
+      "RMSE_to_dt00625_MPa": 2.1434615504384524,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "fixed4s",
+      "original_error_to_dt0125_MPa": 150.28934384738815,
+      "error_to_dt00625_MPa": 150.965577860705,
+      "RMSE_to_dt00625_MPa": 20.610668876066374,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "fixed16s",
+      "original_error_to_dt0125_MPa": 262.42489028467634,
+      "error_to_dt00625_MPa": 262.87830083939104,
+      "RMSE_to_dt00625_MPa": 34.305229506173625,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "embedded1",
+      "original_error_to_dt0125_MPa": 4.716368245145134,
+      "error_to_dt00625_MPa": 4.915609154547781,
+      "RMSE_to_dt00625_MPa": 0.35088157813326903,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "embedded5",
+      "original_error_to_dt0125_MPa": 149.56226016654003,
+      "error_to_dt00625_MPa": 150.84993228652792,
+      "RMSE_to_dt00625_MPa": 10.642237217700357,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_clamped_face",
+      "method": "embedded17p5",
+      "original_error_to_dt0125_MPa": 149.6062580168431,
+      "error_to_dt00625_MPa": 150.893930136831,
+      "RMSE_to_dt00625_MPa": 12.727395731460632,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "reference",
+      "original_error_to_dt0125_MPa": 0,
+      "error_to_dt00625_MPa": 1.8750066119665192,
+      "RMSE_to_dt00625_MPa": 0.2765060556549766,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "fixed05s",
+      "original_error_to_dt0125_MPa": 4.445350882052651,
+      "error_to_dt00625_MPa": 5.787986466452054,
+      "RMSE_to_dt00625_MPa": 0.6716547831444597,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "fixed1s",
+      "original_error_to_dt0125_MPa": 18.66970667413551,
+      "error_to_dt00625_MPa": 19.706405605651867,
+      "RMSE_to_dt00625_MPa": 2.1300586108539354,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "fixed4s",
+      "original_error_to_dt0125_MPa": 141.48697996926396,
+      "error_to_dt00625_MPa": 142.12591728279182,
+      "RMSE_to_dt00625_MPa": 20.275200383203654,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "fixed16s",
+      "original_error_to_dt0125_MPa": 262.1274892350352,
+      "error_to_dt00625_MPa": 262.57603403628536,
+      "RMSE_to_dt00625_MPa": 34.02393388764476,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "embedded1",
+      "original_error_to_dt0125_MPa": 4.687945162575318,
+      "error_to_dt00625_MPa": 4.890797759212546,
+      "RMSE_to_dt00625_MPa": 0.3363447172018654,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "embedded5",
+      "original_error_to_dt0125_MPa": 149.01016940029166,
+      "error_to_dt00625_MPa": 150.2891648672059,
+      "RMSE_to_dt00625_MPa": 10.638763887951468,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C6000_H1000_rigid_modes_only",
+      "method": "embedded17p5",
+      "original_error_to_dt0125_MPa": 265.71033057840145,
+      "error_to_dt00625_MPa": 266.4125759166383,
+      "RMSE_to_dt00625_MPa": 30.20100107784048,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "reference",
+      "original_error_to_dt0125_MPa": 0,
+      "error_to_dt00625_MPa": 2.2320599038059754,
+      "RMSE_to_dt00625_MPa": 0.26908074812480354,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "fixed05s",
+      "original_error_to_dt0125_MPa": 4.0779826994274515,
+      "error_to_dt00625_MPa": 5.0881036646837,
+      "RMSE_to_dt00625_MPa": 0.6599300222317073,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "fixed1s",
+      "original_error_to_dt0125_MPa": 16.83490413134743,
+      "error_to_dt00625_MPa": 17.527440075181715,
+      "RMSE_to_dt00625_MPa": 2.183107791832998,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "fixed4s",
+      "original_error_to_dt0125_MPa": 137.82128308917882,
+      "error_to_dt00625_MPa": 138.4763294796372,
+      "RMSE_to_dt00625_MPa": 20.164745533467485,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "fixed16s",
+      "original_error_to_dt0125_MPa": 287.5636251221845,
+      "error_to_dt00625_MPa": 288.0007113862712,
+      "RMSE_to_dt00625_MPa": 35.180516621331854,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "embedded1",
+      "original_error_to_dt0125_MPa": 2.9397197172760343,
+      "error_to_dt00625_MPa": 2.7914449579097322,
+      "RMSE_to_dt00625_MPa": 0.3072994788133488,
+      "original_17p5_pass": true,
+      "finer_17p5_pass": true
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "embedded5",
+      "original_error_to_dt0125_MPa": 147.33528711841979,
+      "error_to_dt00625_MPa": 148.32372076868387,
+      "RMSE_to_dt00625_MPa": 10.417163617304949,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    },
+    {
+      "scenario": "C0_H7000_rigid_modes_only",
+      "method": "embedded17p5",
+      "original_error_to_dt0125_MPa": 287.28112612688295,
+      "error_to_dt00625_MPa": 288.68736954911463,
+      "RMSE_to_dt00625_MPa": 31.181101490357996,
+      "original_17p5_pass": false,
+      "finer_17p5_pass": false
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "target_MPa": 1,
+    "family": "fixed",
+    "method": "fixed0p5s",
+    "parameter": null,
+    "block": 2,
+    "total_updates": 6.7423258E+7,
+    "development_worst_MPa": 0.34837664712756578
+  },
+  {
+    "target_MPa": 1,
+    "family": "embedded",
+    "method": "none_eligible",
+    "parameter": null,
+    "block": null,
+    "total_updates": null,
+    "development_worst_MPa": null
+  },
+  {
+    "target_MPa": 1,
+    "family": "residual",
+    "method": "residual0p1",
+    "parameter": 0.1,
+    "block": 64,
+    "total_updates": 4.41604002E+8,
+    "development_worst_MPa": 0.326215488350897
+  },
+  {
+    "target_MPa": 1,
+    "family": "micro_trigger",
+    "method": "micro_trigger0p1",
+    "parameter": 0.1,
+    "block": 64,
+    "total_updates": 5.9409322E+7,
+    "development_worst_MPa": 0.486614756252564
+  },
+  {
+    "target_MPa": 5,
+    "family": "fixed",
+    "method": "fixed0p5s",
+    "parameter": null,
+    "block": 2,
+    "total_updates": 6.7423258E+7,
+    "development_worst_MPa": 0.34837664712756578
+  },
+  {
+    "target_MPa": 5,
+    "family": "embedded",
+    "method": "embedded0p5",
+    "parameter": 0.5,
+    "block": 64,
+    "total_updates": 5.60324114E+8,
+    "development_worst_MPa": 3.1732541717641141
+  },
+  {
+    "target_MPa": 5,
+    "family": "residual",
+    "method": "residual1",
+    "parameter": 1,
+    "block": 64,
+    "total_updates": 3.46033436E+8,
+    "development_worst_MPa": 4.1715444276136111
+  },
+  {
+    "target_MPa": 5,
+    "family": "micro_trigger",
+    "method": "micro_trigger0p5",
+    "parameter": 0.5,
+    "block": 64,
+    "total_updates": 5.3853212E+7,
+    "development_worst_MPa": 2.8321881868160546
+  },
+  {
+    "target_MPa": 17.5,
+    "family": "fixed",
+    "method": "fixed0p5s",
+    "parameter": null,
+    "block": 2,
+    "total_updates": 6.7423258E+7,
+    "development_worst_MPa": 0.34837664712756578
+  },
+  {
+    "target_MPa": 17.5,
+    "family": "embedded",
+    "method": "embedded0p5",
+    "parameter": 0.5,
+    "block": 64,
+    "total_updates": 5.60324114E+8,
+    "development_worst_MPa": 3.1732541717641141
+  },
+  {
+    "target_MPa": 17.5,
+    "family": "residual",
+    "method": "residual5",
+    "parameter": 5,
+    "block": 64,
+    "total_updates": 2.77882136E+8,
+    "development_worst_MPa": 11.090332121282614
+  },
+  {
+    "target_MPa": 17.5,
+    "family": "micro_trigger",
+    "method": "micro_trigger2",
+    "parameter": 2,
+    "block": 64,
+    "total_updates": 4.4821112E+7,
+    "development_worst_MPa": 12.162319937622684
+  }
+]

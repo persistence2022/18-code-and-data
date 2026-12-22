@@ -1,0 +1,20 @@
+{
+  "new_conditions": [
+    "Peak amplitude 680 C, x/y/z widths 5/2.5/3.5 mm, transverse tracks -2/0/2 mm",
+    "Peak amplitude 960 C, widths 3/4/2 mm, transverse tracks -3/0/3 mm, reversed heat travel for pass 2"
+  ],
+  "common": "96 elements C6000 H1000 clamped face, initial T20, three 16 s pulses separated by 4 s ambient intervals, 60 s original duration",
+  "thermal_input": "New analytic nodal field sampled at .25s then interpolated to .125s. Idle variant adds exactly 20s at the original t20 and t40 with full field constant. Original samples are unchanged.",
+  "methods": [
+    "reference",
+    "fixed05s",
+    "embedded1",
+    "embedded5",
+    "event1",
+    "event5",
+    "cached_newton"
+  ],
+  "history_control": "Embedded maximum proposed span16s, stress endpoint tolerances1 or5MPa; same local microhistory for every method. Event strategy frozen after stationary-hold development cases, no parameter tuning on these new conditions.",
+  "criteria": "Report final physical maximum stress error to same-case .125s micro-equilibrium reference, 17.5MPa inherited numerical criterion, full aligned idle differences, actual free residual, work and measured runtime. Cached Newton equivalence gate1e-4MPa full stress history, not an approximate-stress method.",
+  "independence": "Two loading conditions in the same model family."
+}

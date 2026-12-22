@@ -1,0 +1,9 @@
+{
+  "material_history_J_relative_error": 3.2140809282757126e-11,
+  "global_history_J_direction_relative_error": 2.1246732070972618e-11,
+  "constant_strain_patch_error": 3.7947076036992655e-19,
+  "material_J_nonsymmetry_relative": 0.008896390233065671,
+  "plastic_return_active": true,
+  "entry_immutability": true,
+  "matlab_random_seed": 114
+}

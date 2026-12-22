@@ -1,0 +1,30 @@
+{
+  "columns": [
+    "stress_difference_MPa",
+    "state_difference",
+    "full_replay_point_updates",
+    "reused_point_updates"
+  ],
+  "zero_tolerance_micro_trigger_vs_exact_max_MPa": 0,
+  "terminal_balance_MPa": 6.217248937900877e-15,
+  "full_replay_vs_trial_reuse_rows": [
+    [
+      3.694822225952521e-13,
+      1.7763568394002505e-14,
+      232716,
+      180318
+    ],
+    [
+      5.258016244624741e-13,
+      4.796163466380676e-14,
+      371952,
+      249936
+    ],
+    [
+      3.694822225952521e-13,
+      6.394884621840902e-14,
+      2017200.0,
+      1250664.0
+    ]
+  ]
+}

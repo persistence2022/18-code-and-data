@@ -1,0 +1,92 @@
+{
+  "case_name": "ETA28_GAP65",
+  "runtime": {
+    "abaqus_command": "abaqus"
+  },
+  "solver": {
+    "cpus": 2,
+    "deltmx_C": 80,
+    "mechanical_element": "C3D8R",
+    "nlgeom": false
+  },
+  "material": {
+    "table_csv": "material_wang_fig5.csv",
+    "E_floor_MPa": 100,
+    "yield_floor_MPa": 1,
+    "poisson_ratio": 0.3,
+    "chaboche": {
+      "sigma0_MPa": 503.06,
+      "C1_MPa": 16907,
+      "gamma1": 64.008,
+      "C2_MPa": 21607,
+      "gamma2": 461.79,
+      "Qinf_MPa": -67.44,
+      "b": 1.048
+    }
+  },
+  "process": {
+    "current_A": [
+      140,
+      125,
+      125
+    ],
+    "voltage_V": 20,
+    "speed_mm_s": [
+      2.2,
+      2.9,
+      2.5
+    ],
+    "efficiency": [
+      0.28,
+      0.28,
+      0.28
+    ]
+  },
+  "heat_source": {
+    "a_front_mm": 7,
+    "a_rear_mm": 12,
+    "b_mm": 8,
+    "c_mm": 4,
+    "integration": "gauss2"
+  },
+  "mesh": {
+    "ny": 10,
+    "weld_columns": 6,
+    "near_base_columns": 4,
+    "mid_dx_mm": 5,
+    "max_dz_mm": 3.5
+  },
+  "time": {
+    "substeps_per_segment": 1,
+    "activation_s": 0.001,
+    "interpass_s": [
+      65,
+      5
+    ],
+    "final_cooling_s": 3600
+  },
+  "thermal": {
+    "ambient_C": 36,
+    "film_W_m2K": 50,
+    "emissivity": 0.4
+  },
+  "probes": {
+    "fusion_offset_mm": 6.523502691896257
+  },
+  "model_assumptions": {
+    "source": "Wang and Qian 2022 doi10.1016/j.ijfatigue.2022.106992 Table2, Fig5b, Fig6b, Fig7a,b",
+    "role": "Temperature-only sampled calibration after the separately preserved transfer case",
+    "geometry": "Three full-width layers span equal depth increments of 10/3 mm.",
+    "data_exposure": "Observations from the 10 mm specimen were available when the transfer calculation was designed.",
+    "calibration": "Only the -30mm and+30mm curves determine sampled parameter selection. Stress observations and other eight temperature curves do not enter the objective."
+  },
+  "inverse_model": {
+    "eta_global": 0.28,
+    "beta": 0.4,
+    "pass_sides": [
+      0,
+      0,
+      0
+    ]
+  }
+}

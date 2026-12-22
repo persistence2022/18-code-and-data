@@ -1,0 +1,55 @@
+{
+  "question": "Can identical net heating power with different transverse/depth concentration reconcile remote thermal histories with local high-temperature coverage?",
+  "study_role": "Exploratory physical-credibility diagnostic after temperature-only calibration. No stress-based parameter selection.",
+  "parameters": {
+    "source_pairs_b_c_mm": [
+      [
+        8,
+        4
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "a_front_mm": 7,
+    "a_rear_mm": 12,
+    "mesh": {
+      "ny": 10,
+      "weld_columns": 12,
+      "near_base_columns": 8,
+      "max_dz_mm": 1
+    },
+    "fixed_absorption_and_interpass": "Global absorption 0.20, interpass intervals of 45 s and 5 s from the temperature fit."
+  },
+  "controlled_comparison": "Source half-width and depth vary together. The mesh, material, activation, step durations and body energy are common to all three conditions. The coarse 8 by 4 mm source provides a separate mesh contrast.",
+  "temperature_comparison": "Ten published trajectories on 1 s grids over their individual time supports. Two channels determine the thermal fit.",
+  "local_temperature": "Each pass maximum over every saved active nodal field and separately over trilinear-interpolated Gauss-point temperatures.",
+  "isotherm_proxies": {
+    "thresholds_C": [
+      1400,
+      1500
+    ],
+    "quantities": [
+      "Maximum instantaneous active volume above each threshold per pass",
+      "Union of active quadrature-point volumes exceeding each threshold during a pass",
+      "Overall union across passes",
+      "Base-material and prescribed deposited-volume splits"
+    ],
+    "definition": "2x2x2 physical volume quadrature and saved-frame temperature interpolation. These are discretised temperature-threshold proxies. No measured S550 solidus/liquidus or experimental fusion-line validation is assumed."
+  },
+  "high_temperature_conditions": [
+    "Constant specific heat above 1200 degrees Celsius, zero latent heat.",
+    "Threshold volumes use saved active integration points and the prescribed interpolation.",
+    "Material activation retains current nodal temperatures."
+  ],
+  "verification": {
+    "volume_relative_error_max": 1e-10,
+    "net_source_power_relative_error_max": 1e-10,
+    "mesh_and_activation_exact_between_scales": true
+  }
+}

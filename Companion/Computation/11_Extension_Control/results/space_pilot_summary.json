@@ -1,0 +1,126 @@
+{
+  "rows": [
+    {
+      "quadrature": "equal",
+      "nx": 3,
+      "ny": 21,
+      "max_error_MPa": 175.98638206223197,
+      "RMSE_MPa": 77.0447381637656,
+      "probe_resultant_max_MPa": 51.99408189213764,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.4294270807127657
+    },
+    {
+      "quadrature": "equal",
+      "nx": 3,
+      "ny": 41,
+      "max_error_MPa": 155.19682610606355,
+      "RMSE_MPa": 67.88320013253148,
+      "probe_resultant_max_MPa": 45.34590220678737,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.3786981651060165
+    },
+    {
+      "quadrature": "equal",
+      "nx": 3,
+      "ny": 81,
+      "max_error_MPa": 144.77134499536123,
+      "RMSE_MPa": 62.42228617551309,
+      "probe_resultant_max_MPa": 41.0951736028813,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.3532587881159728
+    },
+    {
+      "quadrature": "trapezoid",
+      "nx": 3,
+      "ny": 21,
+      "max_error_MPa": 91.99860140891923,
+      "RMSE_MPa": 32.0023873395925,
+      "probe_resultant_max_MPa": 17.116063564163827,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.22448720389466975
+    },
+    {
+      "quadrature": "trapezoid",
+      "nx": 3,
+      "ny": 41,
+      "max_error_MPa": 90.62295815408669,
+      "RMSE_MPa": 31.47874110793325,
+      "probe_resultant_max_MPa": 16.010781763947733,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.22113047560636362
+    },
+    {
+      "quadrature": "trapezoid",
+      "nx": 3,
+      "ny": 81,
+      "max_error_MPa": 91.09888084434093,
+      "RMSE_MPa": 31.4271974300272,
+      "probe_resultant_max_MPa": 15.861392026315787,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.22229178189112248
+    },
+    {
+      "quadrature": "gauss",
+      "nx": 3,
+      "ny": 21,
+      "max_error_MPa": 18.70810990963645,
+      "RMSE_MPa": 5.2112157262905425,
+      "probe_resultant_max_MPa": 2.8947899493861087,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.04564994705844829
+    },
+    {
+      "quadrature": "gauss",
+      "nx": 3,
+      "ny": 41,
+      "max_error_MPa": 22.282289385583624,
+      "RMSE_MPa": 6.163005808916307,
+      "probe_resultant_max_MPa": 1.445263738228363,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.054371357433011976
+    },
+    {
+      "quadrature": "gauss",
+      "nx": 3,
+      "ny": 81,
+      "max_error_MPa": 21.777325668697813,
+      "RMSE_MPa": 5.915698097702852,
+      "probe_resultant_max_MPa": 1.2834357775886152,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.053139187691994966
+    },
+    {
+      "quadrature": "gauss",
+      "nx": 5,
+      "ny": 81,
+      "max_error_MPa": 3.3316472135537936,
+      "RMSE_MPa": 1.050593156909653,
+      "probe_resultant_max_MPa": 0.40797519735010657,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.00812960366657975
+    },
+    {
+      "quadrature": "gauss",
+      "nx": 9,
+      "ny": 161,
+      "max_error_MPa": 0.8268026466275273,
+      "RMSE_MPa": 0.21444486742205937,
+      "probe_resultant_max_MPa": 0.09631209554526264,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0.0020174938691636655
+    },
+    {
+      "quadrature": "gauss",
+      "nx": 17,
+      "ny": 321,
+      "max_error_MPa": 0,
+      "RMSE_MPa": 0,
+      "probe_resultant_max_MPa": 0.09970194747301836,
+      "field_scale_MPa": 409.81668359184215,
+      "max_error_fraction_of_field": 0
+    }
+  ],
+  "finest_sampled_reference": "gauss x17 y321 dt0.25",
+  "purpose": "Pilot quadrature and time-step comparisons."
+}

@@ -1,0 +1,15 @@
+{
+  "order": "Input strain(6),ep_entry(6),alpha_entry(6),p_entry. Output ep_next(6),alpha_next(6),p_next,stress(6), all Mandel.",
+  "branches": [
+    {
+      "active": false,
+      "trial_yield_margin_MPa": -261.3799129702425,
+      "full_19_input_19_output_J_relative_error": 7.656656441932819e-12
+    },
+    {
+      "active": true,
+      "trial_yield_margin_MPa": 1256.1598613063686,
+      "full_19_input_19_output_J_relative_error": 1.088426416380965e-10
+    }
+  ]
+}

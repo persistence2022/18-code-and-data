@@ -1,0 +1,7 @@
+﻿quantity,unit,criterion,maximum,criterion_satisfied
+Saved step-end force,N,0.0002,0.0006374120712280273,False
+Saved step-end moment,N mm,0.03,0.030048370361328125,False
+Saved pressure-area force versus reference-point reaction,N,0.0002,1.5087425708770752e-06,True
+Contact-normal force versus reference-point reaction,N,0.0002,0.01572561264038086,False
+Reference-point reaction versus constant active weight,N,0.0002,0.01572505345571784,False
+Contact-normal force versus constant active weight,N,0.0002,0.00031685085886579145,False

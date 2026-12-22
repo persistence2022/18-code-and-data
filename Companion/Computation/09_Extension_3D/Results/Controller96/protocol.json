@@ -1,0 +1,47 @@
+{
+  "design": [
+    "reference",
+    "fixed1s",
+    "fixed4s",
+    "fixed16s",
+    "embedded1",
+    "embedded5",
+    "embedded17p5",
+    "fixed",
+    "fixed",
+    "fixed",
+    "fixed",
+    "embedded",
+    "embedded",
+    "embedded",
+    1,
+    4,
+    16,
+    64,
+    64,
+    64,
+    64,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5,
+    17.5
+  ],
+  "temperature_dt_s": 0.25,
+  "temperature_table_unchanged": true,
+  "mesh": [
+    8,
+    6,
+    2
+  ],
+  "purpose": "Development on a clamped three-dimensional model",
+  "error_reference": "Equilibrium on the same mesh at 0.25 s intervals.",
+  "native_check_gates": {
+    "stress_MPa": 0.01,
+    "U_mm": 1e-06,
+    "plastic_strain": 1e-07
+  },
+  "interpretation": "Local error controls bisection. Terminal error uses the nodewise equilibrium reference."
+}

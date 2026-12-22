@@ -1,0 +1,10 @@
+{
+  "selected": {
+    "case": "ETA20_GAP45",
+    "eta": 0.2,
+    "first_interpass_s": 45,
+    "negative_fit_MSE_C2": 130.1711774792689,
+    "positive_fit_MSE_C2": 60.49747140621435,
+    "objective_MSE_C2": 95.33432444274162
+  }
+}

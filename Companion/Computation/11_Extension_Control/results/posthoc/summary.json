@@ -1,0 +1,155 @@
+{
+  "actual_matlab": "24.2.0.2712019 (R2024b)",
+  "role": "Reference sensitivity at fixed controller settings",
+  "refinements": [
+    {
+      "scenario": "V04",
+      "dt_s": 0.25,
+      "max_MPa": 0.18636737989536556,
+      "weighted_RMSE_MPa": 0.012199842553909162
+    },
+    {
+      "scenario": "V04",
+      "dt_s": 0.125,
+      "max_MPa": 0.034237195872293569,
+      "weighted_RMSE_MPa": 0.0026911453023114318
+    },
+    {
+      "scenario": "V04",
+      "dt_s": 0.0625,
+      "max_MPa": 0.0083638079737227145,
+      "weighted_RMSE_MPa": 0.0007009675489968786
+    },
+    {
+      "scenario": "V04",
+      "dt_s": 0.03125,
+      "max_MPa": 0,
+      "weighted_RMSE_MPa": 0
+    },
+    {
+      "scenario": "V10",
+      "dt_s": 0.25,
+      "max_MPa": 0.1735768111770426,
+      "weighted_RMSE_MPa": 0.01082237524398144
+    },
+    {
+      "scenario": "V10",
+      "dt_s": 0.125,
+      "max_MPa": 0.052053804607766097,
+      "weighted_RMSE_MPa": 0.0027580797693799522
+    },
+    {
+      "scenario": "V10",
+      "dt_s": 0.0625,
+      "max_MPa": 0.013469504914034758,
+      "weighted_RMSE_MPa": 0.00076294797654749579
+    },
+    {
+      "scenario": "V10",
+      "dt_s": 0.03125,
+      "max_MPa": 0,
+      "weighted_RMSE_MPa": 0
+    }
+  ],
+  "selected_target_robustness": [
+    {
+      "family": "fixed",
+      "method": "fixed0p5s",
+      "target_MPa": 1,
+      "original_passed_cases": 12,
+      "refined_reference_passed_cases": 12,
+      "refined_reference_worst_MPa": 0.39519431087745716
+    },
+    {
+      "family": "embedded",
+      "method": "none_eligible",
+      "target_MPa": 1,
+      "original_passed_cases": null,
+      "refined_reference_passed_cases": null,
+      "refined_reference_worst_MPa": null
+    },
+    {
+      "family": "residual",
+      "method": "residual0p1",
+      "target_MPa": 1,
+      "original_passed_cases": 12,
+      "refined_reference_passed_cases": 12,
+      "refined_reference_worst_MPa": 0.74746362214136
+    },
+    {
+      "family": "micro_trigger",
+      "method": "micro_trigger0p1",
+      "target_MPa": 1,
+      "original_passed_cases": 9,
+      "refined_reference_passed_cases": 9,
+      "refined_reference_worst_MPa": 1.3910210505614486
+    },
+    {
+      "family": "fixed",
+      "method": "fixed0p5s",
+      "target_MPa": 5,
+      "original_passed_cases": 12,
+      "refined_reference_passed_cases": 12,
+      "refined_reference_worst_MPa": 0.39519431087745716
+    },
+    {
+      "family": "embedded",
+      "method": "embedded0p5",
+      "target_MPa": 5,
+      "original_passed_cases": 12,
+      "refined_reference_passed_cases": 12,
+      "refined_reference_worst_MPa": 4.76621994007991
+    },
+    {
+      "family": "residual",
+      "method": "residual1",
+      "target_MPa": 5,
+      "original_passed_cases": 9,
+      "refined_reference_passed_cases": 9,
+      "refined_reference_worst_MPa": 6.30740395095508
+    },
+    {
+      "family": "micro_trigger",
+      "method": "micro_trigger0p5",
+      "target_MPa": 5,
+      "original_passed_cases": 2,
+      "refined_reference_passed_cases": 2,
+      "refined_reference_worst_MPa": 11.283602095981166
+    },
+    {
+      "family": "fixed",
+      "method": "fixed0p5s",
+      "target_MPa": 17.5,
+      "original_passed_cases": 12,
+      "refined_reference_passed_cases": 12,
+      "refined_reference_worst_MPa": 0.39519431087745716
+    },
+    {
+      "family": "embedded",
+      "method": "embedded0p5",
+      "target_MPa": 17.5,
+      "original_passed_cases": 12,
+      "refined_reference_passed_cases": 12,
+      "refined_reference_worst_MPa": 4.76621994007991
+    },
+    {
+      "family": "residual",
+      "method": "residual5",
+      "target_MPa": 17.5,
+      "original_passed_cases": 6,
+      "refined_reference_passed_cases": 6,
+      "refined_reference_worst_MPa": 30.0195826593605
+    },
+    {
+      "family": "micro_trigger",
+      "method": "micro_trigger2",
+      "target_MPa": 17.5,
+      "original_passed_cases": 5,
+      "refined_reference_passed_cases": 5,
+      "refined_reference_worst_MPa": 51.35697700749256
+    }
+  ],
+  "equivalence_rows": 56,
+  "number_of_conditions": 12,
+  "number_of_kinematic_constitutive_history_classes": 8
+}

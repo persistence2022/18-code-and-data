@@ -1,0 +1,5 @@
+{
+  "development_case": "24 elements C6000 H1000 clamped with the complete original 60 s .25 s temperature table",
+  "candidate": "Across-step sparse LU reuse, refresh when observed residual contraction exceeds 0.5 or a line search is damped, refresh after cached-factor search failure, residual force tolerance 1e-8 N",
+  "accuracy_gate": "All stored physical stress components differ from original full Newton by less than 1e-4 MPa, plastic strain and accumulated p by less than 1e-8, and U by less than 1e-8 mm"
+}

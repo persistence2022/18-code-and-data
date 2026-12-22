@@ -1,0 +1,180 @@
+{
+  "scope": "Aligned state comparisons for the 28 combinations of method and thermal history.",
+  "temperature_columns_bitwise_identical": true,
+  "equivalence_checks": [
+    {
+      "scenario": "broader_lower_peak",
+      "method": "reference",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "broader_lower_peak",
+      "method": "fixed05s",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "broader_lower_peak",
+      "method": "embedded1",
+      "aligned_U_max_mm": 0.013114474099226246,
+      "aligned_PEEQ_max": 0.0008598911256278675,
+      "aligned_physical_stress_max_MPa": 1055.6178931672493,
+      "final_plastic_strain_Mandel_max": 0.0007716955731137445,
+      "final_backstress_Mandel_max_MPa": 3.086782292454979,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "broader_lower_peak",
+      "method": "embedded5",
+      "aligned_U_max_mm": 0.020252824326051647,
+      "aligned_PEEQ_max": 0.001452998592465146,
+      "aligned_physical_stress_max_MPa": 1079.7702393899945,
+      "final_plastic_strain_Mandel_max": 0.0012131870363974498,
+      "final_backstress_Mandel_max_MPa": 4.852748145589802,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "broader_lower_peak",
+      "method": "event1",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": true
+    },
+    {
+      "scenario": "broader_lower_peak",
+      "method": "event5",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": true
+    },
+    {
+      "scenario": "broader_lower_peak",
+      "method": "cached_newton",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "method": "reference",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "method": "fixed05s",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "method": "embedded1",
+      "aligned_U_max_mm": 0.011103082316297691,
+      "aligned_PEEQ_max": 0.0001441193772683425,
+      "aligned_physical_stress_max_MPa": 496.0367002821205,
+      "final_plastic_strain_Mandel_max": 1.5723437719570698e-05,
+      "final_backstress_Mandel_max_MPa": 0.06289375087828475,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "method": "embedded5",
+      "aligned_U_max_mm": 0.011105174498591032,
+      "aligned_PEEQ_max": 0.0001448103917157822,
+      "aligned_physical_stress_max_MPa": 496.09238029448505,
+      "final_plastic_strain_Mandel_max": 2.765141238882194e-05,
+      "final_backstress_Mandel_max_MPa": 0.11060564955529095,
+      "event_hold_entries_actual_equilibrium": []
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "method": "event1",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": true
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "method": "event5",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": true
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "method": "cached_newton",
+      "aligned_U_max_mm": 0,
+      "aligned_PEEQ_max": 0,
+      "aligned_physical_stress_max_MPa": 0,
+      "final_plastic_strain_Mandel_max": 0,
+      "final_backstress_Mandel_max_MPa": 0,
+      "event_hold_entries_actual_equilibrium": []
+    }
+  ],
+  "cached_newton_state_checks": [
+    {
+      "scenario": "broader_lower_peak",
+      "variant": "original",
+      "U_history_max_mm": 2.1068216615738322e-13,
+      "p_history_max": 4.535773806988385e-14,
+      "final_plastic_strain_Mandel_max": 3.173785019516817e-14,
+      "final_backstress_Mandel_max_MPa": 1.269517824198374e-10
+    },
+    {
+      "scenario": "broader_lower_peak",
+      "variant": "idle_both",
+      "U_history_max_mm": 2.1068216615738322e-13,
+      "p_history_max": 4.535773806988385e-14,
+      "final_plastic_strain_Mandel_max": 3.173785019516817e-14,
+      "final_backstress_Mandel_max_MPa": 1.269517824198374e-10
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "variant": "original",
+      "U_history_max_mm": 1.6947554470903015e-13,
+      "p_history_max": 8.100724951942695e-14,
+      "final_plastic_strain_Mandel_max": 2.816155511911611e-14,
+      "final_backstress_Mandel_max_MPa": 1.1264522647991271e-10
+    },
+    {
+      "scenario": "narrower_reversed_pass",
+      "variant": "idle_both",
+      "U_history_max_mm": 1.6947554470903015e-13,
+      "p_history_max": 8.100724951942695e-14,
+      "final_plastic_strain_Mandel_max": 2.816155511911611e-14,
+      "final_backstress_Mandel_max_MPa": 1.1264522647991271e-10
+    }
+  ]
+}

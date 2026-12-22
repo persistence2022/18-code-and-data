@@ -1,0 +1,13 @@
+family,method,target_MPa,original_passed_cases,refined_reference_passed_cases,refined_reference_worst_MPa
+fixed,fixed0p5s,1,12,12,0.395194310877457
+embedded,none_eligible,1,NaN,NaN,NaN
+residual,residual0p1,1,12,12,0.74746362214136
+micro_trigger,micro_trigger0p1,1,9,9,1.39102105056145
+fixed,fixed0p5s,5,12,12,0.395194310877457
+embedded,embedded0p5,5,12,12,4.76621994007991
+residual,residual1,5,9,9,6.30740395095508
+micro_trigger,micro_trigger0p5,5,2,2,11.2836020959812
+fixed,fixed0p5s,17.5,12,12,0.395194310877457
+embedded,embedded0p5,17.5,12,12,4.76621994007991
+residual,residual5,17.5,6,6,30.0195826593605
+micro_trigger,micro_trigger2,17.5,5,5,51.3569770074926

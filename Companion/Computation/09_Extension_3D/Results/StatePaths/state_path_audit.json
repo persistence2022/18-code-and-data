@@ -1,0 +1,18 @@
+[
+  {
+    "name": "reference",
+    "replay_error_MPa": 7.069900220812997e-13
+  },
+  {
+    "name": "fixed16s",
+    "replay_error_MPa": 4.3436365615434624e-12
+  },
+  {
+    "name": "embedded1",
+    "replay_error_MPa": 3.798905634511129e-12
+  },
+  {
+    "name": "embedded5",
+    "replay_error_MPa": 3.798905634511129e-12
+  }
+]

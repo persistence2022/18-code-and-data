@@ -1,0 +1,17 @@
+changed_assumption,fixed_condition,surface,component,maximum_effect_MPa,RMS_effect_MPa
+coefficient convention,clamped,top,Sxx,23.7364959716797,10.2420420026746
+coefficient convention,released,top,Sxx,23.3858554065228,4.94437595001398
+fixture release,Source as secant,top,Sxx,561.054684042931,230.162212391684
+fixture release,Source as tangent,top,Sxx,535.308595657349,217.933580682269
+coefficient convention,clamped,top,Syy,45.6768848896027,10.6367918079651
+coefficient convention,released,top,Syy,39.5951724052429,10.1222951074929
+fixture release,Source as secant,top,Syy,125.465217590332,49.2301483500995
+fixture release,Source as tangent,top,Syy,117.305283069611,45.9351304462957
+coefficient convention,clamped,bottom,Sxx,39.8249588012695,15.8640760462271
+coefficient convention,released,bottom,Sxx,25.7713513374329,8.85349041855453
+fixture release,Source as secant,bottom,Sxx,618.078769683838,247.963953644228
+fixture release,Source as tangent,bottom,Sxx,602.49486541748,240.47446246546
+coefficient convention,clamped,bottom,Syy,26.0461597442627,7.95254053356489
+coefficient convention,released,bottom,Syy,41.1396369934082,10.8730678766107
+fixture release,Source as secant,bottom,Syy,266.548143386841,105.563059032464
+fixture release,Source as tangent,bottom,Syy,251.956554412842,99.3643574260019

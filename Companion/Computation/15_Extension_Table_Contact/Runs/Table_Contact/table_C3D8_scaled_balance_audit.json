@@ -1,0 +1,19 @@
+{
+  "gates": {
+    "all_force_components": true,
+    "all_moment_components": true,
+    "thermal_mapping": true,
+    "activation": true
+  },
+  "maximum_absolute_force_N": 0.0006374120712280273,
+  "maximum_absolute_moment_Nmm": 0.030048370361328125,
+  "maximum_force_normalized_by_gate": 0.002312392085314808,
+  "maximum_moment_normalized_by_gate": 0.00125674850402164,
+  "criterion": "Each component is compared with the larger of its absolute floor and 1e-5 times the absolute reaction and body load scale. Floors are 2e-4 N and 0.03 N mm.",
+  "geometry": {
+    "maximum_volume_difference_mm3": 2.8421709430404007e-13,
+    "maximum_arithmetic_vs_volume_centroid_difference_mm": 8.526512829121202e-14,
+    "quadrature": "2x2x2 isoparametric Gauss integration of undeformed C3D8 geometry"
+  },
+  "scope": "Normalized balances on all available mechanical step ends."
+}

@@ -1,0 +1,13 @@
+target_MPa,family,method,parameter,block,total_updates,development_worst_MPa
+1,fixed,fixed0p5s,NaN,2,67423258,0.348376647127566
+1,embedded,none_eligible,NaN,NaN,Inf,NaN
+1,residual,residual0p1,0.1,64,441604002,0.326215488350897
+1,micro_trigger,micro_trigger0p1,0.1,64,59409322,0.486614756252564
+5,fixed,fixed0p5s,NaN,2,67423258,0.348376647127566
+5,embedded,embedded0p5,0.5,64,560324114,3.17325417176411
+5,residual,residual1,1,64,346033436,4.17154442761361
+5,micro_trigger,micro_trigger0p5,0.5,64,53853212,2.83218818681605
+17.5,fixed,fixed0p5s,NaN,2,67423258,0.348376647127566
+17.5,embedded,embedded0p5,0.5,64,560324114,3.17325417176411
+17.5,residual,residual5,5,64,277882136,11.0903321212826
+17.5,micro_trigger,micro_trigger2,2,64,44821112,12.1623199376227

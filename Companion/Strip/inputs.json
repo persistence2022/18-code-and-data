@@ -1,0 +1,26 @@
+{
+  "length_mm": 10.0,
+  "width_mm": 1.0,
+  "thickness_mm": 1.0,
+  "interval_s": 0.25,
+  "duration_s": 120.0,
+  "layers": [12, 24, 48],
+  "supports": ["straight", "bending"],
+  "hardening_MPa": [[6000, 1000], [600, 100]],
+  "elastic_MPa": 200000.0,
+  "poisson": 0.3,
+  "expansion_per_K": 0.000012,
+  "yield_MPa": 350.0,
+  "yield_slope_per_K": 0.0008,
+  "yield_floor": 0.15,
+  "ambient_C": 20.0,
+  "paths": {
+    "same": [[0, 33, 690, -0.72, -0.21, 0.54, 0.0028], [40, 31, 810, -0.65, -0.08, 0.46, -0.0038], [80, 36, 630, -0.79, -0.32, 0.6, 0.002]],
+    "alternating": [[0, 30, 740, -0.62, 0.3, 0.46, -0.0034], [40, 36, 680, 0.73, 0.11, 0.55, 0.0027], [80, 28, 780, -0.41, 0.77, 0.4, -0.0041]]
+  },
+  "strides": [2, 3, 4, 5, 6, 8, 12, 16, 24],
+  "forces_N": [0.1, 0.01, 0.0001],
+  "tight_force_N": 1e-10,
+  "threshold_MPa": 17.5,
+  "critical_band_MPa": [14, 21]
+}

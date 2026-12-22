@@ -1,0 +1,50 @@
+{
+  "role": "Quadrature and time-step comparisons.",
+  "scenario": {
+    "id": "S06",
+    "rho": 0.5,
+    "asymmetry": 0,
+    "spacing": 70
+  },
+  "quadrature": "gauss",
+  "nx_ny_matrix": [
+    [
+      9,
+      161
+    ],
+    [
+      17,
+      161
+    ],
+    [
+      17,
+      321
+    ],
+    [
+      17,
+      641
+    ],
+    [
+      33,
+      321
+    ],
+    [
+      33,
+      641
+    ]
+  ],
+  "dt": 0.25,
+  "spatial_max_gate_MPa": 0.5,
+  "spatial_RMSE_gate_MPa": 0.1,
+  "time_max_gate_MPa": 0.1,
+  "time_RMSE_gate_MPa": 0.02,
+  "time_check_grid": [
+    17,
+    321
+  ],
+  "time_steps": [
+    0.25,
+    0.125,
+    0.0625
+  ]
+}

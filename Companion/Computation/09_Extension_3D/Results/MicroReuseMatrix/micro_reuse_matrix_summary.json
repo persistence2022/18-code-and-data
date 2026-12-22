@@ -1,0 +1,780 @@
+{
+  "protocol": {
+    "development_excluded": "24-element C6000 H1000 clamped case used once to verify implementation, not tune parameters",
+    "meshes": [
+      [
+        8,
+        6,
+        2
+      ],
+      [
+        16,
+        12,
+        4
+      ]
+    ],
+    "new_conditions": [
+      "C3500 H3500 clamped left face",
+      "C1000 H6000 clamped left face plus right U1 fixed"
+    ],
+    "local_step_s": 0.125,
+    "temperature": "Original analytic nodal table at .25s, linearly interpolated to .125s. Every microstep equilibrates.",
+    "methods": [
+      "fresh tangent Newton",
+      "cached sparse LU modified Newton"
+    ],
+    "refresh_rule": "0.5 observed residual contraction, any accepted damped line search, or failed cached-factor search. No parameter retuning after this protocol.",
+    "force_tolerance_N": 1e-08,
+    "repetitions": 3,
+    "order": "Alternate fresh/cached order across scenarios and repeats. Same functions and output fields. One original code reference per scenario is an accuracy crosscheck, not a repeated timing arm.",
+    "accuracy_gate": "Full stored stress history difference <1e-4 MPa, full U history <1e-8 mm, final plastic strain and backstress <1e-8 and 1e-4 MPa, accumulated plastic strain history <1e-8.",
+    "performance": "Elapsed times, material updates, tangent assemblies, factorizations, substitutions and line searches under shared workstation load.",
+    "routine_algorithm": "Modified Newton iteration with sparse LU factor reuse."
+  },
+  "cases": [
+    {
+      "scenario": "n96_balanced_clamp",
+      "elements": 96,
+      "repeat": 1,
+      "mode": "fresh",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 4.336808689942018e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 6.2282426,
+      "solver_work": 1975296.0,
+      "counts": {
+        "residual_evaluations": 2572,
+        "tangent_evaluations": 1046,
+        "assemblies": 1046,
+        "factorizations": 1046,
+        "linear_solves": 1046,
+        "line_search_trials": 1046,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 1.3635030999999969,
+        "assembly_s": 1.9643789999999979,
+        "factorization_s": 2.4640274999999954,
+        "linear_solve_s": 0.17920200000000036
+      },
+      "max_free_force_N": 8.930650663430129e-09
+    },
+    {
+      "scenario": "n96_balanced_clamp",
+      "elements": 96,
+      "repeat": 1,
+      "mode": "cached",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 5.625906851491891e-09,
+      "max_history_U_difference_mm": 1.5002235564942623e-13,
+      "max_final_ep_difference": 5.657215147725214e-14,
+      "max_final_backstress_Mandel_difference_MPa": 1.3200152082504246e-10,
+      "max_history_p_difference": 5.139545202186707e-14,
+      "elapsed_s": 2.410137,
+      "solver_work": 4028928.0,
+      "counts": {
+        "residual_evaluations": 5246,
+        "tangent_evaluations": 45,
+        "assemblies": 45,
+        "factorizations": 45,
+        "linear_solves": 4721,
+        "line_search_trials": 4721,
+        "poor_contraction_refreshes": 44,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 1.0199198000000007,
+        "assembly_s": 0.11121090000000002,
+        "factorization_s": 0.12961119999999995,
+        "linear_solve_s": 0.7364503000000011
+      },
+      "max_free_force_N": 9.996510286214288e-09
+    },
+    {
+      "scenario": "n96_balanced_clamp",
+      "elements": 96,
+      "repeat": 2,
+      "mode": "cached",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 5.625906851491891e-09,
+      "max_history_U_difference_mm": 1.5002235564942623e-13,
+      "max_final_ep_difference": 5.657215147725214e-14,
+      "max_final_backstress_Mandel_difference_MPa": 1.3200152082504246e-10,
+      "max_history_p_difference": 5.139545202186707e-14,
+      "elapsed_s": 2.4021783,
+      "solver_work": 4028928.0,
+      "counts": {
+        "residual_evaluations": 5246,
+        "tangent_evaluations": 45,
+        "assemblies": 45,
+        "factorizations": 45,
+        "linear_solves": 4721,
+        "line_search_trials": 4721,
+        "poor_contraction_refreshes": 44,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 0.9993565999999994,
+        "assembly_s": 0.11010149999999998,
+        "factorization_s": 0.13138360000000002,
+        "linear_solve_s": 0.7401646000000002
+      },
+      "max_free_force_N": 9.996510286214288e-09
+    },
+    {
+      "scenario": "n96_balanced_clamp",
+      "elements": 96,
+      "repeat": 2,
+      "mode": "fresh",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 4.336808689942018e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 7.3169236,
+      "solver_work": 1975296.0,
+      "counts": {
+        "residual_evaluations": 2572,
+        "tangent_evaluations": 1046,
+        "assemblies": 1046,
+        "factorizations": 1046,
+        "linear_solves": 1046,
+        "line_search_trials": 1046,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 1.838134999999997,
+        "assembly_s": 2.288982700000001,
+        "factorization_s": 2.7135182000000007,
+        "linear_solve_s": 0.1980779000000001
+      },
+      "max_free_force_N": 8.930650663430129e-09
+    },
+    {
+      "scenario": "n96_balanced_clamp",
+      "elements": 96,
+      "repeat": 3,
+      "mode": "fresh",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 4.336808689942018e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 6.2788342,
+      "solver_work": 1975296.0,
+      "counts": {
+        "residual_evaluations": 2572,
+        "tangent_evaluations": 1046,
+        "assemblies": 1046,
+        "factorizations": 1046,
+        "linear_solves": 1046,
+        "line_search_trials": 1046,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 1.368477999999998,
+        "assembly_s": 2.0291475000000005,
+        "factorization_s": 2.448616100000002,
+        "linear_solve_s": 0.17435190000000003
+      },
+      "max_free_force_N": 8.930650663430129e-09
+    },
+    {
+      "scenario": "n96_balanced_clamp",
+      "elements": 96,
+      "repeat": 3,
+      "mode": "cached",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 5.625906851491891e-09,
+      "max_history_U_difference_mm": 1.5002235564942623e-13,
+      "max_final_ep_difference": 5.657215147725214e-14,
+      "max_final_backstress_Mandel_difference_MPa": 1.3200152082504246e-10,
+      "max_history_p_difference": 5.139545202186707e-14,
+      "elapsed_s": 2.0587209,
+      "solver_work": 4028928.0,
+      "counts": {
+        "residual_evaluations": 5246,
+        "tangent_evaluations": 45,
+        "assemblies": 45,
+        "factorizations": 45,
+        "linear_solves": 4721,
+        "line_search_trials": 4721,
+        "poor_contraction_refreshes": 44,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 0.8446287000000026,
+        "assembly_s": 0.09257819999999996,
+        "factorization_s": 0.10861609999999998,
+        "linear_solve_s": 0.6355801999999992
+      },
+      "max_free_force_N": 9.996510286214288e-09
+    },
+    {
+      "scenario": "n96_isotropic_dominant_axial_restrained",
+      "elements": 96,
+      "repeat": 1,
+      "mode": "cached",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 6.331731583486544e-09,
+      "max_history_U_difference_mm": 1.3636140827610888e-13,
+      "max_final_ep_difference": 3.07372400101813e-14,
+      "max_final_backstress_Mandel_difference_MPa": 2.0491497387808977e-11,
+      "max_history_p_difference": 5.5628678746755256e-14,
+      "elapsed_s": 4.2502701,
+      "solver_work": 5342208.0,
+      "counts": {
+        "residual_evaluations": 6956,
+        "tangent_evaluations": 45,
+        "assemblies": 45,
+        "factorizations": 45,
+        "linear_solves": 6430,
+        "line_search_trials": 6431,
+        "poor_contraction_refreshes": 44,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 2.2903477999999953,
+        "assembly_s": 0.11663910000000001,
+        "factorization_s": 0.1370559,
+        "linear_solve_s": 1.0896464
+      },
+      "max_free_force_N": 9.956734103866438e-09
+    },
+    {
+      "scenario": "n96_isotropic_dominant_axial_restrained",
+      "elements": 96,
+      "repeat": 1,
+      "mode": "fresh",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 2.168404344971009e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 12.9050648,
+      "solver_work": 2376192.0,
+      "counts": {
+        "residual_evaluations": 3094,
+        "tangent_evaluations": 1307,
+        "assemblies": 1307,
+        "factorizations": 1307,
+        "linear_solves": 1307,
+        "line_search_trials": 1307,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 4.585319299999992,
+        "assembly_s": 3.4765863,
+        "factorization_s": 4.150784500000005,
+        "linear_solve_s": 0.29305269999999994
+      },
+      "max_free_force_N": 9.892557120694256e-09
+    },
+    {
+      "scenario": "n96_isotropic_dominant_axial_restrained",
+      "elements": 96,
+      "repeat": 2,
+      "mode": "fresh",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 2.168404344971009e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 11.2776229,
+      "solver_work": 2376192.0,
+      "counts": {
+        "residual_evaluations": 3094,
+        "tangent_evaluations": 1307,
+        "assemblies": 1307,
+        "factorizations": 1307,
+        "linear_solves": 1307,
+        "line_search_trials": 1307,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 3.6194714000000063,
+        "assembly_s": 3.210786,
+        "factorization_s": 3.7979074999999978,
+        "linear_solve_s": 0.27352179999999987
+      },
+      "max_free_force_N": 9.892557120694256e-09
+    },
+    {
+      "scenario": "n96_isotropic_dominant_axial_restrained",
+      "elements": 96,
+      "repeat": 2,
+      "mode": "cached",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 6.331731583486544e-09,
+      "max_history_U_difference_mm": 1.3636140827610888e-13,
+      "max_final_ep_difference": 3.07372400101813e-14,
+      "max_final_backstress_Mandel_difference_MPa": 2.0491497387808977e-11,
+      "max_history_p_difference": 5.5628678746755256e-14,
+      "elapsed_s": 2.5046758,
+      "solver_work": 5342208.0,
+      "counts": {
+        "residual_evaluations": 6956,
+        "tangent_evaluations": 45,
+        "assemblies": 45,
+        "factorizations": 45,
+        "linear_solves": 6430,
+        "line_search_trials": 6431,
+        "poor_contraction_refreshes": 44,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 1.0908452000000022,
+        "assembly_s": 0.08577950000000001,
+        "factorization_s": 0.1016795,
+        "linear_solve_s": 0.7689972000000035
+      },
+      "max_free_force_N": 9.956734103866438e-09
+    },
+    {
+      "scenario": "n96_isotropic_dominant_axial_restrained",
+      "elements": 96,
+      "repeat": 3,
+      "mode": "cached",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 6.331731583486544e-09,
+      "max_history_U_difference_mm": 1.3636140827610888e-13,
+      "max_final_ep_difference": 3.07372400101813e-14,
+      "max_final_backstress_Mandel_difference_MPa": 2.0491497387808977e-11,
+      "max_history_p_difference": 5.5628678746755256e-14,
+      "elapsed_s": 3.9513525,
+      "solver_work": 5342208.0,
+      "counts": {
+        "residual_evaluations": 6956,
+        "tangent_evaluations": 45,
+        "assemblies": 45,
+        "factorizations": 45,
+        "linear_solves": 6430,
+        "line_search_trials": 6431,
+        "poor_contraction_refreshes": 44,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 2.0706572000000056,
+        "assembly_s": 0.1116209,
+        "factorization_s": 0.1323328,
+        "linear_solve_s": 1.034854700000003
+      },
+      "max_free_force_N": 9.956734103866438e-09
+    },
+    {
+      "scenario": "n96_isotropic_dominant_axial_restrained",
+      "elements": 96,
+      "repeat": 3,
+      "mode": "fresh",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 2.168404344971009e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 11.9949222,
+      "solver_work": 2376192.0,
+      "counts": {
+        "residual_evaluations": 3094,
+        "tangent_evaluations": 1307,
+        "assemblies": 1307,
+        "factorizations": 1307,
+        "linear_solves": 1307,
+        "line_search_trials": 1307,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 4.212217800000001,
+        "assembly_s": 3.259897900000001,
+        "factorization_s": 3.9041534999999974,
+        "linear_solve_s": 0.25924999999999976
+      },
+      "max_free_force_N": 9.892557120694256e-09
+    },
+    {
+      "scenario": "n768_balanced_clamp",
+      "elements": 768,
+      "repeat": 1,
+      "mode": "cached",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 2.1940309125056956e-08,
+      "max_history_U_difference_mm": 2.8098140134047433e-13,
+      "max_final_ep_difference": 1.3815530208564908e-13,
+      "max_final_backstress_Mandel_difference_MPa": 3.2236258107332105e-10,
+      "max_history_p_difference": 2.9141446200586785e-13,
+      "elapsed_s": 30.7231746,
+      "solver_work": 35751936.0,
+      "counts": {
+        "residual_evaluations": 5819,
+        "tangent_evaluations": 117,
+        "assemblies": 117,
+        "factorizations": 117,
+        "linear_solves": 5216,
+        "line_search_trials": 5222,
+        "poor_contraction_refreshes": 116,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 9.248206699999987,
+        "assembly_s": 1.7998199000000006,
+        "factorization_s": 3.4852464999999997,
+        "linear_solve_s": 14.037874999999984
+      },
+      "max_free_force_N": 9.969839676049475e-09
+    },
+    {
+      "scenario": "n768_balanced_clamp",
+      "elements": 768,
+      "repeat": 1,
+      "mode": "fresh",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 4.336808689942018e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 88.9186284,
+      "solver_work": 20766720.0,
+      "counts": {
+        "residual_evaluations": 3380,
+        "tangent_evaluations": 1450,
+        "assemblies": 1450,
+        "factorizations": 1450,
+        "linear_solves": 1450,
+        "line_search_trials": 1450,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 15.651701399999986,
+        "assembly_s": 22.928660400000016,
+        "factorization_s": 44.85080219999993,
+        "linear_solve_s": 4.007653899999996
+      },
+      "max_free_force_N": 9.699265168805482e-09
+    },
+    {
+      "scenario": "n768_balanced_clamp",
+      "elements": 768,
+      "repeat": 2,
+      "mode": "fresh",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 4.336808689942018e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 93.5021751,
+      "solver_work": 20766720.0,
+      "counts": {
+        "residual_evaluations": 3380,
+        "tangent_evaluations": 1450,
+        "assemblies": 1450,
+        "factorizations": 1450,
+        "linear_solves": 1450,
+        "line_search_trials": 1450,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 17.302586599999955,
+        "assembly_s": 23.470463300000002,
+        "factorization_s": 46.86742340000013,
+        "linear_solve_s": 4.322909800000001
+      },
+      "max_free_force_N": 9.699265168805482e-09
+    },
+    {
+      "scenario": "n768_balanced_clamp",
+      "elements": 768,
+      "repeat": 2,
+      "mode": "cached",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 2.1940309125056956e-08,
+      "max_history_U_difference_mm": 2.8098140134047433e-13,
+      "max_final_ep_difference": 1.3815530208564908e-13,
+      "max_final_backstress_Mandel_difference_MPa": 3.2236258107332105e-10,
+      "max_history_p_difference": 2.9141446200586785e-13,
+      "elapsed_s": 36.1049184,
+      "solver_work": 35751936.0,
+      "counts": {
+        "residual_evaluations": 5819,
+        "tangent_evaluations": 117,
+        "assemblies": 117,
+        "factorizations": 117,
+        "linear_solves": 5216,
+        "line_search_trials": 5222,
+        "poor_contraction_refreshes": 116,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 12.252519199999968,
+        "assembly_s": 1.9189683000000004,
+        "factorization_s": 3.9123083000000007,
+        "linear_solve_s": 15.8868014
+      },
+      "max_free_force_N": 9.969839676049475e-09
+    },
+    {
+      "scenario": "n768_balanced_clamp",
+      "elements": 768,
+      "repeat": 3,
+      "mode": "cached",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 2.1940309125056956e-08,
+      "max_history_U_difference_mm": 2.8098140134047433e-13,
+      "max_final_ep_difference": 1.3815530208564908e-13,
+      "max_final_backstress_Mandel_difference_MPa": 3.2236258107332105e-10,
+      "max_history_p_difference": 2.9141446200586785e-13,
+      "elapsed_s": 35.7325895,
+      "solver_work": 35751936.0,
+      "counts": {
+        "residual_evaluations": 5819,
+        "tangent_evaluations": 117,
+        "assemblies": 117,
+        "factorizations": 117,
+        "linear_solves": 5216,
+        "line_search_trials": 5222,
+        "poor_contraction_refreshes": 116,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 11.717187399999975,
+        "assembly_s": 2.0022564999999997,
+        "factorization_s": 4.065471099999999,
+        "linear_solve_s": 15.779900500000013
+      },
+      "max_free_force_N": 9.969839676049475e-09
+    },
+    {
+      "scenario": "n768_balanced_clamp",
+      "elements": 768,
+      "repeat": 3,
+      "mode": "fresh",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 4.336808689942018e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 93.6672921,
+      "solver_work": 20766720.0,
+      "counts": {
+        "residual_evaluations": 3380,
+        "tangent_evaluations": 1450,
+        "assemblies": 1450,
+        "factorizations": 1450,
+        "linear_solves": 1450,
+        "line_search_trials": 1450,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 17.52485019999999,
+        "assembly_s": 23.44475330000003,
+        "factorization_s": 47.24637150000007,
+        "linear_solve_s": 4.008826799999997
+      },
+      "max_free_force_N": 9.699265168805482e-09
+    },
+    {
+      "scenario": "n768_isotropic_dominant_axial_restrained",
+      "elements": 768,
+      "repeat": 1,
+      "mode": "fresh",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 2.168404344971009e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 97.7947768,
+      "solver_work": 21528576.0,
+      "counts": {
+        "residual_evaluations": 3504,
+        "tangent_evaluations": 1512,
+        "assemblies": 1512,
+        "factorizations": 1512,
+        "linear_solves": 1512,
+        "line_search_trials": 1512,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 20.979704599999987,
+        "assembly_s": 24.1528178,
+        "factorization_s": 47.340617,
+        "linear_solve_s": 3.8238946000000014
+      },
+      "max_free_force_N": 9.177089421719131e-09
+    },
+    {
+      "scenario": "n768_isotropic_dominant_axial_restrained",
+      "elements": 768,
+      "repeat": 1,
+      "mode": "cached",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 1.9573872910746983e-08,
+      "max_history_U_difference_mm": 2.935048037944199e-13,
+      "max_final_ep_difference": 1.1488780846807822e-13,
+      "max_final_backstress_Mandel_difference_MPa": 7.659191336717441e-11,
+      "max_history_p_difference": 3.5931175569603457e-13,
+      "elapsed_s": 43.643929,
+      "solver_work": 39432192.0,
+      "counts": {
+        "residual_evaluations": 6418,
+        "tangent_evaluations": 108,
+        "assemblies": 108,
+        "factorizations": 108,
+        "linear_solves": 5828,
+        "line_search_trials": 5830,
+        "poor_contraction_refreshes": 108,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 18.79170199999995,
+        "assembly_s": 1.7492747999999998,
+        "factorization_s": 3.6862474,
+        "linear_solve_s": 17.13171090000004
+      },
+      "max_free_force_N": 9.975098524961368e-09
+    },
+    {
+      "scenario": "n768_isotropic_dominant_axial_restrained",
+      "elements": 768,
+      "repeat": 2,
+      "mode": "cached",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 1.9573872910746983e-08,
+      "max_history_U_difference_mm": 2.935048037944199e-13,
+      "max_final_ep_difference": 1.1488780846807822e-13,
+      "max_final_backstress_Mandel_difference_MPa": 7.659191336717441e-11,
+      "max_history_p_difference": 3.5931175569603457e-13,
+      "elapsed_s": 31.2439484,
+      "solver_work": 39432192.0,
+      "counts": {
+        "residual_evaluations": 6418,
+        "tangent_evaluations": 108,
+        "assemblies": 108,
+        "factorizations": 108,
+        "linear_solves": 5828,
+        "line_search_trials": 5830,
+        "poor_contraction_refreshes": 108,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 11.770034399999963,
+        "assembly_s": 1.6198553999999996,
+        "factorization_s": 3.106390600000001,
+        "linear_solve_s": 12.83969599999999
+      },
+      "max_free_force_N": 9.975098524961368e-09
+    },
+    {
+      "scenario": "n768_isotropic_dominant_axial_restrained",
+      "elements": 768,
+      "repeat": 2,
+      "mode": "fresh",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 2.168404344971009e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 89.8719161,
+      "solver_work": 21528576.0,
+      "counts": {
+        "residual_evaluations": 3504,
+        "tangent_evaluations": 1512,
+        "assemblies": 1512,
+        "factorizations": 1512,
+        "linear_solves": 1512,
+        "line_search_trials": 1512,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 18.929064799999985,
+        "assembly_s": 22.174369699999982,
+        "factorization_s": 43.912287700000064,
+        "linear_solve_s": 3.5194413
+      },
+      "max_free_force_N": 9.177089421719131e-09
+    },
+    {
+      "scenario": "n768_isotropic_dominant_axial_restrained",
+      "elements": 768,
+      "repeat": 3,
+      "mode": "fresh",
+      "order_in_pair": 1,
+      "max_history_stress_difference_MPa": 0,
+      "max_history_U_difference_mm": 2.168404344971009e-19,
+      "max_final_ep_difference": 0,
+      "max_final_backstress_Mandel_difference_MPa": 0,
+      "max_history_p_difference": 0,
+      "elapsed_s": 80.4166659,
+      "solver_work": 21528576.0,
+      "counts": {
+        "residual_evaluations": 3504,
+        "tangent_evaluations": 1512,
+        "assemblies": 1512,
+        "factorizations": 1512,
+        "linear_solves": 1512,
+        "line_search_trials": 1512,
+        "poor_contraction_refreshes": 0,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 14.422803399999964,
+        "assembly_s": 21.201577700000012,
+        "factorization_s": 40.429813699999855,
+        "linear_solve_s": 3.123691200000005
+      },
+      "max_free_force_N": 9.177089421719131e-09
+    },
+    {
+      "scenario": "n768_isotropic_dominant_axial_restrained",
+      "elements": 768,
+      "repeat": 3,
+      "mode": "cached",
+      "order_in_pair": 2,
+      "max_history_stress_difference_MPa": 1.9573872910746983e-08,
+      "max_history_U_difference_mm": 2.935048037944199e-13,
+      "max_final_ep_difference": 1.1488780846807822e-13,
+      "max_final_backstress_Mandel_difference_MPa": 7.659191336717441e-11,
+      "max_history_p_difference": 3.5931175569603457e-13,
+      "elapsed_s": 29.2525468,
+      "solver_work": 39432192.0,
+      "counts": {
+        "residual_evaluations": 6418,
+        "tangent_evaluations": 108,
+        "assemblies": 108,
+        "factorizations": 108,
+        "linear_solves": 5828,
+        "line_search_trials": 5830,
+        "poor_contraction_refreshes": 108,
+        "failed_search_refreshes": 0
+      },
+      "timing": {
+        "material_s": 11.200162799999998,
+        "assembly_s": 1.5643651,
+        "factorization_s": 3.0316174000000013,
+        "linear_solve_s": 11.737529300000016
+      },
+      "max_free_force_N": 9.975098524961368e-09
+    }
+  ]
+}

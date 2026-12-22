@@ -1,0 +1,5 @@
+start_index,end_index,start_s,end_s,estimate_MPa,accepted,equilibrium_converged,candidate_constitutive_updates
+1,129,0,16,NaN,1,1,98304
+129,257,16,32,NaN,1,1,688128
+257,385,32,48,NaN,1,1,1277952
+385,481,48,60,NaN,1,1,516096

@@ -1,0 +1,73 @@
+figure,quantity,module,plotted_arrays,source_name
+Figure 1,method_workflow,Enclosure/Complement/artwork_data.py,Computation/Plot_Data/method_workflow/Root_Stress_MPa.csv | Computation/Plot_Data/method_workflow/weld_pass_polygons.json,Figure01
+Figure 2,thermal_history_material_memory,Computation/09_Extension_3D,Computation/09_Extension_3D,Figure02
+Figure 3,exact_embedded_counterexample,Computation/10_Extension_Theory,Computation/Panel_Arrays/Figure3.mat,Figure03
+Figure 4,affine_family_branch_certificate,Computation/10_Extension_Theory,Computation/Panel_Arrays/Figure4.mat,Figure04
+Figure 5,idle_equivalence_event_alignment,Computation/09_Extension_3D,Computation/Panel_Arrays/Figure5.mat | Computation/Plot_Data/Figure5a_Temperature.csv | Computation/Plot_Data/Figure5b_Lower_Bounds.csv | Computation/Plot_Data/Figure5c_Hold_Drift.csv | Computation/Plot_Data/Figure5d_Terminal_Error.csv,Figure05
+Figure 6,decisions,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/Intervals.csv,Figure06
+Figure 7,accumulation,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/change.csv | Enclosure/Complement/Results/modes.csv,Figure07
+Figure 8,same_entry_defect_intervention,Computation/09_Extension_3D,Computation/Panel_Arrays/Figure8.mat,Figure08
+Figure 9,interpolation_and_material_memory,Enclosure,Computation/Panel_Arrays/Figure9.mat,Figure09
+Figure 10,competition,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/Transport.csv | Enclosure/Complement/Results/Screen.csv,Figure10
+Figure 11,optimality,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/OptimalRadii.csv | Enclosure/Complement/Results/CostComparison.csv | Enclosure/Complement/Results/DualBounds.csv,Figure11
+Figure 12,work,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/StoppingSteps.csv | Enclosure/Complement/Results/WorkRatios.csv,Figure12
+Figure 13,transfer,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/Intervals.csv | Enclosure/Complement/Results/NativeComparison.csv | Enclosure/Complement/Results/Drift.csv,Figure13
+Figure 14,grid_transfer,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/NestedPredictions.csv | Enclosure/Complement/Results/grid_components.csv | Enclosure/Complement/Results/GridChanges.csv,Figure14
+Figure 15,specimen_observation_support,Computation/16_Extension_Specimen_Diagram,Computation/16_Extension_Specimen_Diagram/Source/section_geometry.json,Figure15
+Figure 16,deposit,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/GrowthSplit.csv | Enclosure/Complement/Results/GrowthComparisons.csv | Enclosure/Complement/Results/GrowthNative.csv,Figure16
+Figure 17,sections,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/GrowthSection.csv,Figure17
+Figure 18,blends,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/GrowthClock.csv | Enclosure/Complement/Results/GrowthWitness.csv | Enclosure/Complement/Results/GrowthEnvelope.csv,Figure18
+Figure 19,curvature,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/GrowthCurvature.csv | Enclosure/Complement/Results/GrowthClock.csv | Enclosure/Complement/Results/GrowthEnrichedClock.csv,Figure19
+Figure 20,cancellation,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/GrowthSplit.csv | Enclosure/Complement/Results/GrowthSplitMarkers.csv,Figure20
+Figure 21,memory,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/GrowthElastic.csv | Enclosure/Complement/Results/InterfaceMemory.csv | Enclosure/Complement/Results/InterfaceLine.csv | Enclosure/Complement/Results/CarrySummary.csv,Figure21
+Figure 22,controllers,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/PlateIncrements.csv | Enclosure/Complement/Results/PlateWork.csv | Enclosure/Complement/Results/PlateDecisions.csv | Enclosure/Complement/Results/PlateGoals.csv,Figure22
+Figure 23,visibility,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/SliceVisibility.csv | Enclosure/Complement/Results/SliceDistances.csv,Figure23
+Figure S1,local_defect_state_transport,Computation/17_Extension_Mechanism_Diagrams/Error_Transport,Computation/17_Extension_Mechanism_Diagrams/Error_Transport/Data/diagram_values.json,FigureS01
+Figure S2,signed_3d_error_transport,Computation/10_Extension_Theory,Computation/Panel_Arrays/FigureS2.mat,FigureS02
+Figure S3,quadrature_time_separation,Computation/11_Extension_Control,Computation/Panel_Arrays/FigureS3.mat,FigureS03
+Figure S4,controller_development_tradeoffs,Computation/11_Extension_Control,Computation/Panel_Arrays/FigureS4.mat,FigureS04
+Figure S5,complete_accuracy_cost_tradeoff,Computation/11_Extension_Control,Computation/Panel_Arrays/FigureS5.mat,FigureS05
+Figure S6,reduced_model_unused_conditions,Computation/11_Extension_Control,Computation/Panel_Arrays/FigureS6.mat | Computation/Plot_Data/FigureS6_Error_and_Work.csv,FigureS06
+Figure S7,reference_refinement,Computation/11_Extension_Control,Computation/Panel_Arrays/FigureS7.mat,FigureS07
+Figure S8,reduced_idle_reference_refinement,Computation/11_Extension_Control,Computation/Panel_Arrays/FigureS8.mat,FigureS08
+Figure S9,weld_energy_observation_error,Computation/12_Extension_Weld,Computation/Panel_Arrays/FigureS9.mat,FigureS09
+Figure S10,weld_element_order_observed_paths,Computation/12_Extension_Weld,Computation/Panel_Arrays/FigureS10.mat | Computation/Plot_Data/FigureS10_Native_Plotted_Coordinates.csv,FigureS10
+Figure S11,weld_local_thermomechanical_paths,Computation/12_Extension_Weld,Computation/Panel_Arrays/FigureS11.mat | Computation/Plot_Data/FigureS11_Native_Plotted_Coordinates.csv,FigureS11
+Figure S12,weld_through_thickness_fields,Computation/12_Extension_Weld,Computation/Panel_Arrays/FigureS12.mat | Computation/Plot_Data/FigureS12_Native_Plotted_Coordinates.csv,FigureS12
+Figure S13,frozen_transfer_thermal_histories,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS13.mat,FigureS13
+Figure S14,frozen_transfer_stress_paths,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS14.mat,FigureS14
+Figure S15,temperature_fit_all_histories,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS15.mat,FigureS15
+Figure S16,temperature_fit_stress_transfer,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS16.mat,FigureS16
+Figure S17,thermal_calibration_symmetry_floor,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS17.mat | Computation/Plot_Data/FigureS17_Native_Plotted_Coordinates.csv,FigureS17
+Figure S18,source_scale_all_thermal_histories,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS18.mat,FigureS18
+Figure S19,source_scale_saved_peak_fields,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS19.mat,FigureS19
+Figure S20,source_scale_physical_diagnostics,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS20.mat | Computation/Plot_Data/FigureS20_Native_Plotted_Coordinates.csv,FigureS20
+Figure S21,source_scale_stress_contrast,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS21.mat | Computation/Plot_Data/FigureS21_Native_Plotted_Coordinates.csv,FigureS21
+Figure S22,paired_source_residual_fields,Computation/13_Extension_Second_Geometry,Computation/Panel_Arrays/FigureS22.mat | Computation/Plot_Data/FigureS22_Native_Plotted_Coordinates.csv,FigureS22
+Figure S23,expansion_fixture_all_stress_paths,Computation/14_Extension_Physical_Assumptions,Computation/Panel_Arrays/FigureS23.mat,FigureS23
+Figure S24,expansion_fixture_sensitivity,Computation/14_Extension_Physical_Assumptions,Computation/Panel_Arrays/FigureS24.mat | Computation/Plot_Data/FigureS24_Native_Plotted_Coordinates.csv,FigureS24
+Figure S25,matched_weight_support_attribution,Computation/15_Extension_Table_Contact,Computation/Panel_Arrays/FigureS25.mat | Computation/Plot_Data/FigureS25_Native_Plotted_Coordinates.csv,FigureS25
+Figure S26,support_all_stress_paths,Computation/15_Extension_Table_Contact,Computation/Panel_Arrays/FigureS26.mat,FigureS26
+Figure S27,unilateral_support_mechanism,Computation/15_Extension_Table_Contact,Computation/Panel_Arrays/FigureS27.mat | Computation/Plot_Data/FigureS27_Native_Plotted_Coordinates.csv,FigureS27
+Figure S28,3d_method_error_work_matrix,Computation/09_Extension_3D,Computation/Panel_Arrays/FigureS28.mat | Computation/Plot_Data/FigureS28_Error_and_Work.csv | Computation/Plot_Data/FigureS28b_Medians.csv,FigureS28
+Figure S29,3d_mesh_transfer_fields,Computation/09_Extension_3D,Computation/Panel_Arrays/FigureS29.mat | Computation/Plot_Data/FigureS29ab_Element_Values.csv | Computation/Plot_Data/FigureS29ab_Integration_Point_Values.csv | Computation/Plot_Data/FigureS29ab_Nodes.csv | Computation/Plot_Data/FigureS29ab_Surface_Faces.csv | Computation/Plot_Data/FigureS29cd_Spatial_Transfer.csv,FigureS29
+Figure S30,stress_quantity_consequences,Computation/09_Extension_3D,Computation/Panel_Arrays/FigureS30.mat,FigureS30
+Figure S31,event_alignment_new_conditions,Computation/09_Extension_3D,Computation/Panel_Arrays/FigureS31.mat | Computation/Plot_Data/FigureS31_Terminal_Physical_Fields.csv | Computation/Plot_Data/FigureS31a_Error_Matrix.csv | Computation/Plot_Data/FigureS31b_Equivalence_Gaps.csv | Computation/Plot_Data/FigureS31c_Update_Work.csv,FigureS31
+Figure S32,equilibrium_preserving_newton_reuse,Computation/09_Extension_3D,Computation/Panel_Arrays/FigureS32.mat | Computation/Plot_Data/FigureS32_All_Repeats.csv | Computation/Plot_Data/FigureS32_Panel_Values.csv,FigureS32
+Figure S33,enclosure_work_and_transfer,Enclosure,Computation/Panel_Arrays/FigureS33.mat,FigureS33
+Figure S34,timings,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/Durations.csv | Enclosure/Complement/Results/PairedTimes.csv,FigureS34
+Figure S35,plate_timing,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/PlateTimes.csv | Enclosure/Complement/Results/PlatePairs.csv | Enclosure/Complement/Results/PlateOutputs.csv,FigureS35
+Figure S36,response,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/GrowthGoals.csv | Enclosure/Complement/Results/GrowthReleased.csv | Enclosure/Complement/Results/SliceResponses.csv,FigureS36
+Figure S37,table_checks,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/support_equilibrium.csv | Enclosure/Complement/Results/control_equilibrium.csv,FigureS37
+Figure S38,agreement,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/support_increments.csv | Enclosure/Complement/Results/support_modes.csv,FigureS38
+Figure S39,table_paths,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/InterventionHistory.csv | Enclosure/Complement/Results/InterventionPeaks.csv | Enclosure/Complement/Results/ContactBalances.csv,FigureS39
+Figure S40,influence,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/influence.csv | Enclosure/Complement/Results/path_weighting.csv | Enclosure/Complement/Results/ContactRanks.csv,FigureS40
+Figure S41,aperture,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/FootprintBounds.csv | Enclosure/Complement/Results/FootprintSlopes.csv | Enclosure/Complement/Results/FootprintRanges.csv | Enclosure/Complement/Results/RegistrationGroups.csv,FigureS41
+Figure S42,channels,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/ChannelSection.csv | Enclosure/Complement/Results/ChannelSelection.csv | Enclosure/Complement/Results/ChannelTransfer.csv | Enclosure/Complement/Results/Channels_Reference.csv | Enclosure/Complement/Results/Channels_Fine.csv | Enclosure/Complement/Results/ChannelGeometry.csv,FigureS42
+Figure S43,heat,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/thermal_samples.csv | Enclosure/Complement/Results/thermal_paths.csv,FigureS43
+Figure S44,thermal_observation_internal_response,Computation/17_Extension_Mechanism_Diagrams/Observability,Computation/17_Extension_Mechanism_Diagrams/Observability/Source/diagram_data.json,FigureS44
+Figure S45,surfaces,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/surface_profiles.csv | Enclosure/Complement/Results/observed_paths.csv,FigureS45
+Figure S46,abaqus_paths,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/PhysicalHistory.csv,FigureS46
+Figure S47,attenuation,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/observation_transfer.csv | Enclosure/Complement/Results/marker_transfer.csv,FigureS47
+Figure S48,ranking,Enclosure/Complement/history_figures.m,Enclosure/Complement/Results/path_contrasts.csv | Enclosure/Complement/Results/envelope_curves.csv,FigureS48
+Graphical abstract,graphical_abstract,Enclosure/Complement/artwork_data.py,Computation/Plot_Data/graphical_abstract/Active_Section.csv | Computation/Plot_Data/graphical_abstract/Intervals_MPa.csv | Computation/Plot_Data/graphical_abstract/Projection.json | Computation/Plot_Data/graphical_abstract/Stress_History_MPa.csv,Graphical_Abstract
